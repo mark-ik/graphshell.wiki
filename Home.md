@@ -1,1 +1,18 @@
-Welcome to the graphshell wiki!
+# Graphshell Design Docs
+
+This wiki is auto-synced from the repository `design_docs/` directory.
+
+## Top-level Docs
+- [DOC_POLICY](design_docs/DOC_POLICY)
+- [DOC_README](design_docs/DOC_README)
+- [PROJECT_DESCRIPTION](design_docs/PROJECT_DESCRIPTION)
+- [TERMINOLOGY](design_docs/TERMINOLOGY)
+
+## Sections
+- **archive_docs**
+- **graphshell_docs**
+- **verse_docs**
+
+Use `_Sidebar` for full directory navigation.
+
+_Last sync source: `design_docs/`_
