@@ -147,6 +147,7 @@
       - [2026-02-24_spatial_accessibility_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_spatial_accessibility_plan)
       - [2026-02-24_universal_content_model_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_universal_content_model_plan)
       - [2026-02-25_backlog_ticket_stubs](design_docs/graphshell_docs/implementation_strategy/2026-02-25_backlog_ticket_stubs)
+      - [2026-02-25_copilot_implementation_guides](design_docs/graphshell_docs/implementation_strategy/2026-02-25_copilot_implementation_guides)
       - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_interactive_html_export_plan)
       - [IMPLEMENTATION_ROADMAP](design_docs/graphshell_docs/implementation_strategy/IMPLEMENTATION_ROADMAP)
     - **research**
