@@ -120,6 +120,8 @@
       - [GRAPHSHELL_P2P_COLLABORATION](design_docs/archive_docs/checkpoint_2026-02-24/GRAPHSHELL_P2P_COLLABORATION)
     - **checkpoint_2026-02-25**
       - [2026-02-24_immediate_priorities](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-24_immediate_priorities)
+      - [2026-02-24_spatial_accessibility_plan](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-24_spatial_accessibility_plan)
+      - [2026-02-25_accessibility_contracts_diagnostics_and_validation_strategy](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-25_accessibility_contracts_diagnostics_and_validation_strategy)
       - [2026-02-25_backlog_ticket_stubs](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-25_backlog_ticket_stubs)
       - [2026-02-25_copilot_implementation_guides](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-25_copilot_implementation_guides)
   - **graphshell_docs**
@@ -147,12 +149,16 @@
       - [2026-02-24_layout_behaviors_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_layout_behaviors_plan)
       - [2026-02-24_performance_tuning_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_performance_tuning_plan)
       - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_physics_engine_extensibility_plan)
-      - [2026-02-24_spatial_accessibility_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_spatial_accessibility_plan)
       - [2026-02-24_universal_content_model_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_universal_content_model_plan)
       - [2026-02-25_doi_fisheye_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_doi_fisheye_plan)
       - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_interactive_html_export_plan)
       - [2026-02-25_planning_register_backlog_and_copilot_guides](design_docs/graphshell_docs/implementation_strategy/2026-02-25_planning_register_backlog_and_copilot_guides)
       - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_progressive_lens_and_physics_binding_plan)
+      - [2026-02-25_subsystem_accessibility](design_docs/graphshell_docs/implementation_strategy/2026-02-25_subsystem_accessibility)
+      - [2026-02-25_subsystem_diagnostics](design_docs/graphshell_docs/implementation_strategy/2026-02-25_subsystem_diagnostics)
+      - [2026-02-25_subsystem_history_temporal_integrity](design_docs/graphshell_docs/implementation_strategy/2026-02-25_subsystem_history_temporal_integrity)
+      - [2026-02-25_subsystem_persistence_integrity](design_docs/graphshell_docs/implementation_strategy/2026-02-25_subsystem_persistence_integrity)
+      - [2026-02-25_subsystem_security_access_control](design_docs/graphshell_docs/implementation_strategy/2026-02-25_subsystem_security_access_control)
       - [2026-02-25_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_visual_tombstones_plan)
       - [IMPLEMENTATION_ROADMAP](design_docs/graphshell_docs/implementation_strategy/IMPLEMENTATION_ROADMAP)
     - **research**
