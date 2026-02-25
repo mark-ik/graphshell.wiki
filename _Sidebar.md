@@ -149,8 +149,11 @@
       - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_physics_engine_extensibility_plan)
       - [2026-02-24_spatial_accessibility_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_spatial_accessibility_plan)
       - [2026-02-24_universal_content_model_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_universal_content_model_plan)
+      - [2026-02-25_doi_fisheye_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_doi_fisheye_plan)
       - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_interactive_html_export_plan)
       - [2026-02-25_planning_register_backlog_and_copilot_guides](design_docs/graphshell_docs/implementation_strategy/2026-02-25_planning_register_backlog_and_copilot_guides)
+      - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_progressive_lens_and_physics_binding_plan)
+      - [2026-02-25_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_visual_tombstones_plan)
       - [IMPLEMENTATION_ROADMAP](design_docs/graphshell_docs/implementation_strategy/IMPLEMENTATION_ROADMAP)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
@@ -177,6 +180,7 @@
     - **implementation_strategy**
       - [2026-02-22_verse_implementation_strategy](design_docs/verse_docs/implementation_strategy/2026-02-22_verse_implementation_strategy)
       - [2026-02-23_verse_tier1_sync_plan](design_docs/verse_docs/implementation_strategy/2026-02-23_verse_tier1_sync_plan)
+      - [2026-02-25_verse_presence_plan](design_docs/verse_docs/implementation_strategy/2026-02-25_verse_presence_plan)
       - [PHASE5_STEP5.1_COMPLETE](design_docs/verse_docs/implementation_strategy/PHASE5_STEP5.1_COMPLETE)
       - [PHASE5_STEP5.2_COMPLETE](design_docs/verse_docs/implementation_strategy/PHASE5_STEP5.2_COMPLETE)
       - [PHASE5_STEP5.3_COMPLETE](design_docs/verse_docs/implementation_strategy/PHASE5_STEP5.3_COMPLETE)

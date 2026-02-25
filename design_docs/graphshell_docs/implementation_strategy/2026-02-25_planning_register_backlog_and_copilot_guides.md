@@ -100,6 +100,28 @@ These are not "do now" items. They are concepts that should be explicitly adopte
 | 9 | **2D↔3D Hotswitch with `ViewDimension` and position parity** | Named first-class vision feature; fits the new per-view architecture and future Rapier/3D work. | `2026-02-24_physics_engine_extensibility_plan.md`, `design_docs/PROJECT_DESCRIPTION.md` | After pane-hosted view model and `GraphViewState` are stable. |
 | 10 | **Interactive HTML Export (self-contained graph artifact)** | Strong shareability and offline review workflow; distinctive output mode. | `design_docs/archive_docs/checkpoint_2026-01-29/PROJECT_PHILOSOPHY.md` (archived concept) | After viewer/content model and export-safe snapshot shape are defined. |
 
+Appended adoption note (preserved from PR `#55`, pending table refactor):
+- Visual Tombstones (`Rank 1`) is now backed by `design_docs/graphshell_docs/implementation_strategy/2026-02-25_visual_tombstones_plan.md` and should be treated as `✅ adopted` in future table cleanup.
+
+Appended adoption note (preserved from PR `#56`, pending table refactor):
+- Temporal Navigation / Time-Travel Preview (`Rank 2`) should be treated as `✅ adopted` and promoted to a tracked staged backlog item via `design_docs/graphshell_docs/implementation_strategy/2026-02-20_edge_traversal_impl_plan.md` Stage F.
+
+Appended staged backlog summary (preserved from PR `#56`, pending section refactor):
+- **Stage F: Temporal Navigation (Tracked Staged Backlog Item)** — Deferred until Stage E History Manager maturity (tiered storage, dissolution correctness, and stable WAL shape).
+- Deliverables preserved from PR summary: timeline index, `replay_to_timestamp(...)`, detached preview graph state, timeline slider/return-to-present UI, and preview ghost rendering.
+- Preview-mode effect isolation contract (preserved): no WAL writes, no webview lifecycle mutations, no live graph mutations, no persistence side effects, and clean return-to-present with no preview-state leakage.
+- Designated enforcement point preserved: `desktop/gui_frame.rs` effect-suppression gates.
+- Preserved non-goals: collaborative replay, undo/redo replacement, scrubber polish fidelity, timeline snapshot export.
+
+Appended adoption note (preserved from PR `#58`, pending table refactor):
+- Semantic Fisheye + DOI (`Rank 4`) is now backed by `design_docs/graphshell_docs/implementation_strategy/2026-02-25_doi_fisheye_plan.md` and should be linked from the forgotten-concepts table during later cleanup.
+
+Appended adoption note (preserved from PR `#60`, pending table refactor):
+- Progressive Lenses + Lens/Physics Binding Policy (`Rank 8`) now has a strategy doc: `design_docs/graphshell_docs/implementation_strategy/2026-02-25_progressive_lens_and_physics_binding_plan.md`; treat the concept as policy-specified (implementation still blocked on runtime prerequisites).
+
+Appended adoption note (preserved from PR `#54`, pending table refactor):
+- Collaborative Presence (`Rank 3`) is now backed by `design_docs/verse_docs/implementation_strategy/2026-02-25_verse_presence_plan.md` and should be linked from the forgotten-concepts table during later cleanup.
+
 ---
 
 ## 3. Top 10 Quickest Improvements (Low-Effort / High-Leverage Slices)
@@ -691,7 +713,7 @@ _Source file before consolidation: `2026-02-25_backlog_ticket_stubs.md`_
 - **GitHub Issue Title**: `Roadmap: adopt visual tombstones (ghost nodes/edges) into active UX planning`
 - **GitHub Labels**: `concept/adoption`, `ux`, `graph-ui`, `research-followup`, `future-roadmap`
 - **GitHub Milestone**: `Concept Adoption / UX`
-- **GitHub Issue Status**: `Queued`
+- **GitHub Issue Status**: `Done`
 - **Blocking Prerequisites**:
   - `None`
 - **Goal**: Promote ghost-node/ghost-edge deletion memory concept into planned UX work (not just research).
@@ -708,6 +730,7 @@ _Source file before consolidation: `2026-02-25_backlog_ticket_stubs.md`_
 - **Source refs**:
   - `design_docs/graphshell_docs/research/2026-02-24_visual_tombstones_research.md`
   - `design_docs/graphshell_docs/implementation_strategy/2026-02-24_immediate_priorities.md:70`
+  - `design_docs/graphshell_docs/implementation_strategy/2026-02-25_visual_tombstones_plan.md` ✅ phased plan with toggle + retention semantics
 
 ### F2. Adopt Temporal Navigation / Time-Travel Preview
 
@@ -780,6 +803,7 @@ _Source file before consolidation: `2026-02-25_backlog_ticket_stubs.md`_
 - **Source refs**:
   - `design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report.md`
   - `design_docs/graphshell_docs/implementation_strategy/2026-02-24_immediate_priorities.md:70`
+  - `design_docs/graphshell_docs/implementation_strategy/2026-02-25_doi_fisheye_plan.md`
 
 ### F5. Adopt Magnetic Zones / Group-in-a-Box Workflow
 
@@ -860,26 +884,27 @@ _Source file before consolidation: `2026-02-25_backlog_ticket_stubs.md`_
 - **GitHub Issue Title**: `Lens UX roadmap: adopt progressive lenses and lens/physics binding policy`
 - **GitHub Labels**: `concept/adoption`, `lens`, `physics`, `ux`, `research-followup`
 - **GitHub Milestone**: `Concept Adoption / Lens UX`
-- **GitHub Issue Status**: `Deferred (blocked)`
+- **GitHub Issue Status**: `Deferred (blocked)` — policy doc written; blocked on runtime prerequisites
 - **Blocking Prerequisites**:
   - Active Lens resolution path stable in runtime
   - Distinct physics preset behaviors established
-  - Lens/physics binding preference semantics resolved
+  - ~~Lens/physics binding preference semantics resolved~~ ✓ resolved in `2026-02-25_progressive_lens_and_physics_binding_plan.md`
 - **Goal**: Move progressive lens behavior from research notes into planned design/implementation.
 - **Scope**:
   - Define trigger semantics (`Always/Ask/Never`, thresholds/interpolation).
   - Specify lens-to-physics binding contract.
 - **Dependencies**: Active Lens resolution path + distinct physics presets.
 - **Acceptance**:
-  - Lens/physics binding is represented in a strategy doc with explicit open questions resolved.
+  - Lens/physics binding is represented in a strategy doc with explicit open questions resolved. ✓ **Done** — see `2026-02-25_progressive_lens_and_physics_binding_plan.md`
 - **Definition of Done**:
-  - Progressive lens switching trigger semantics (`Always/Ask/Never`, thresholds/interpolation) are specified.
+  - Progressive lens switching trigger semantics (`Always/Ask/Never`, thresholds/interpolation) are specified. ✓ **Done** — §2 of strategy doc.
 - **Review Check (comprehension)**:
   - This feature is a policy/interaction problem first; implementing it too early causes surprising behavior.
 - **Source refs**:
   - `design_docs/graphshell_docs/research/2026-02-24_interaction_and_semantic_design_schemes.md`
   - `design_docs/graphshell_docs/implementation_strategy/2026-02-24_physics_engine_extensibility_plan.md`
   - `design_docs/graphshell_docs/implementation_strategy/2026-02-24_immediate_priorities.md:70`
+  - `design_docs/graphshell_docs/implementation_strategy/2026-02-25_progressive_lens_and_physics_binding_plan.md` *(strategy doc)*
 
 ### F9. Adopt 2D↔3D Hotswitch as a Tracked Multi-View Capability
 
