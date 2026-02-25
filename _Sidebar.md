@@ -189,5 +189,6 @@
       - [VERSE_AS_NETWORK](design_docs/verse_docs/technical_architecture/VERSE_AS_NETWORK)
   - [DOC_POLICY](design_docs/DOC_POLICY)
   - [DOC_README](design_docs/DOC_README)
+  - [OPERATOR_GUIDE](design_docs/OPERATOR_GUIDE)
   - [PROJECT_DESCRIPTION](design_docs/PROJECT_DESCRIPTION)
   - [TERMINOLOGY](design_docs/TERMINOLOGY)
