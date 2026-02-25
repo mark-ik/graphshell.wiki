@@ -118,6 +118,10 @@
       - [2026-02-24_sync_logic_validation_plan](design_docs/archive_docs/checkpoint_2026-02-24/2026-02-24_sync_logic_validation_plan)
       - [2026-02-24_workspace_routing_polish_plan](design_docs/archive_docs/checkpoint_2026-02-24/2026-02-24_workspace_routing_polish_plan)
       - [GRAPHSHELL_P2P_COLLABORATION](design_docs/archive_docs/checkpoint_2026-02-24/GRAPHSHELL_P2P_COLLABORATION)
+    - **checkpoint_2026-02-25**
+      - [2026-02-24_immediate_priorities](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-24_immediate_priorities)
+      - [2026-02-25_backlog_ticket_stubs](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-25_backlog_ticket_stubs)
+      - [2026-02-25_copilot_implementation_guides](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-25_copilot_implementation_guides)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
@@ -140,15 +144,13 @@
       - [2026-02-23_udc_semantic_tagging_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-23_udc_semantic_tagging_plan)
       - [2026-02-23_wry_integration_strategy](design_docs/graphshell_docs/implementation_strategy/2026-02-23_wry_integration_strategy)
       - [2026-02-24_control_ui_ux_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_control_ui_ux_plan)
-      - [2026-02-24_immediate_priorities](design_docs/graphshell_docs/implementation_strategy/2026-02-24_immediate_priorities)
       - [2026-02-24_layout_behaviors_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_layout_behaviors_plan)
       - [2026-02-24_performance_tuning_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_performance_tuning_plan)
       - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_physics_engine_extensibility_plan)
       - [2026-02-24_spatial_accessibility_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_spatial_accessibility_plan)
       - [2026-02-24_universal_content_model_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-24_universal_content_model_plan)
-      - [2026-02-25_backlog_ticket_stubs](design_docs/graphshell_docs/implementation_strategy/2026-02-25_backlog_ticket_stubs)
-      - [2026-02-25_copilot_implementation_guides](design_docs/graphshell_docs/implementation_strategy/2026-02-25_copilot_implementation_guides)
       - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_interactive_html_export_plan)
+      - [2026-02-25_planning_register_backlog_and_copilot_guides](design_docs/graphshell_docs/implementation_strategy/2026-02-25_planning_register_backlog_and_copilot_guides)
       - [IMPLEMENTATION_ROADMAP](design_docs/graphshell_docs/implementation_strategy/IMPLEMENTATION_ROADMAP)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
