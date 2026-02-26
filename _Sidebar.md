@@ -137,6 +137,7 @@
       - [IMPLEMENTATION_ROADMAP](design_docs/archive_docs/checkpoint_2026-02-25/IMPLEMENTATION_ROADMAP)
     - **checkpoint_2026-02-26**
       - [2026-02-26_planning_register_queue_execution_audit_receipt](design_docs/archive_docs/checkpoint_2026-02-26/2026-02-26_planning_register_queue_execution_audit_receipt)
+      - [2026-02-26_planning_register_stabilization_and_mismatch_receipt](design_docs/archive_docs/checkpoint_2026-02-26/2026-02-26_planning_register_stabilization_and_mismatch_receipt)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
