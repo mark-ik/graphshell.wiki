@@ -186,6 +186,7 @@
       - [2026-02-24_spatial_accessibility_research](design_docs/graphshell_docs/research/2026-02-24_spatial_accessibility_research)
       - [2026-02-24_visual_tombstones_research](design_docs/graphshell_docs/research/2026-02-24_visual_tombstones_research)
       - [2026-02-26_architecture_terminology_alignment_gap_analysis](design_docs/graphshell_docs/research/2026-02-26_architecture_terminology_alignment_gap_analysis)
+      - [2026-02-26_original_vision_to_current_architecture_mapping](design_docs/graphshell_docs/research/2026-02-26_original_vision_to_current_architecture_mapping)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
