@@ -135,6 +135,8 @@
       - [2026-02-25_copilot_implementation_guides](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-25_copilot_implementation_guides)
       - [2026-02-25_planning_register_lane_sequence_receipt](design_docs/archive_docs/checkpoint_2026-02-25/2026-02-25_planning_register_lane_sequence_receipt)
       - [IMPLEMENTATION_ROADMAP](design_docs/archive_docs/checkpoint_2026-02-25/IMPLEMENTATION_ROADMAP)
+    - **checkpoint_2026-02-26**
+      - [2026-02-26_planning_register_queue_execution_audit_receipt](design_docs/archive_docs/checkpoint_2026-02-26/2026-02-26_planning_register_queue_execution_audit_receipt)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
