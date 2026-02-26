@@ -164,6 +164,7 @@
       - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_interactive_html_export_plan)
       - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_progressive_lens_and_physics_binding_plan)
       - [2026-02-25_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-25_visual_tombstones_plan)
+      - [2026-02-26_test_infrastructure_improvement_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-26_test_infrastructure_improvement_plan)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
       - [SUBSYSTEM_ACCESSIBILITY](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_ACCESSIBILITY)
       - [SUBSYSTEM_DIAGNOSTICS](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_DIAGNOSTICS)
