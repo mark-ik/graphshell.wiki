@@ -138,6 +138,7 @@
     - **checkpoint_2026-02-26**
       - [2026-02-26_planning_register_queue_execution_audit_receipt](design_docs/archive_docs/checkpoint_2026-02-26/2026-02-26_planning_register_queue_execution_audit_receipt)
       - [2026-02-26_planning_register_stabilization_and_mismatch_receipt](design_docs/archive_docs/checkpoint_2026-02-26/2026-02-26_planning_register_stabilization_and_mismatch_receipt)
+      - [PLANNING_REGISTER.overwrite_backup_2026-02-26](design_docs/archive_docs/checkpoint_2026-02-26/PLANNING_REGISTER.overwrite_backup_2026-02-26)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
@@ -171,7 +172,6 @@
       - [2026-02-26_test_infrastructure_improvement_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-26_test_infrastructure_improvement_plan)
       - [2026-02-26_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-26_visual_tombstones_plan)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
-      - [PLANNING_REGISTER.overwrite_backup_2026-02-26](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER.overwrite_backup_2026-02-26)
       - [SUBSYSTEM_ACCESSIBILITY](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_ACCESSIBILITY)
       - [SUBSYSTEM_DIAGNOSTICS](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_DIAGNOSTICS)
       - [SUBSYSTEM_HISTORY](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_HISTORY)
