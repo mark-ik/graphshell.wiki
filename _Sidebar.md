@@ -178,6 +178,7 @@
       - [SUBSYSTEM_SECURITY](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_SECURITY)
       - [SUBSYSTEM_STORAGE](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_STORAGE)
       - [SYSTEM_REGISTER](design_docs/graphshell_docs/implementation_strategy/SYSTEM_REGISTER)
+      - [VERSIONING_POLICY](design_docs/graphshell_docs/implementation_strategy/VERSIONING_POLICY)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
       - [2026-02-20_edge_traversal_model_research](design_docs/graphshell_docs/research/2026-02-20_edge_traversal_model_research)
