@@ -139,6 +139,13 @@
       - [2026-02-26_planning_register_queue_execution_audit_receipt](design_docs/archive_docs/checkpoint_2026-02-26/2026-02-26_planning_register_queue_execution_audit_receipt)
       - [2026-02-26_planning_register_stabilization_and_mismatch_receipt](design_docs/archive_docs/checkpoint_2026-02-26/2026-02-26_planning_register_stabilization_and_mismatch_receipt)
       - [PLANNING_REGISTER.overwrite_backup_2026-02-26](design_docs/archive_docs/checkpoint_2026-02-26/PLANNING_REGISTER.overwrite_backup_2026-02-26)
+    - **checkpoint_2026-02-27**
+      - **graphshell_docs**
+        - **technical_architecture**
+          - [CODEBASE_MAP](design_docs/archive_docs/checkpoint_2026-02-27/graphshell_docs/technical_architecture/CODEBASE_MAP)
+          - [DEVELOPER_GUIDE](design_docs/archive_docs/checkpoint_2026-02-27/graphshell_docs/technical_architecture/DEVELOPER_GUIDE)
+        - **testing**
+          - [VALIDATION_TESTING](design_docs/archive_docs/checkpoint_2026-02-27/graphshell_docs/testing/VALIDATION_TESTING)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
@@ -171,6 +178,8 @@
       - [2026-02-26_stabilization_control_ui_issue_stubs_from_user_report](design_docs/graphshell_docs/implementation_strategy/2026-02-26_stabilization_control_ui_issue_stubs_from_user_report)
       - [2026-02-26_test_infrastructure_improvement_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-26_test_infrastructure_improvement_plan)
       - [2026-02-26_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-26_visual_tombstones_plan)
+      - [2026-02-27_ux_baseline_done_definition](design_docs/graphshell_docs/implementation_strategy/2026-02-27_ux_baseline_done_definition)
+      - [2026-02-27_workbench_frame_tile_interaction_spec](design_docs/graphshell_docs/implementation_strategy/2026-02-27_workbench_frame_tile_interaction_spec)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
       - [SUBSYSTEM_ACCESSIBILITY](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_ACCESSIBILITY)
       - [SUBSYSTEM_DIAGNOSTICS](design_docs/graphshell_docs/implementation_strategy/SUBSYSTEM_DIAGNOSTICS)
@@ -188,21 +197,24 @@
       - [2026-02-24_visual_tombstones_research](design_docs/graphshell_docs/research/2026-02-24_visual_tombstones_research)
       - [2026-02-26_architecture_terminology_alignment_gap_analysis](design_docs/graphshell_docs/research/2026-02-26_architecture_terminology_alignment_gap_analysis)
       - [2026-02-26_original_vision_to_current_architecture_mapping](design_docs/graphshell_docs/research/2026-02-26_original_vision_to_current_architecture_mapping)
+      - [2026-02-27_all_docs_context_bootstrap](design_docs/graphshell_docs/research/2026-02-27_all_docs_context_bootstrap)
+      - [2026-02-27_freenet_takeaways_for_graphshell](design_docs/graphshell_docs/research/2026-02-27_freenet_takeaways_for_graphshell)
+      - [2026-02-27_viewer_state_matrix](design_docs/graphshell_docs/research/2026-02-27_viewer_state_matrix)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
+      - [2026-02-27_presentation_provider_and_ai_orchestration](design_docs/graphshell_docs/technical_architecture/2026-02-27_presentation_provider_and_ai_orchestration)
       - [ARCHITECTURAL_CONCERNS](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_CONCERNS)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
-      - [CODEBASE_MAP](design_docs/graphshell_docs/technical_architecture/CODEBASE_MAP)
-      - [DEVELOPER_GUIDE](design_docs/graphshell_docs/technical_architecture/DEVELOPER_GUIDE)
+      - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
       - [GRAPHSHELL_AS_BROWSER](design_docs/graphshell_docs/technical_architecture/GRAPHSHELL_AS_BROWSER)
       - [QUICKSTART](design_docs/graphshell_docs/technical_architecture/QUICKSTART)
       - [TERM_ARCHITECTURE_DESC](design_docs/graphshell_docs/technical_architecture/TERM_ARCHITECTURE_DESC)
       - [VERSO_AS_PEER](design_docs/graphshell_docs/technical_architecture/VERSO_AS_PEER)
       - [VERSO_SERVO_ARCHITECTURE](design_docs/graphshell_docs/technical_architecture/VERSO_SERVO_ARCHITECTURE)
     - **testing**
-      - [VALIDATION_TESTING](design_docs/graphshell_docs/testing/VALIDATION_TESTING)
+      - [test_guide](design_docs/graphshell_docs/testing/test_guide)
   - **verse_docs**
     - **implementation_strategy**
       - [2026-02-22_verse_implementation_strategy](design_docs/verse_docs/implementation_strategy/2026-02-22_verse_implementation_strategy)
@@ -219,6 +231,7 @@
       - [2026-02-23_storage_economy_and_indices](design_docs/verse_docs/research/2026-02-23_storage_economy_and_indices)
       - [2026-02-24_local_intelligence_research](design_docs/verse_docs/research/2026-02-24_local_intelligence_research)
       - [2026-02-24_wasm_mod_abi_research](design_docs/verse_docs/research/2026-02-24_wasm_mod_abi_research)
+      - [2026-02-27_freenet_takeaways_for_verse](design_docs/verse_docs/research/2026-02-27_freenet_takeaways_for_verse)
       - [SEARCH_FINDINGS_SUMMARY](design_docs/verse_docs/research/SEARCH_FINDINGS_SUMMARY)
       - [VERSE](design_docs/verse_docs/research/VERSE)
     - **technical_architecture**

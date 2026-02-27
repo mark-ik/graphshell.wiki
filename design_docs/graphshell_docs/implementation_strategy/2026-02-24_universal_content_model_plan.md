@@ -124,10 +124,10 @@ egui-widget-based and never require overlay mode.
 Selection order at node open / lifecycle promotion time:
 
 1. `Node.viewer_id_override` — explicit user choice (highest priority; persisted to WAL).
-2. Workspace `viewer_id_default` — workspace-level default (from `WorkspaceManifest`).
+2. Frame `viewer_id_default` — frame-level default (from `FrameManifest`).
 3. `ViewerRegistry::select_for(mime: Option<&str>, address_kind: AddressKind)` — highest-priority
    registered viewer where `can_render()` returns true.
-4. `viewer:servo` — fallback for all `Http` and `File(html)` addresses.
+4. `viewer:webview` — fallback for all `Http` and `File(html)` addresses.
 5. `viewer:plaintext` — last resort; always succeeds; shows raw content.
 
 The MIME detection pipeline runs on first open:
@@ -174,7 +174,7 @@ A node created with `url = "https://example.com"` has `address_kind = AddressKin
 
 - Add `fn select_for(&self, mime: Option<&str>, kind: AddressKind) -> ViewerId` to
   `ViewerRegistry` in `registries/domain/viewer.rs`.
-- Implement selection order as described above (override → workspace default → registry best →
+- Implement selection order as described above (override → frame default → registry best →
   servo fallback → plaintext fallback).
 - Update `lifecycle_reconcile.rs`: when promoting a node to Active, consult `select_for` if no
   `viewer_id_override` is set. The selected `ViewerId` is stored ephemerally (not persisted) for
@@ -183,7 +183,7 @@ A node created with `url = "https://example.com"` has `address_kind = AddressKin
   when that viewer is registered; falls back to `viewer:plaintext` when not registered.
 
 **Done gate**: Selection policy is tested. Lifecycle promote for a PDF node picks `viewer:pdf`
-when registered and `viewer:servo` otherwise. No regression in existing Servo webview path.
+when registered and `viewer:webview` otherwise. No regression in existing Servo webview path.
 
 ---
 
@@ -338,7 +338,7 @@ with visible playback controls. `cargo build` (without `--features audio`) compi
 This step integrates with `2026-02-20_node_badge_and_tagging_plan.md`:
 
 - **Address-kind badge**: Add a `Badge::ContentType(ViewerId)` variant. When a node's
-  viewer is not `viewer:servo` (the default), show a small icon badge indicating the content type:
+  viewer is not `viewer:webview` (the default), show a small icon badge indicating the content type:
   - `viewer:pdf` → 📄 PDF badge
   - `viewer:image` → 🖼 Image badge
   - `viewer:plaintext` → 📝 Text badge
