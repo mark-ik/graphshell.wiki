@@ -146,6 +146,7 @@
           - [DEVELOPER_GUIDE](design_docs/archive_docs/checkpoint_2026-02-27/graphshell_docs/technical_architecture/DEVELOPER_GUIDE)
         - **testing**
           - [VALIDATION_TESTING](design_docs/archive_docs/checkpoint_2026-02-27/graphshell_docs/testing/VALIDATION_TESTING)
+      - [2026-02-27_planning_register_historical_tail_archive_receipt](design_docs/archive_docs/checkpoint_2026-02-27/2026-02-27_planning_register_historical_tail_archive_receipt)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
@@ -179,6 +180,7 @@
       - [2026-02-26_test_infrastructure_improvement_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-26_test_infrastructure_improvement_plan)
       - [2026-02-26_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-26_visual_tombstones_plan)
       - [2026-02-27_egui_wgpu_custom_canvas_migration_strategy](design_docs/graphshell_docs/implementation_strategy/2026-02-27_egui_wgpu_custom_canvas_migration_strategy)
+      - [2026-02-27_roadmap_lane_19_readiness_plan](design_docs/graphshell_docs/implementation_strategy/2026-02-27_roadmap_lane_19_readiness_plan)
       - [2026-02-27_ux_baseline_done_definition](design_docs/graphshell_docs/implementation_strategy/2026-02-27_ux_baseline_done_definition)
       - [2026-02-27_workbench_frame_tile_interaction_spec](design_docs/graphshell_docs/implementation_strategy/2026-02-27_workbench_frame_tile_interaction_spec)
       - [2026-02-28_command_surface_interaction_spec](design_docs/graphshell_docs/implementation_strategy/2026-02-28_command_surface_interaction_spec)
