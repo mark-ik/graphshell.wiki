@@ -263,6 +263,7 @@
         - [workbench_frame_tile_interaction_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_frame_tile_interaction_spec)
       - [2026-02-27_ux_baseline_done_definition](design_docs/graphshell_docs/implementation_strategy/2026-02-27_ux_baseline_done_definition)
       - [2026-02-28_current_milestone_ux_contract_checklist](design_docs/graphshell_docs/implementation_strategy/2026-02-28_current_milestone_ux_contract_checklist)
+      - [2026-02-28_stabilization_progress_receipt](design_docs/graphshell_docs/implementation_strategy/2026-02-28_stabilization_progress_receipt)
       - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_contract_register)
       - [2026-02-28_ux_issue_domain_map](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_issue_domain_map)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
