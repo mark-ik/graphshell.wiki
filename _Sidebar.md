@@ -151,6 +151,7 @@
       - [2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt)
       - [2026-03-01_issue_171_compositor_chaos_mode_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_171_compositor_chaos_mode_receipt)
       - [2026-03-01_issue_175_content_open_routing_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_175_content_open_routing_receipt)
+      - [2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
