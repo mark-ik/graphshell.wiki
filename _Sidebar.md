@@ -178,6 +178,7 @@
       - **aspect_render**
         - [2026-02-20_embedder_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-20_embedder_decomposition_plan)
         - [2026-02-27_egui_wgpu_custom_canvas_migration_strategy](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-27_egui_wgpu_custom_canvas_migration_strategy)
+        - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
       - **canvas**
@@ -303,6 +304,7 @@
       - [2026-02-28_navigation_semantics_mental_models_research](design_docs/graphshell_docs/research/2026-02-28_navigation_semantics_mental_models_research)
       - [2026-02-28_performance_visual_scaling_research_agenda](design_docs/graphshell_docs/research/2026-02-28_performance_visual_scaling_research_agenda)
       - [2026-02-28_viewer_backend_research_agenda](design_docs/graphshell_docs/research/2026-02-28_viewer_backend_research_agenda)
+      - [2026-03-01_webrender_wgpu_renderer_research](design_docs/graphshell_docs/research/2026-03-01_webrender_wgpu_renderer_research)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
