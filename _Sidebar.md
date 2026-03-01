@@ -152,6 +152,7 @@
       - [2026-03-01_issue_171_compositor_chaos_mode_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_171_compositor_chaos_mode_receipt)
       - [2026-03-01_issue_175_content_open_routing_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_175_content_open_routing_receipt)
       - [2026-03-01_issue_180_bridge_probe_instrumentation_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_probe_instrumentation_receipt)
+      - [2026-03-01_issue_180_bridge_spike_export_harness_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_export_harness_receipt)
       - [2026-03-01_issue_180_bridge_spike_sample_schema_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_sample_schema_receipt)
       - [2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt)
   - **graphshell_docs**
