@@ -151,6 +151,7 @@
       - [2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt)
       - [2026-03-01_issue_171_compositor_chaos_mode_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_171_compositor_chaos_mode_receipt)
       - [2026-03-01_issue_175_content_open_routing_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_175_content_open_routing_receipt)
+      - [2026-03-01_issue_180_bridge_diagnostics_wishlist_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_diagnostics_wishlist_receipt)
       - [2026-03-01_issue_180_bridge_probe_instrumentation_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_probe_instrumentation_receipt)
       - [2026-03-01_issue_180_bridge_spike_export_harness_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_export_harness_receipt)
       - [2026-03-01_issue_180_bridge_spike_run_01_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_run_01_receipt)
