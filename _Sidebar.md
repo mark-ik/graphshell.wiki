@@ -149,6 +149,7 @@
       - [2026-02-27_planning_register_historical_tail_archive_receipt](design_docs/archive_docs/checkpoint_2026-02-27/2026-02-27_planning_register_historical_tail_archive_receipt)
     - **checkpoint_2026-03-01**
       - [2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt)
+      - [2026-03-01_issue_171_compositor_chaos_mode_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_171_compositor_chaos_mode_receipt)
       - [2026-03-01_issue_175_content_open_routing_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_175_content_open_routing_receipt)
   - **graphshell_docs**
     - **design**
