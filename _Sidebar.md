@@ -156,6 +156,7 @@
       - [2026-03-01_issue_180_bridge_spike_export_harness_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_export_harness_receipt)
       - [2026-03-01_issue_180_bridge_spike_run_01_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_run_01_receipt)
       - [2026-03-01_issue_180_bridge_spike_run_02_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_run_02_receipt)
+      - [2026-03-01_issue_180_bridge_spike_run_03_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_run_03_receipt)
       - [2026-03-01_issue_180_bridge_spike_sample_schema_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_sample_schema_receipt)
       - [2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt)
       - [2026-03-01_issue_180_scissor_box_restoration_fix_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_scissor_box_restoration_fix_receipt)
