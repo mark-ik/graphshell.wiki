@@ -175,12 +175,14 @@
         - [settings_and_control_surfaces_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/settings_and_control_surfaces_spec)
       - **aspect_input**
         - [ASPECT_INPUT](design_docs/graphshell_docs/implementation_strategy/aspect_input/ASPECT_INPUT)
+        - [input_interaction_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/input_interaction_spec)
       - **aspect_render**
         - [2026-02-20_embedder_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-20_embedder_decomposition_plan)
         - [2026-02-27_egui_wgpu_custom_canvas_migration_strategy](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-27_egui_wgpu_custom_canvas_migration_strategy)
         - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
+        - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
       - **canvas**
         - [2026-02-20_node_badge_and_tagging_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-02-20_node_badge_and_tagging_plan)
         - [2026-02-22_multi_graph_pane_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-02-22_multi_graph_pane_plan)
