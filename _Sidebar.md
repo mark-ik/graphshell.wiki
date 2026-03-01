@@ -178,6 +178,7 @@
         - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-02-25_progressive_lens_and_physics_binding_plan)
         - [2026-02-27_roadmap_lane_19_readiness_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-02-27_roadmap_lane_19_readiness_plan)
         - [2026-02-27_viewdimension_acceptance_contract](design_docs/graphshell_docs/implementation_strategy/canvas/2026-02-27_viewdimension_acceptance_contract)
+        - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/canvas/agent_derived_edges_spec)
         - [CANVAS](design_docs/graphshell_docs/implementation_strategy/canvas/CANVAS)
         - [graph_node_edge_interaction_spec](design_docs/graphshell_docs/implementation_strategy/canvas/graph_node_edge_interaction_spec)
         - [layout_behaviors_and_physics_spec](design_docs/graphshell_docs/implementation_strategy/canvas/layout_behaviors_and_physics_spec)
@@ -203,6 +204,7 @@
         - [2026-02-20_edge_traversal_impl_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-02-20_edge_traversal_impl_plan)
         - [edge_traversal_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/edge_traversal_spec)
         - [history_timeline_and_temporal_navigation_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/history_timeline_and_temporal_navigation_spec)
+        - [node_audit_log_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/node_audit_log_spec)
         - [SUBSYSTEM_HISTORY](design_docs/graphshell_docs/implementation_strategy/subsystem_history/SUBSYSTEM_HISTORY)
       - **subsystem_mods**
         - [SUBSYSTEM_MODS](design_docs/graphshell_docs/implementation_strategy/subsystem_mods/SUBSYSTEM_MODS)
