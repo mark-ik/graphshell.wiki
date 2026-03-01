@@ -282,6 +282,7 @@
       - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_contract_register)
       - [2026-02-28_ux_issue_domain_map](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_issue_domain_map)
       - [2026-03-01_backend_bridge_contract_c_plus_f_receipt](design_docs/graphshell_docs/implementation_strategy/2026-03-01_backend_bridge_contract_c_plus_f_receipt)
+      - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/graphshell_docs/implementation_strategy/2026-03-01_webrender_readiness_gate_feature_guardrails)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
