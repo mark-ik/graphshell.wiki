@@ -147,6 +147,8 @@
         - **testing**
           - [VALIDATION_TESTING](design_docs/archive_docs/checkpoint_2026-02-27/graphshell_docs/testing/VALIDATION_TESTING)
       - [2026-02-27_planning_register_historical_tail_archive_receipt](design_docs/archive_docs/checkpoint_2026-02-27/2026-02-27_planning_register_historical_tail_archive_receipt)
+    - **checkpoint_2026-03-01**
+      - [2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt)
   - **graphshell_docs**
     - **design**
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
