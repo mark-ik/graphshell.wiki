@@ -43,7 +43,7 @@
 
 | Capability family | Lifecycle | Timing gate | UxTree readiness | Primary authority | Notes |
 |---|---|---|---|---|---|
-| Three-phase event dispatch | Planned | Pre-renderer/WGPU required | Yellow | `2026-03-01_ux_migration_design_spec.md` + `aspect_input/input_interaction_spec.md` | Needs dedicated dispatch contract in UX semantics or expanded canonical UxTree routing table |
+| Three-phase event dispatch | Current | Pre-renderer/WGPU required | Green | `2026-03-01_ux_migration_design_spec.md` + `aspect_input/input_interaction_spec.md` + `subsystem_ux_semantics/ux_event_dispatch_spec.md` | Baseline capture/target/bubble/default dispatch scaffolding and modal isolation diagnostics are implemented with targeted orchestration tests (`#261`, `#269`) |
 | UxTree authority trajectory (UX source of truth) | Planned | Pre-renderer/WGPU required | Yellow | `2026-03-01_ux_migration_design_spec.md` §3.3 + `subsystem_ux_semantics/ux_tree_and_probe_spec.md` | Requires staged convergence roadmap with explicit non-goals |
 | Faceted filter schema + operations | Planned | Pre-networking required | Red | `2026-03-01_ux_migration_design_spec.md` | Missing dedicated canonical Faceted Filter Surface spec |
 | Facet rail + Enter-to-pane routing | Planned | Pre-networking required | Red | `2026-03-01_ux_migration_design_spec.md` | Missing Facet Pane Routing spec (input/focus/pane-target semantics) |
@@ -61,10 +61,10 @@
 | Viewer fallback/degraded-state clarity | Current | Pre-renderer/WGPU required | Yellow | `viewer/viewer_presentation_and_fallback_spec.md` | Placeholder-state UX and diagnostics messaging still needs scenario hardening |
 | UxTree/UxProbe runtime contracts | Current | Pre-renderer/WGPU required | Green | `subsystem_ux_semantics/ux_tree_and_probe_spec.md` | Core C1–C5 + probe contracts are canonical |
 | UxScenario/UxHarness deterministic UX testing | Current | Pre-renderer/WGPU required | Green | `subsystem_ux_semantics/ux_scenario_and_harness_spec.md` | CI-required core scenarios already specified |
-| UX integration deliverables (D1-D5) | Planned | Pre-renderer/WGPU required | Yellow | UX integration research + canonical spec family | D1 (`#292`), D2 (`#293`), and D3 (`#294`) canonical artifacts are now merged; D4-D5 remain tracked by `#295`-`#296` |
-| IA/predictability/discoverability closure bundle | Planned | Pre-renderer/WGPU required | Yellow | command/focus/workbench specs + UX research | `#300` deterministic focus/selection mapping is codified in focus spec; remaining closure tracked by `#297` and `#299` |
-| Accessibility closure bundle (beyond baseline) | Planned | Pre-renderer/WGPU required | Yellow | accessibility/focus/viewer specs + UX research | Tracked by `#298`, `#301`; includes reduced-motion and keyboard-trap hardening |
-| Canonical docs parity audit | Planned | Pre-renderer/WGPU required | Green | control-plane + coverage matrix + lifecycle register | Tracked by `#302`; keeps research/issues/specs synchronized |
+| UX integration deliverables (D1-D5) | Current | Pre-renderer/WGPU required | Green | UX integration research + canonical spec family | D1 (`#292`) through D5 (`#296`) canonical artifacts are merged and linked into the control-plane/parity triad |
+| IA/predictability/discoverability closure bundle | Current | Pre-renderer/WGPU required | Green | command/focus/workbench specs + UX research | `#297` discoverability, `#299` IA scope/label disambiguation, and `#300` predictability closure are implemented with canonical focus/workbench contracts and targeted deterministic-focus tests |
+| Accessibility closure bundle (beyond baseline) | Current | Pre-renderer/WGPU required | Green | accessibility/focus/viewer specs + UX research | `#298` graph keyboard-focus + naming baseline evidence and `#301` closure evidence (reduced-motion guardrails, contrast/target-size audit artifact, keyboard-trap validation) are merged |
+| Canonical docs parity audit | Current | Pre-renderer/WGPU required | Green | control-plane + coverage matrix + lifecycle register | `#302` baseline parity pass is closed; maintain synchronization as ongoing policy |
 
 ---
 
@@ -97,7 +97,8 @@ observable, and contract-driven.
 
 ### 3.2 Pre-WGPU closure checklist (canonical gate)
 
-- [ ] Event dispatch contract closure: `#261`, `#269`.
+- [x] Event dispatch contract closure: `#261`, `#269`.
+`#261` + `#269` baseline dispatch contract closure is implemented with deterministic phase sequencing, modal isolation consumption behavior, and fallback diagnostics coverage.
 - [x] Radial geometry/overflow closure: `#263`, `#270`.
 - [ ] Canvas interaction invariants closure (selection/lasso/zoom/edge focus): `#271`, `#173`, `#185`, `#102`, `#104`, `#101`, `#103`.
 `#271` now contributes explicit canonical invariants for lasso/zoom/edge-focus and targeted diagnostics coverage; this grouped checklist item remains open pending companion issues.
@@ -105,11 +106,14 @@ observable, and contract-driven.
 `#162` overlay affordance policy per `TileRenderMode` is implemented at compositor boundary, and `#188` now adds explicit user-visible degraded/fallback reasons + recovery affordances with diagnostics receipts.
 - [ ] UxHarness critical-path evidence closure: `#251`, `#257`, `#273`.
 - [ ] UxTree authority trajectory gate closure: `#272`.
-- [ ] UX integration deliverables closure: `#292`, `#293`, `#294`, `#295`, `#296`.
-`#292` command semantics matrix is present at `graphshell_docs/design/command_semantics_matrix.md`, `#293` focus/selection interaction contract is merged into canonical focus/workbench specs, and `#294` surface behavior policy is present at `graphshell_docs/design/surface_behavior_spec.md`; grouped checklist remains open until D4-D5 close.
-- [ ] IA/predictability/discoverability closure bundle: `#297`, `#299`, `#300`.
-- [ ] Accessibility closure bundle: `#298`, `#301`.
-- [ ] Canonical docs parity audit closure: `#302`.
+- [x] UX integration deliverables closure: `#292`, `#293`, `#294`, `#295`, `#296`.
+`#292` command semantics matrix, `#293` focus/selection interaction contract, `#294` surface behavior policy, `#295` accessibility baseline checklist, and `#296` telemetry plan are present in canonical design/spec docs.
+- [x] IA/predictability/discoverability closure bundle: `#297`, `#299`, `#300`.
+`#297` discoverability closure (empty-state inventory + disabled-action explanations with regression checks), `#299` IA object-action scope/label disambiguation closure, and `#300` predictability closure (selection/focus mapping + return-path validation) are implemented and linked in canonical surface/command/workbench behavior docs.
+- [x] Accessibility closure bundle: `#298`, `#301`.
+`#298` deterministic graph keyboard traversal + graph canvas naming baseline is implemented with targeted unit tests and checklist delta evidence; `#301` closure bundle evidence is already merged.
+- [x] Canonical docs parity audit closure: `#302`.
+`#302` baseline parity pass is closed; control-plane, coverage matrix, and lifecycle register are aligned to current issue and deliverable state.
 - [ ] Terminology reinterpretation pass complete in affected canonical docs:
 	- "Magnetic zones" language reframed to frame-affinity behavior.
 	- Context-menu-primary language reframed to Command Palette contextual mode.
@@ -130,7 +134,9 @@ observable, and contract-driven.
 | `subsystem_focus/focus_and_region_navigation_spec.md` | `#140`, `#174`, `#187`, `#189`, `#103` | Focus-domain primary/support mapping from UX control-plane; represented in milestone domains, not as a separate checklist bullet |
 | `workbench/workbench_frame_tile_interaction_spec.md` | `#293`, `#300` | Cross-tree focus/selection integration anchor for routing/activation semantics and return-path linkage |
 | `graphshell_docs/design/command_semantics_matrix.md` | `#292`, `#299` | D1 canonical action semantics matrix; IA scope clarity and future surface expansion remain linked to IA closure work |
-| `graphshell_docs/design/surface_behavior_spec.md` | `#294`, `#297` | D3 canonical surface behavior policy (scroll/overflow/resize/empty/loading/error/lifecycle); discoverability refinement remains linked to `#297` |
+| `graphshell_docs/design/surface_behavior_spec.md` | `#294`, `#297` | D3 canonical surface behavior policy plus discoverability addendum (empty-state inventory + disabled-action explanation policy + implementation/test linkage) |
+| `graphshell_docs/design/accessibility_baseline_checklist.md` | `#295`, `#298`, `#301` | D4 canonical WCAG A/AA baseline checklist with initial screen-reader matrix; `#298` and `#301` closure evidence deltas are now recorded |
+| `graphshell_docs/design/ux_telemetry_plan.md` | `#296` | D5 canonical telemetry metric register with channel/probe mapping, baseline targets, and wired diagnostics evidence |
 | UX integration research deliverables (`D1`-`D5`) | `#292`, `#293`, `#294`, `#295`, `#296` | Command semantics, interaction contract, surface behavior, accessibility baseline, telemetry plan |
 | Canonical docs parity | `#302` | Keep control-plane/matrix/lifecycle synchronized with research and issue state |
 
@@ -196,7 +202,7 @@ the coverage matrix gate and this lifecycle gate are green for that row.
 - **Canvas interaction invariants** (selection/lasso/zoom/edge focus): `#271`, `#173`, `#185`, `#102`, `#104`, `#101`, `#103`
 - **Viewer fallback/degraded-state clarity**: `#188`, `#162`
 - **UX integration deliverables**: `#292`, `#293`, `#294`, `#295`, `#296`
-- **IA/predictability/discoverability bundle**: `#297`, `#299`, `#300`
+- **IA/predictability/discoverability bundle**: `#299`, `#300`
 - **Accessibility closure bundle**: `#298`, `#301`
 - **Canonical docs parity audit**: `#302`
 - **UxHarness critical-path evidence**: `#251`, `#257`, `#273`

@@ -42,7 +42,7 @@
 
 | UX migration feature | Primary source section | Current spec anchors | Coverage | Three-tree gate | Action needed |
 |---|---|---|---|---|---|
-| Three-phase event dispatch | UX migration §3.2, §7 | `aspect_input/input_interaction_spec.md`, `subsystem_ux_semantics/ux_tree_and_probe_spec.md`, `subsystem_ux_semantics/ux_event_dispatch_spec.md` | Yellow | Partial | Implement + validate dispatch spec via `#261` + `#269` |
+| Three-phase event dispatch | UX migration §3.2, §7 | `aspect_input/input_interaction_spec.md`, `subsystem_ux_semantics/ux_tree_and_probe_spec.md`, `subsystem_ux_semantics/ux_event_dispatch_spec.md` | Green | Pass | Baseline dispatch contract closure implemented and validated via `#261` + `#269` (phase sequencing, modal isolation, fallback diagnostics, shortcut capture tests) |
 | UxTree as UX source of truth trajectory | UX migration §3.3 | `subsystem_ux_semantics/ux_tree_and_probe_spec.md` | Yellow | Partial (trajectory defined, migration gates not fully staged) | Add **UxTree Convergence Roadmap** spec with gated milestones and non-goals |
 | Faceted node schema (PMEST) | UX migration §4.1 | UX migration only | Red | Missing | Create **Faceted Filter Surface Spec** (schema, operators, index strategy, result model) |
 | Faceted filter operations | UX migration §4.2 | UX migration only | Red | Missing | Same as above; include acceptance tests and omnibar/palette integration |
@@ -65,11 +65,11 @@
 | LOD semantic zoom policy | UX migration §6.3 | `canvas/graph_node_edge_interaction_spec.md` (partial), UxTree C5 in `ux_tree_and_probe_spec.md` | Yellow | Partial | Add explicit LOD threshold contract to canonical canvas spec and UxTree emission contract cross-link |
 | Modal isolation and focus return | UX migration §7.3 | `aspect_input/input_interaction_spec.md`, `subsystem_focus/focus_and_region_navigation_spec.md`, UxTree spec | Yellow | Partial | Add shared modal isolation contract table across Input + Focus + UxTree specs |
 | Command Semantics Matrix deliverable | UX integration research §10 D1 | `../design/command_semantics_matrix.md`, `aspect_command/command_surface_interaction_spec.md`, UX register family | Green | Pass | `#292` canonical matrix landed; keep matrix synchronized with `ActionRegistry`/dispatch changes |
-| Focus/Selection Interaction Contract deliverable | UX integration research §10 D2 | `subsystem_focus/focus_and_region_navigation_spec.md`, `workbench/workbench_frame_tile_interaction_spec.md` | Green | Pass | `#293` deliverable contract merged (selection scope, ownership map, handoff/arbitration rules, checklist + test references); keep runtime predictability hardening tracked in `#300` |
-| Surface Behavior Spec deliverable | UX integration research §10 D3 | `../design/surface_behavior_spec.md`, command/workbench/viewer specs | Green | Pass | `#294` canonical surface behavior spec is merged with policy + implementation checklist; discoverability follow-through remains tracked in `#297` |
-| Accessibility Baseline Checklist deliverable | UX integration research §10 D4 | `subsystem_accessibility/SUBSYSTEM_ACCESSIBILITY.md` (policy), focus/viewer specs | Red | Missing | Create checklist via `#295`; implement graph a11y path via `#298` + `#301` |
-| UX Telemetry Plan deliverable | UX integration research §10 D5 | diagnostics registry + UxProbe/UxHarness specs (partial) | Red | Missing | Create telemetry plan via `#296` and wire initial metric path |
-| Docs parity audit deliverable mapping | UX integration research §13 + control-plane ops | control-plane + matrix + lifecycle register | Yellow | Partial | Keep canonical parity synchronized via `#302` |
+| Focus/Selection Interaction Contract deliverable | UX integration research §10 D2 | `subsystem_focus/focus_and_region_navigation_spec.md`, `workbench/workbench_frame_tile_interaction_spec.md` | Green | Pass | `#293` deliverable contract merged (selection scope, ownership map, handoff/arbitration rules, checklist + test references); `#300` predictability closure is implemented with deterministic focus/selection mapping and return-path test evidence |
+| Surface Behavior Spec deliverable | UX integration research §10 D3 | `../design/surface_behavior_spec.md`, command/workbench/viewer specs | Green | Pass | `#294` canonical surface behavior spec is merged with policy + implementation checklist; discoverability addendum and implementation linkage are now closed via `#297` |
+| Accessibility Baseline Checklist deliverable | UX integration research §10 D4 | `../design/accessibility_baseline_checklist.md`, `subsystem_accessibility/SUBSYSTEM_ACCESSIBILITY.md`, focus/viewer specs | Green | Pass | `#295` canonical WCAG A/AA checklist is merged with initial screen-reader matrix; `#298` graph keyboard-focus + naming baseline evidence and `#301` closure evidence (reduced-motion guardrails, contrast/target-size audit, keyboard-trap validation) are recorded |
+| UX Telemetry Plan deliverable | UX integration research §10 D5 | `../design/ux_telemetry_plan.md`, diagnostics registry + UxProbe/UxHarness specs | Green | Pass | `#296` canonical telemetry plan is merged with metric-channel-target mapping and wired diagnostics evidence (`ux:navigation_violation` / `ux:navigation_transition`) |
+| Docs parity audit deliverable mapping | UX integration research §13 + control-plane ops | control-plane + matrix + lifecycle register | Green | Pass | `#302` parity audit baseline is closed; keep control-plane/matrix/lifecycle synchronized as maintenance |
 
 ---
 
@@ -138,7 +138,7 @@ UX migration is complete when:
 - `#299` — IA object-action scope audit + label disambiguation.
 - `#300` — Predictability closure: selection truth + focus/active-pane mapping.
 - `#301` — Accessibility closure bundle (reduced motion, contrast/target-size, keyboard trap).
-- `#302` — Canonical docs parity audit against UX integration research.
+- `#302` — Canonical docs parity audit against UX integration research (closed baseline pass).
 
 ---
 

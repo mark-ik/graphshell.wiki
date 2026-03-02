@@ -165,9 +165,11 @@
       - [2026-03-01_issue_180_scissor_box_restoration_fix_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_scissor_box_restoration_fix_receipt)
   - **graphshell_docs**
     - **design**
+      - [accessibility_baseline_checklist](design_docs/graphshell_docs/design/accessibility_baseline_checklist)
       - [command_semantics_matrix](design_docs/graphshell_docs/design/command_semantics_matrix)
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
       - [surface_behavior_spec](design_docs/graphshell_docs/design/surface_behavior_spec)
+      - [ux_telemetry_plan](design_docs/graphshell_docs/design/ux_telemetry_plan)
     - **implementation_strategy**
       - **aspect_command**
         - [ASPECT_COMMAND](design_docs/graphshell_docs/implementation_strategy/aspect_command/ASPECT_COMMAND)
@@ -348,6 +350,8 @@
       - [VERSO_AS_PEER](design_docs/graphshell_docs/technical_architecture/VERSO_AS_PEER)
       - [VERSO_SERVO_ARCHITECTURE](design_docs/graphshell_docs/technical_architecture/VERSO_SERVO_ARCHITECTURE)
     - **testing**
+      - [2026-03-02_accessibility_closure_bundle_audit_301](design_docs/graphshell_docs/testing/2026-03-02_accessibility_closure_bundle_audit_301)
+      - [2026-03-02_graph_canvas_keyboard_focus_audit_298](design_docs/graphshell_docs/testing/2026-03-02_graph_canvas_keyboard_focus_audit_298)
       - [test_guide](design_docs/graphshell_docs/testing/test_guide)
   - **verse_docs**
     - **implementation_strategy**

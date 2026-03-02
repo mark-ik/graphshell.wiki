@@ -13,6 +13,8 @@
 - `2026-02-28_ux_contract_register.md`
 - `../../research/2026-03-02_ux_integration_research.md`
 - `../../design/surface_behavior_spec.md`
+- `../../design/accessibility_baseline_checklist.md`
+- `../../design/ux_telemetry_plan.md`
 - `../2026-03-01_ux_migration_feature_spec_coverage_matrix.md`
 - `../2026-03-01_ux_migration_lifecycle_audit_register.md`
 - `ux_tree_and_probe_spec.md`
@@ -73,7 +75,7 @@ Validation gate:
 6. **Selection and viewer clarity**
    - `#185`, `#102`, `#162`, `#188`
 7. **UX integration deliverables and parity**
-   - `#292`, `#293`, `#294`, `#295`, `#296`, `#297`, `#298`, `#299`, `#300`, `#301`, `#302`
+   - `#292`, `#293`, `#294`, `#295`, `#296`, `#297`, `#298`, `#299`, `#300`, `#301`
 
 ### 3.2 Exit questions
 
@@ -120,7 +122,7 @@ Issue status classes:
 
 ### 4.4A UX Semantics and Automation
 
-- Primary: `#251`, `#257`, `#269`, `#272`, `#273`
+- Primary: `#251`, `#257`, `#261`, `#269`, `#272`, `#273`
 - Support: `#246`, `#247`, `#248`, `#249`, `#250`
 
 ### 4.5 Viewer Presentation and Fallback
@@ -136,7 +138,16 @@ Issue status classes:
 ### 4.7 UX Integration Deliverables and Docs Parity
 
 - Primary: `#292`, `#293`, `#294`, `#295`, `#296`, `#297`, `#298`, `#299`, `#300`, `#301`
-- Support: `#302`
+- Support: `#302` (closed parity audit baseline)
+
+### 4.8 Open Gaps Matrix (Critical / High / Medium)
+
+| Severity | Gap slice | Issue links |
+|---|---|---|
+| Critical | Core canvas interaction invariants full closure (selection/lasso/zoom/edge focus) | `#173`, `#185`, `#102`, `#104`, `#101`, `#103`, `#271` |
+| High | UxHarness critical-path evidence and UxTree authority trajectory gate | `#251`, `#257`, `#273`, `#272` |
+| High | Inter-workbench semantics and WorkbenchProfile composition contracts | `#174`, `#186`, `#187`, `#118`, `#119` |
+| Medium | Readability/adaptation portfolio expansion and post-switch interaction tuning | `#180`, `#181`, `#182` |
 
 ---
 
@@ -158,6 +169,6 @@ For any UX issue/PR touching current milestone semantics:
 1. Update this control-plane doc when priority/status/domain changes.
 2. Update `../2026-03-01_ux_migration_feature_spec_coverage_matrix.md` for spec ownership + three-tree status.
 3. Update `../2026-03-01_ux_migration_lifecycle_audit_register.md` for lifecycle stage + timing gate.
-4. Keep `#302` parity mapping current when UX research deliverables or closure statuses change.
+4. Keep parity mapping current when UX research deliverables or closure statuses change (`#302` establishes the baseline audit pass).
 
 A UX slice is not considered done until all three artifacts agree.
