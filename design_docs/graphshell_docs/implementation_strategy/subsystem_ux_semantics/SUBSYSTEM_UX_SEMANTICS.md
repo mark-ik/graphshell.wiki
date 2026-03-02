@@ -14,6 +14,20 @@
 - `../subsystem_diagnostics/2026-02-26_test_infrastructure_improvement_plan.md` (T1/T2 infrastructure — Phase 0 prerequisite)
 - `PLANNING_REGISTER.md`
 
+**Policy authority**: This file is the single canonical policy authority for the UX Semantics subsystem.
+Supporting UX-semantics docs may refine contracts, interfaces, and execution details, but must defer policy authority to this file.
+Policy in this file should be distilled from canonical specs and accepted research conclusions.
+
+---
+
+## 0A. Subsystem Policies
+
+1. **Canonical-ux-tree policy**: UxTree is the authoritative machine-readable model of native Graphshell UI semantics.
+2. **Contract-verification policy**: UX contract violations must be expressible as deterministic probe/assertion results.
+3. **Snapshot-regression policy**: Structural UX changes require explicit snapshot/contract updates rather than silent drift.
+4. **Bridge-separation policy**: UxBridge transports test/control commands but does not become semantic owner of UX policy.
+5. **Accessibility-alignment policy**: UX semantics and accessibility mapping must stay aligned without duplicating ownership.
+
 ---
 
 ## 1. Why This Exists

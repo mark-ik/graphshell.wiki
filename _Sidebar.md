@@ -175,6 +175,7 @@
         - [2026-02-20_settings_architecture_plan](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-02-20_settings_architecture_plan)
         - [2026-02-24_control_ui_ux_plan](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-02-24_control_ui_ux_plan)
         - [2026-02-26_stabilization_control_ui_issue_stubs_from_user_report](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-02-26_stabilization_control_ui_issue_stubs_from_user_report)
+        - [2026-03-02_graphshell_profile_registry_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-03-02_graphshell_profile_registry_spec)
         - [ASPECT_CONTROL](design_docs/graphshell_docs/implementation_strategy/aspect_control/ASPECT_CONTROL)
         - [settings_and_control_surfaces_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/settings_and_control_surfaces_spec)
       - **aspect_input**
@@ -281,6 +282,8 @@
         - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-25_interactive_html_export_plan)
         - [2026-02-26_composited_viewer_pass_contract](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-26_composited_viewer_pass_contract)
         - [2026-02-26_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-26_visual_tombstones_plan)
+        - [2026-03-02_filesystem_ingest_graph_mapping_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-02_filesystem_ingest_graph_mapping_plan)
+        - [2026-03-02_unified_source_directory_mapping_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-02_unified_source_directory_mapping_plan)
         - [clipping_and_dom_extraction_spec](design_docs/graphshell_docs/implementation_strategy/viewer/clipping_and_dom_extraction_spec)
         - [node_lifecycle_and_runtime_reconcile_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_lifecycle_and_runtime_reconcile_spec)
         - [universal_content_model_spec](design_docs/graphshell_docs/implementation_strategy/viewer/universal_content_model_spec)
@@ -327,6 +330,7 @@
       - [2026-02-28_viewer_backend_research_agenda](design_docs/graphshell_docs/research/2026-02-28_viewer_backend_research_agenda)
       - [2026-03-01_servo_script_engine_alternatives](design_docs/graphshell_docs/research/2026-03-01_servo_script_engine_alternatives)
       - [2026-03-01_webrender_wgpu_renderer_research](design_docs/graphshell_docs/research/2026-03-01_webrender_wgpu_renderer_research)
+      - [2026-03-02_ux_integration_research](design_docs/graphshell_docs/research/2026-03-02_ux_integration_research)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)

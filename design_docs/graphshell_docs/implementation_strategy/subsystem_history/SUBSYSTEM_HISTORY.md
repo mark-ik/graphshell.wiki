@@ -13,6 +13,20 @@
 - `PLANNING_REGISTER.md` (temporal navigation adoption + Stage F append notes)
 **Related**: `SUBSYSTEM_STORAGE.md` (archive/WAL correctness), `SUBSYSTEM_DIAGNOSTICS.md` (timeline observability)
 
+**Policy authority**: This file is the single canonical policy authority for the History subsystem.
+Supporting history docs may refine contracts, interfaces, and execution details, but must defer policy authority to this file.
+Policy in this file should be distilled from canonical specs and accepted research conclusions.
+
+---
+
+## 0A. Subsystem Policies
+
+1. **Temporal-integrity policy**: Traversal capture ordering and archive transfer correctness are mandatory invariants.
+2. **Replay-isolation policy**: Preview/replay paths must not mutate live graph truth or write unintended WAL entries.
+3. **Restoration policy**: Returning from temporal preview to present state must be deterministic and lossless.
+4. **Archive-fidelity policy**: Dissolved/archived traversal state must preserve identity and reconstructable timeline semantics.
+5. **Temporal-observability policy**: Timeline append/replay/restore failures must surface via explicit diagnostics and tests.
+
 ---
 
 ## 1. Why This Exists

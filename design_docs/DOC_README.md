@@ -40,7 +40,7 @@ It serves three goals:
 
 ## Design Docs Index
 
-Last updated: March 1, 2026
+Last updated: March 2, 2026
 Project status source: [../README.md](../README.md)
 
 ## Root Documents
@@ -64,6 +64,7 @@ Project status source: [../README.md](../README.md)
 - [graphshell_docs/research/STANDALONE_EXTRACTION.md](graphshell_docs/research/STANDALONE_EXTRACTION.md) - Standalone extraction notes.
 - [graphshell_docs/research/2026-03-01_webrender_wgpu_renderer_research.md](graphshell_docs/research/2026-03-01_webrender_wgpu_renderer_research.md) - WebRender wgpu renderer: spec, feasibility, QA strategy, upstreaming model, and upstream community state (byo-renderer, Mozilla wgpu-hal direction, GLSL→SPIR-V recommendation). Closes the technical definition of `#180` and feeds `#183` readiness gates.
 - [graphshell_docs/research/2026-03-01_servo_script_engine_alternatives.md](graphshell_docs/research/2026-03-01_servo_script_engine_alternatives.md) - Long-horizon research: Nova (Rust JS engine) + Cranelift JIT as a mozjs/SpiderMonkey replacement in Servo. Covers mozjs architecture, Nova DOD design, JIT options, ohim/Wasm plugin track, Servo AI policy, and scope comparison vs. WebRender wgpu work.
+- [graphshell_docs/research/2026-03-02_ux_integration_research.md](graphshell_docs/research/2026-03-02_ux_integration_research.md) - UX integration research: file tree + tile tree + UX tree. Seven-area gap analysis (IA, interaction semantics, predictability, discoverability, feedback/recovery, accessibility, density/overflow), priority matrix, five deliverable specs (Command Semantics Matrix, Interaction Contract, Surface Behavior Spec, Accessibility Baseline Checklist, UX Telemetry Plan).
 
 ### Graphshell Technical Architecture
 
@@ -89,6 +90,8 @@ Project status source: [../README.md](../README.md)
 - [graphshell_docs/implementation_strategy/2026-03-01_ux_migration_lifecycle_audit_register.md](graphshell_docs/implementation_strategy/2026-03-01_ux_migration_lifecycle_audit_register.md) - UX migration lifecycle register: current/planned/speculative audit with pre/post renderer/WGPU and networking timing gates plus UxTree automation readiness.
 - [graphshell_docs/implementation_strategy/2026-03-01_complete_feature_inventory.md](graphshell_docs/implementation_strategy/2026-03-01_complete_feature_inventory.md) - Complete cross-doc feature inventory with implemented/planned/speculative status and WGPU migration issue categorization.
 - [graphshell_docs/implementation_strategy/2026-03-02_scaffold_registry.md](graphshell_docs/implementation_strategy/2026-03-02_scaffold_registry.md) - Canonical machine-readable scaffold inventory (`[SCAFFOLD:<id>]`) and closure criteria.
+- [graphshell_docs/implementation_strategy/viewer/2026-03-02_filesystem_ingest_graph_mapping_plan.md](graphshell_docs/implementation_strategy/viewer/2026-03-02_filesystem_ingest_graph_mapping_plan.md) - Filesystem ingest feature plan with viewer-readiness gate, files→nodes / folders→frames mapping, and phased acceptance criteria.
+- [graphshell_docs/implementation_strategy/viewer/2026-03-02_unified_source_directory_mapping_plan.md](graphshell_docs/implementation_strategy/viewer/2026-03-02_unified_source_directory_mapping_plan.md) - Unified local/network/web directory-domain auto-mapping plan, gated by filesystem-ingest readiness.
 - [graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan.md](graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan.md) - WebRender wgpu renderer implementation plan (P0–P12): phased execution from dependency audit through production cutover, with per-phase validation, rollback posture, and readiness gate mapping.
 - [graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_event_dispatch_spec.md](graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_event_dispatch_spec.md) - Canonical UxTree event dispatch contract (capture/target/bubble/default, modal isolation, authority routing, diagnostics/test gates).
 - [graphshell_docs/implementation_strategy/aspect_command/radial_menu_geometry_and_overflow_spec.md](graphshell_docs/implementation_strategy/aspect_command/radial_menu_geometry_and_overflow_spec.md) - Canonical radial geometry/overflow/readability contract with deterministic ring assignment and CI test expectations.
@@ -97,6 +100,7 @@ Project status source: [../README.md](../README.md)
 - [graphshell_docs/implementation_strategy/canvas/graph_node_edge_interaction_spec.md](graphshell_docs/implementation_strategy/canvas/graph_node_edge_interaction_spec.md) - Canonical interaction contract for graph, node, edge, and camera semantics.
 - [graphshell_docs/implementation_strategy/aspect_command/command_surface_interaction_spec.md](graphshell_docs/implementation_strategy/aspect_command/command_surface_interaction_spec.md) - Canonical interaction contract for command surfaces and unified action invocation.
 - [graphshell_docs/implementation_strategy/aspect_input/input_interaction_spec.md](graphshell_docs/implementation_strategy/aspect_input/input_interaction_spec.md) - Canonical interaction contract for hardware input routing: context stack, binding resolution, chord/sequence recognition, remapping, cross-surface routing, and gamepad input.
+- [graphshell_docs/implementation_strategy/aspect_control/2026-03-02_graphshell_profile_registry_spec.md](graphshell_docs/implementation_strategy/aspect_control/2026-03-02_graphshell_profile_registry_spec.md) - General persisted `GraphshellProfile` contract (default profile, user-created profiles, persistence/migration/diagnostics).
 - [graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec.md](graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec.md) - Canonical backend abstraction contract: bridge mode enum, capability probe, Glow GL state isolation, wgpu texture handoff, fallback routing, Glow retirement conditions, and feature guardrails.
 - [graphshell_docs/implementation_strategy/subsystem_focus/focus_and_region_navigation_spec.md](graphshell_docs/implementation_strategy/subsystem_focus/focus_and_region_navigation_spec.md) - Canonical focus authority and region navigation contract.
 - [graphshell_docs/implementation_strategy/viewer/viewer_presentation_and_fallback_spec.md](graphshell_docs/implementation_strategy/viewer/viewer_presentation_and_fallback_spec.md) - Canonical viewer presentation, fallback, and degraded-state contract.

@@ -114,7 +114,7 @@ Status codes:
 | Camera sync between canonical views | 📋 Planned | |
 | Last-focused pane restoration | ✅ Done | `workbench/pane_presentation_and_locking_spec.md`; `subsystem_focus/focus_and_region_navigation_spec.md` |
 | Pane-close successor focus handoff | ✅ Done | Regression test coverage; `workbench/pane_presentation_and_locking_spec.md` |
-| WorkbenchProfile (keybindings + layout policy + mouse map) | 📋 Planned | Default profiles: Standard, Laptop, Accessibility, Touch, Power User |
+| WorkbenchProfile (keybindings + layout policy + mouse map) | 📋 Planned | Generalized under `GraphshellProfile`; default profile + user-created profiles in `aspect_control/2026-03-02_graphshell_profile_registry_spec.md` |
 | Workflow = Lens × WorkbenchProfile | 📋 Planned | `WorkflowRegistry` (future) |
 | Semantic gap principle (explicit registry/domain boundaries) | ✅ Done | Architectural governance rule |
 
@@ -157,6 +157,8 @@ Status codes:
 | CSV / data viewer | 📋 Planned | |
 | Settings viewer (EmbeddedEgui) | 📋 Planned | |
 | Markdown / plaintext viewer | 📋 Planned | Core Seed viewer |
+| Filesystem ingest (files→nodes, folders→frames, folder-tag links) | 📋 Planned | Blocked behind common document-viewer readiness; see `viewer/2026-03-02_filesystem_ingest_graph_mapping_plan.md` |
+| Unified source mapping (local/network/web domain-directory auto-map) | 📋 Planned | Depends on filesystem ingest readiness; includes configurable depth/granularity controls; see `viewer/2026-03-02_unified_source_directory_mapping_plan.md` |
 | Clipping tool (DOM element extraction to node) | 📋 Planned | Web page excerpt → new node |
 | Interactive HTML export with graph embedding | 🔭 Speculative | |
 | DOM inspection / element picker | 📋 Planned | |

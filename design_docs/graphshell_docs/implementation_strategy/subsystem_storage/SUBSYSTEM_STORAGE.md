@@ -13,6 +13,20 @@
 - `archive_docs/` — historical persistence plans (superseded by this document)
 **Related**: `SUBSYSTEM_SECURITY.md` §3.4 (cryptographic correctness invariants overlap)
 
+**Policy authority**: This file is the single canonical policy authority for the Storage subsystem.
+Supporting storage docs may refine contracts, interfaces, and execution details, but must defer policy authority to this file.
+Policy in this file should be distilled from canonical specs and accepted research conclusions.
+
+---
+
+## 0A. Subsystem Policies
+
+1. **Single-write-path policy**: Durable graph mutation must flow through canonical write paths; side-channel persistence writes are disallowed.
+2. **WAL-first integrity policy**: Journal and snapshot paths must remain consistent and recoverable under interruption/failure.
+3. **Roundtrip-safety policy**: Serialization/deserialization and schema evolution must preserve state or degrade explicitly.
+4. **Encryption-completeness policy**: Sensitive persistence keyspaces require mandated cryptographic handling with explicit failure behavior.
+5. **Recovery-observability policy**: Recovery/snapshot corruption, fallback, and repair paths must be diagnosable and test-backed.
+
 ---
 
 ## 1. Why This Exists

@@ -13,6 +13,20 @@
 - `archive_docs/checkpoint_2026-02-24/2026-02-24_step5_5_workspace_access_control.md` (archived Phase 1 implementation status)
 **Related**: `PLANNING_REGISTER.md` (P1/P2 priority tasks reference Phase 5.4/5.5 done gates)
 
+**Policy authority**: This file is the single canonical policy authority for the Security subsystem.
+Supporting security docs may refine contracts, interfaces, and execution details, but must defer policy authority to this file.
+Policy in this file should be distilled from canonical specs and accepted research conclusions.
+
+---
+
+## 0A. Subsystem Policies
+
+1. **Default-deny policy**: Access-control and grant evaluation defaults to deny when capability or trust evaluation is incomplete.
+2. **Intent-coverage policy**: Security-sensitive intents/operations require explicit grant matrix coverage before release.
+3. **Crypto-correctness policy**: At-rest and in-transit cryptographic requirements are mandatory boundaries, not optional enhancements.
+4. **Identity-trust policy**: Identity resolution and trust state must be explicit, versioned, and diagnosable.
+5. **Denial-observability policy**: Security denials, bypass attempts, and fallback paths must surface with structured diagnostics.
+
 ---
 
 ## 1. Why This Exists

@@ -11,6 +11,20 @@
 - `system/registry_runtime_spec.md`
 - `../subsystem_security/SUBSYSTEM_SECURITY.md`
 
+**Policy authority**: This file is the single canonical policy authority for the Mods subsystem.
+Supporting mods docs may refine contracts, interfaces, and execution details, but must defer policy authority to this file.
+Policy in this file should be distilled from canonical specs and accepted research conclusions.
+
+---
+
+## 0A. Subsystem Policies
+
+1. **Contracted-extension policy**: Mods extend existing registry contracts; they do not redefine core authority semantics.
+2. **Manifest-integrity policy**: `provides/requires` declarations are required and validated before activation.
+3. **Capability-boundary policy**: Native and WASM mods must remain within declared capability and sandbox constraints.
+4. **Lifecycle-observability policy**: Load/activate/unload/dependency outcomes and denial paths must be diagnosable.
+5. **Failure-containment policy**: Mod failure must degrade explicitly without silently corrupting registry state.
+
 ---
 
 ## 1. Purpose
