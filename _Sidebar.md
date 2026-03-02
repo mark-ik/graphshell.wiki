@@ -304,6 +304,7 @@
       - [2026-03-01_ux_migration_feature_spec_coverage_matrix](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_feature_spec_coverage_matrix)
       - [2026-03-01_ux_migration_lifecycle_audit_register](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_lifecycle_audit_register)
       - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/graphshell_docs/implementation_strategy/2026-03-01_webrender_readiness_gate_feature_guardrails)
+      - [2026-03-02_scaffold_registry](design_docs/graphshell_docs/implementation_strategy/2026-03-02_scaffold_registry)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
