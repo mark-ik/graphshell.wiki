@@ -148,6 +148,9 @@
           - [VALIDATION_TESTING](design_docs/archive_docs/checkpoint_2026-02-27/graphshell_docs/testing/VALIDATION_TESTING)
       - [2026-02-27_planning_register_historical_tail_archive_receipt](design_docs/archive_docs/checkpoint_2026-02-27/2026-02-27_planning_register_historical_tail_archive_receipt)
     - **checkpoint_2026-03-01**
+      - [2026-02-27_ux_baseline_done_definition](design_docs/archive_docs/checkpoint_2026-03-01/2026-02-27_ux_baseline_done_definition)
+      - [2026-02-28_current_milestone_ux_contract_checklist](design_docs/archive_docs/checkpoint_2026-03-01/2026-02-28_current_milestone_ux_contract_checklist)
+      - [2026-02-28_ux_issue_domain_map](design_docs/archive_docs/checkpoint_2026-03-01/2026-02-28_ux_issue_domain_map)
       - [2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_embedder_debt_host_ui_boundary_ownership_receipt)
       - [2026-03-01_issue_171_compositor_chaos_mode_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_171_compositor_chaos_mode_receipt)
       - [2026-03-01_issue_175_content_open_routing_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_175_content_open_routing_receipt)
@@ -167,6 +170,7 @@
       - **aspect_command**
         - [ASPECT_COMMAND](design_docs/graphshell_docs/implementation_strategy/aspect_command/ASPECT_COMMAND)
         - [command_surface_interaction_spec](design_docs/graphshell_docs/implementation_strategy/aspect_command/command_surface_interaction_spec)
+        - [radial_menu_geometry_and_overflow_spec](design_docs/graphshell_docs/implementation_strategy/aspect_command/radial_menu_geometry_and_overflow_spec)
       - **aspect_control**
         - [2026-02-20_settings_architecture_plan](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-02-20_settings_architecture_plan)
         - [2026-02-24_control_ui_ux_plan](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-02-24_control_ui_ux_plan)
@@ -179,6 +183,7 @@
       - **aspect_render**
         - [2026-02-20_embedder_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-20_embedder_decomposition_plan)
         - [2026-02-27_egui_wgpu_custom_canvas_migration_strategy](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-27_egui_wgpu_custom_canvas_migration_strategy)
+        - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_readiness_gate_feature_guardrails)
         - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
@@ -230,6 +235,14 @@
       - **subsystem_storage**
         - [storage_and_persistence_integrity_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_storage/storage_and_persistence_integrity_spec)
         - [SUBSYSTEM_STORAGE](design_docs/graphshell_docs/implementation_strategy/subsystem_storage/SUBSYSTEM_STORAGE)
+      - **subsystem_ux_semantics**
+        - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-02-28_ux_contract_register)
+        - [2026-03-01_automated_ux_testing_research](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-01_automated_ux_testing_research)
+        - [2026-03-01_ux_execution_control_plane](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-01_ux_execution_control_plane)
+        - [SUBSYSTEM_UX_SEMANTICS](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/SUBSYSTEM_UX_SEMANTICS)
+        - [ux_event_dispatch_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_event_dispatch_spec)
+        - [ux_scenario_and_harness_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_scenario_and_harness_spec)
+        - [ux_tree_and_probe_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_tree_and_probe_spec)
       - **system**
         - **register**
           - [action_registry_spec](design_docs/graphshell_docs/implementation_strategy/system/register/action_registry_spec)
@@ -269,22 +282,27 @@
         - [2026-02-26_composited_viewer_pass_contract](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-26_composited_viewer_pass_contract)
         - [2026-02-26_visual_tombstones_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-26_visual_tombstones_plan)
         - [clipping_and_dom_extraction_spec](design_docs/graphshell_docs/implementation_strategy/viewer/clipping_and_dom_extraction_spec)
+        - [node_lifecycle_and_runtime_reconcile_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_lifecycle_and_runtime_reconcile_spec)
         - [universal_content_model_spec](design_docs/graphshell_docs/implementation_strategy/viewer/universal_content_model_spec)
         - [VIEWER](design_docs/graphshell_docs/implementation_strategy/viewer/VIEWER)
         - [viewer_presentation_and_fallback_spec](design_docs/graphshell_docs/implementation_strategy/viewer/viewer_presentation_and_fallback_spec)
         - [visual_tombstones_spec](design_docs/graphshell_docs/implementation_strategy/viewer/visual_tombstones_spec)
+        - [webview_lifecycle_and_crash_recovery_spec](design_docs/graphshell_docs/implementation_strategy/viewer/webview_lifecycle_and_crash_recovery_spec)
         - [wry_integration_spec](design_docs/graphshell_docs/implementation_strategy/viewer/wry_integration_spec)
       - **workbench**
         - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
+        - [graph_first_frame_semantics_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graph_first_frame_semantics_spec)
         - [pane_chrome_and_promotion_spec](design_docs/graphshell_docs/implementation_strategy/workbench/pane_chrome_and_promotion_spec)
+        - [pane_presentation_and_locking_spec](design_docs/graphshell_docs/implementation_strategy/workbench/pane_presentation_and_locking_spec)
         - [WORKBENCH](design_docs/graphshell_docs/implementation_strategy/workbench/WORKBENCH)
         - [workbench_frame_tile_interaction_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_frame_tile_interaction_spec)
-      - [2026-02-27_ux_baseline_done_definition](design_docs/graphshell_docs/implementation_strategy/2026-02-27_ux_baseline_done_definition)
-      - [2026-02-28_current_milestone_ux_contract_checklist](design_docs/graphshell_docs/implementation_strategy/2026-02-28_current_milestone_ux_contract_checklist)
       - [2026-02-28_stabilization_progress_receipt](design_docs/graphshell_docs/implementation_strategy/2026-02-28_stabilization_progress_receipt)
       - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_contract_register)
-      - [2026-02-28_ux_issue_domain_map](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_issue_domain_map)
       - [2026-03-01_backend_bridge_contract_c_plus_f_receipt](design_docs/graphshell_docs/implementation_strategy/2026-03-01_backend_bridge_contract_c_plus_f_receipt)
+      - [2026-03-01_complete_feature_inventory](design_docs/graphshell_docs/implementation_strategy/2026-03-01_complete_feature_inventory)
+      - [2026-03-01_ux_migration_design_spec](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_design_spec)
+      - [2026-03-01_ux_migration_feature_spec_coverage_matrix](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_feature_spec_coverage_matrix)
+      - [2026-03-01_ux_migration_lifecycle_audit_register](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_lifecycle_audit_register)
       - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/graphshell_docs/implementation_strategy/2026-03-01_webrender_readiness_gate_feature_guardrails)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
     - **research**
@@ -306,11 +324,13 @@
       - [2026-02-28_navigation_semantics_mental_models_research](design_docs/graphshell_docs/research/2026-02-28_navigation_semantics_mental_models_research)
       - [2026-02-28_performance_visual_scaling_research_agenda](design_docs/graphshell_docs/research/2026-02-28_performance_visual_scaling_research_agenda)
       - [2026-02-28_viewer_backend_research_agenda](design_docs/graphshell_docs/research/2026-02-28_viewer_backend_research_agenda)
+      - [2026-03-01_servo_script_engine_alternatives](design_docs/graphshell_docs/research/2026-03-01_servo_script_engine_alternatives)
       - [2026-03-01_webrender_wgpu_renderer_research](design_docs/graphshell_docs/research/2026-03-01_webrender_wgpu_renderer_research)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
       - [2026-02-27_presentation_provider_and_ai_orchestration](design_docs/graphshell_docs/technical_architecture/2026-02-27_presentation_provider_and_ai_orchestration)
+      - [2026-03-01_dependency_inventory](design_docs/graphshell_docs/technical_architecture/2026-03-01_dependency_inventory)
       - [ARCHITECTURAL_CONCERNS](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_CONCERNS)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
