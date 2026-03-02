@@ -165,7 +165,9 @@
       - [2026-03-01_issue_180_scissor_box_restoration_fix_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_scissor_box_restoration_fix_receipt)
   - **graphshell_docs**
     - **design**
+      - [command_semantics_matrix](design_docs/graphshell_docs/design/command_semantics_matrix)
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
+      - [surface_behavior_spec](design_docs/graphshell_docs/design/surface_behavior_spec)
     - **implementation_strategy**
       - **aspect_command**
         - [ASPECT_COMMAND](design_docs/graphshell_docs/implementation_strategy/aspect_command/ASPECT_COMMAND)
