@@ -273,6 +273,7 @@
           - [workflow_registry_spec](design_docs/graphshell_docs/implementation_strategy/system/register/workflow_registry_spec)
         - [2026-02-21_lifecycle_intent_model](design_docs/graphshell_docs/implementation_strategy/system/2026-02-21_lifecycle_intent_model)
         - [2026-02-22_registry_layer_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-02-22_registry_layer_plan)
+        - [2026-03-03_graphshell_address_scheme_implementation_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-03_graphshell_address_scheme_implementation_plan)
         - [control_panel_spec](design_docs/graphshell_docs/implementation_strategy/system/control_panel_spec)
         - [register_layer_spec](design_docs/graphshell_docs/implementation_strategy/system/register_layer_spec)
         - [registry_runtime_spec](design_docs/graphshell_docs/implementation_strategy/system/registry_runtime_spec)
@@ -298,6 +299,7 @@
         - [wry_integration_spec](design_docs/graphshell_docs/implementation_strategy/viewer/wry_integration_spec)
       - **workbench**
         - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
+        - [2026-03-03_pane_opening_mode_and_simplification_suppressed_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-03_pane_opening_mode_and_simplification_suppressed_plan)
         - [graph_first_frame_semantics_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graph_first_frame_semantics_spec)
         - [pane_chrome_and_promotion_spec](design_docs/graphshell_docs/implementation_strategy/workbench/pane_chrome_and_promotion_spec)
         - [pane_presentation_and_locking_spec](design_docs/graphshell_docs/implementation_strategy/workbench/pane_presentation_and_locking_spec)
@@ -312,7 +314,9 @@
       - [2026-03-01_ux_migration_lifecycle_audit_register](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_lifecycle_audit_register)
       - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/graphshell_docs/implementation_strategy/2026-03-01_webrender_readiness_gate_feature_guardrails)
       - [2026-03-02_scaffold_registry](design_docs/graphshell_docs/implementation_strategy/2026-03-02_scaffold_registry)
+      - [2026-03-03_pre_wgpu_feature_validation_gate_checklist](design_docs/graphshell_docs/implementation_strategy/2026-03-03_pre_wgpu_feature_validation_gate_checklist)
       - [2026-03-03_pre_wgpu_plot](design_docs/graphshell_docs/implementation_strategy/2026-03-03_pre_wgpu_plot)
+      - [2026-03-03_spec_conflict_resolution_register](design_docs/graphshell_docs/implementation_strategy/2026-03-03_spec_conflict_resolution_register)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
