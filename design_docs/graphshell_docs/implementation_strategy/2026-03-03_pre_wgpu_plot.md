@@ -424,7 +424,16 @@ The `accessibility_baseline_checklist.md` does not reflect concrete test results
 - `notes://<NoteId>` and `node://<NodeId>` are now emitted directly from address-bar domain routing; `notes` resolves into note-open queueing and `node` is intercepted by workbench authority.
 - `OpenNoteUrl` is now intercepted in workbench authority (with reducer-side leak warning parity to `OpenGraphUrl`/`OpenNodeUrl`/`OpenClipUrl`).
 - Pending note-open requests are now consumed in the semantic lifecycle (open linked node pane when available and focus History manager as an interim note surface path).
-- `verso://clip/<id>` now routes through workbench authority to queue a clip-open request and focus the history-manager tool pane when resolvable.
+- Graph-view address submission now has explicit non-mutation route parity for `verso://view/node/<NodeId>`, `verso://view/note/<NoteId>`, and `verso://view/graph/<GraphId>` (all emitted as workbench route intents).
+- Legacy `graphshell://view/node/<NodeId>` submissions now have explicit canonicalization parity (`verso://view/node/<NodeId>`) with non-mutation route-intent coverage.
+- Legacy `graphshell://view/note/<NoteId>` and `graphshell://view/graph/<GraphId>` now also have explicit canonicalization parity tests (`verso://view/note/...`, `verso://view/graph/...`).
+- `OpenViewUrl` now has explicit reducer-boundary scenario coverage (`OpenViewUrl` remains workbench-authority and does not mutate graph state when reducer-applied).
+- `resolve_view_route(...)` parser coverage now explicitly includes node/note/graph target variants for canonical `verso://view/<kind>/<id>` routes.
+- Legacy `graphshell://frame/...` and `graphshell://tool/...` routes now have explicit canonicalization parity tests (`verso://frame/...`, `verso://tool/...`).
+- `OpenFrameUrl` and `OpenToolUrl` now have explicit reducer-boundary scenario coverage (workbench-authority only; no reducer graph mutation).
+- Legacy `graphshell://settings/...` routes now have explicit canonicalization parity tests (`verso://settings/...`).
+- Invalid `OpenFrameUrl` inputs now have explicit pass-through fallback coverage (unconsumed by orchestration authority when route parse fails).
+- `verso://clip/<id>` now routes through workbench authority and its queued clip-open requests are consumed during the semantic lifecycle (History manager focus as interim clip surface path).
 
 **Current practical blocker after Phase 4 docs**:
 

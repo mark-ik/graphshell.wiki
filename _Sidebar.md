@@ -190,6 +190,7 @@
         - [2026-02-27_egui_wgpu_custom_canvas_migration_strategy](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-27_egui_wgpu_custom_canvas_migration_strategy)
         - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_readiness_gate_feature_guardrails)
         - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan)
+        - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
