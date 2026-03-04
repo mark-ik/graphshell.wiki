@@ -216,6 +216,33 @@ Action label purpose clarity now has targeted regression coverage in `action_reg
 
 The test verifies representative Open/Copy/Connect/Delete/Save/Restore command labels contain explicit purpose terms, providing partial evidence for WCAG 2.4.4 mapping on command surfaces.
 
+### 5.13 Status-message wording determinism addendum (2026-03-04)
+
+Clipboard status/toast wording now has targeted regression coverage in `gui_orchestration`:
+
+- `clipboard_success_status_text_is_deterministic_per_copy_kind`
+- `clipboard_status_messages_describe_outcomes_explicitly`
+- `clipboard_status_success_messages_identify_copied_subject`
+
+This coverage locks deterministic success mapping (URL/title) and explicit success/warning/error/unavailable wording, providing partial evidence for WCAG 4.1.3 mapping on command-surface status feedback while screen-reader announcement verification remains pending.
+
+### 5.14 Error-identification wording addendum (2026-03-04)
+
+Clipboard failure wording now has targeted regression coverage in `gui_orchestration`:
+
+- `clipboard_failure_message_prefix_is_stable_and_identifiable`
+- `clipboard_missing_node_failure_message_is_explicit`
+
+This coverage preserves explicit error identification semantics by enforcing a stable failure prefix and concrete missing-node failure wording in clipboard command feedback, providing partial evidence for WCAG 3.3.1 mapping while broader multi-surface error-state audit remains pending.
+
+### 5.15 Error-suggestion wording addendum (2026-03-04)
+
+Clipboard missing-node failure guidance now has targeted regression coverage in `gui_orchestration`:
+
+- `clipboard_missing_node_failure_message_includes_recovery_suggestion`
+
+The missing-node failure path now includes explicit recovery guidance (`select a node and try again`), providing partial evidence for WCAG 3.3.3 mapping in command-surface error feedback while broader multi-surface suggestion quality validation remains pending.
+
 ---
 
 ## 6. Done-gate mapping (`#301`)

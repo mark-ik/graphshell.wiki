@@ -245,6 +245,8 @@
         - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-02-28_ux_contract_register)
         - [2026-03-01_automated_ux_testing_research](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-01_automated_ux_testing_research)
         - [2026-03-01_ux_execution_control_plane](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-01_ux_execution_control_plane)
+        - [2026-03-04_model_boundary_control_matrix](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-04_model_boundary_control_matrix)
+        - [2026-03-04_per_control_audit_grid](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-04_per_control_audit_grid)
         - [SUBSYSTEM_UX_SEMANTICS](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/SUBSYSTEM_UX_SEMANTICS)
         - [ux_event_dispatch_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_event_dispatch_spec)
         - [ux_scenario_and_harness_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_scenario_and_harness_spec)
@@ -341,6 +343,7 @@
       - [2026-03-01_servo_script_engine_alternatives](design_docs/graphshell_docs/research/2026-03-01_servo_script_engine_alternatives)
       - [2026-03-01_webrender_wgpu_renderer_research](design_docs/graphshell_docs/research/2026-03-01_webrender_wgpu_renderer_research)
       - [2026-03-02_ux_integration_research](design_docs/graphshell_docs/research/2026-03-02_ux_integration_research)
+      - [2026-03-04_standards_alignment_report](design_docs/graphshell_docs/research/2026-03-04_standards_alignment_report)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
@@ -388,6 +391,7 @@
     - **technical_architecture**
       - [2026-02-23_verse_tier2_architecture](design_docs/verse_docs/technical_architecture/2026-02-23_verse_tier2_architecture)
       - [VERSE_AS_NETWORK](design_docs/verse_docs/technical_architecture/VERSE_AS_NETWORK)
+  - [AI_USAGE](design_docs/AI_USAGE)
   - [DOC_POLICY](design_docs/DOC_POLICY)
   - [DOC_README](design_docs/DOC_README)
   - [OPERATOR_GUIDE](design_docs/OPERATOR_GUIDE)

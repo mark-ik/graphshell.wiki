@@ -3,6 +3,7 @@
 This wiki is auto-synced from the repository `design_docs/` directory.
 
 ## Top-level Docs
+- [AI_USAGE](design_docs/AI_USAGE)
 - [DOC_POLICY](design_docs/DOC_POLICY)
 - [DOC_README](design_docs/DOC_README)
 - [OPERATOR_GUIDE](design_docs/OPERATOR_GUIDE)
