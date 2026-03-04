@@ -265,6 +265,25 @@ Validation gate:
 - Command palette now emits explicit disabled hover reasons for unavailable undo/redo paths, matching matrix preconditions (`undo stack available` / `redo stack available`) while retaining shared `ActionId` dispatch semantics.
 - Added registry regression coverage asserting undo/redo disabled when stacks are empty and enabled when stack entries exist; validated in `action_registry`, `command_palette`, and `gui_orchestration` test packs.
 
+### AG0 Accessibility Notes (2026-03-04)
+
+- AG0 checklist synchronization progressed: `design/accessibility_baseline_checklist.md` now reflects `#301` evidence for keyboard-trap and explicit command-surface target-size/contrast rows instead of leaving those audited slices stale as `Untested`.
+- Radial disabled-state text contrast remediation is landed in `render/radial_menu.rs` and guarded by regression test `radial_disabled_text_contrast_meets_wcag_minimum_for_text`.
+- `#301` keyboard no-trap validation commands were re-run and remain green (`cycle_focus_region_intent_cycles_graph_node_tool_regions`, `close_settings_tool_pane_restores_previous_graph_focus_via_orchestration`, `cycle_focus_region_success_does_not_emit_ux_navigation_violation_channel`).
+- Modal isolation no-trap evidence now covers multiple floating command overlays (`radial`, `command palette`, `help panel`) via global undo-shortcut consumption regressions in `gui_orchestration_tests`.
+- Semantic dispatch now consumes a unified modal-surface flag sourced from UI overlay state (including `show_clear_data_confirm`), and regression coverage now includes clear-confirm modal shortcut consumption (`global_shortcut_undo_is_consumed_when_clear_confirm_modal_is_active`).
+- Input-layer keyboard capture behavior now has explicit AG0 regressions proving `F6` focus-cycle suppression while text input is active and `F9` global shortcut survivability under capture in `input::tests`.
+- Workbar command-surface keyboard operability now has explicit input-layer evidence for `F1`/`F2`/`F3` shortcut detection (help, command palette, radial menu toggles).
+- Input-layer capture coverage now also proves `F1`/`F2`/`F3` workbar toggles are suppressed while text-entry surfaces own keyboard focus, preventing accidental command-surface activation during omnibar editing.
+- Omnibar submit-dispatch helper coverage now includes queued-submit behavior after focus loss, alongside focused-enter and ignored lost-focus-enter paths, tightening keyboard submission semantics evidence for AG0.
+- Omnibar submit-dispatch helper coverage now also includes an explicit no-implicit-submit case (`submit_dispatch_does_not_trigger_without_enter_or_queue`), reinforcing deterministic `On Focus` behavior (focus transitions alone do not trigger context changes).
+- Dialog clear-data destructive action flow now has explicit confirmation-window regressions (`clear_data_confirm_is_not_armed_without_deadline`, `clear_data_confirm_is_armed_until_deadline_inclusive`, `clear_data_confirm_expires_after_deadline_passes`) proving deterministic two-step confirmation and expiry behavior.
+- Dialog and omnibar instruction text invariants now have explicit regressions (`clear_data_confirm_warning_text_includes_instruction_and_timing`, `location_input_hint_text_provides_search_and_address_instruction`) to preserve baseline Labels/Instructions semantics for destructive confirmation and primary input affordance copy.
+- Input-layer regressions now explicitly cover character-key shortcut suppression under text capture (`N`, `T`, `?`), adding concrete AG0 evidence for deterministic Character Key Shortcut behavior in editing contexts.
+- Dialog clear-confirm flow now uses a deterministic input-action classifier (`Arm` vs `Execute`) with regression coverage for active-deadline execution, initial arm, and expired-deadline re-arm paths, strengthening AG0 `On Input` semantics evidence for destructive actions.
+- Command palette disabled-state policy now has explicit regressions proving every disabled action in default context exposes a textual precondition reason and that reason text is actionable/non-color-dependent, adding partial AG0 evidence for Sensory Characteristics and Use of Color criteria.
+- AG0 remains open pending full WCAG 2.2 Level A coverage evidence across all seven surface classes (non-radial surfaces still have unverified rows).
+
 ---
 
 ## 5) Spec Conflict Resolution Status
@@ -570,7 +589,7 @@ From the pre-wgpu gate checklist, unchanged:
 
 | Gate | Status | Blocking lanes | Key open items |
 | --- | --- | --- | --- |
-| AG0 | `open` | stabilization, accessibility | All-surfaces WCAG A, a11y checklist desync |
+| AG0 | `open` | stabilization, accessibility | All-surfaces WCAG A completion sweep (remaining unverified non-radial surfaces) |
 | AG1 | `partial` | stabilization | Camera/lasso/selection reliability evidence in multi-pane paths (W2 complete) |
 | AG2 | `partial` | stabilization, embedder-debt | Focus activation race, close-successor handoff |
 | AG3 | `open` | embedder-debt | Legacy context-menu bypass retirement |
