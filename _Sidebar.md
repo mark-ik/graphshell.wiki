@@ -163,6 +163,8 @@
       - [2026-03-01_issue_180_bridge_spike_sample_schema_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_bridge_spike_sample_schema_receipt)
       - [2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_gl_to_wgpu_bridge_baseline_receipt)
       - [2026-03-01_issue_180_scissor_box_restoration_fix_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_scissor_box_restoration_fix_receipt)
+    - **checkpoint_2026-03-05**
+      - [2026-03-05_camera_navigation_fix_postmortem](design_docs/archive_docs/checkpoint_2026-03-05/2026-03-05_camera_navigation_fix_postmortem)
   - **graphshell_docs**
     - **design**
       - [accessibility_baseline_checklist](design_docs/graphshell_docs/design/accessibility_baseline_checklist)

@@ -220,6 +220,10 @@ Graphshell UX depends on keeping content truth, navigation projections, and work
 - workbench boundary = `WorkbenchIntent` handled in the frame loop before reducer application for tile-tree/layout mutations.
 - UxTree boundary = semantic layer (`ux_node_id`, role/label/state/actions/domain identity) is contract-authoritative; presentation and runtime-trace layers are non-authoritative hints/telemetry keyed by the same `ux_node_id`.
 
+Camera/navigation guardrails are normative in:
+
+- `../canvas/graph_node_edge_interaction_spec.md` §4.0 `Camera/Navigation Guardrail Checklist (normative)`
+
 All canonical specs in this register family inherit this shorthand and must not redefine it.
 
 ### 3C. Terminology Lock
@@ -228,6 +232,28 @@ All canonical specs in this register family inherit this shorthand and must not 
 - Never call the file tree content truth or graph identity authority.
 - Never call physics presets camera modes.
 - Treat `Liquid` / `Gas` / `Solid` as node-dynamics presets, not camera policies.
+
+### 3D. Intent and Persistence Boundary (normative)
+
+- Reducer authority accepts only reducer-domain semantic intents (`GraphReducerIntent`).
+- Workbench/frame loop authority accepts only arrangement/host intents (`WorkbenchIntent`).
+- URL and open-routing intents follow the same split:
+  - workbench-route intents decide pane/frame placement and focus handoff,
+  - reducer intents decide durable graph semantics.
+- The graph domain does not mutate workbench layout directly. It issues route/open requests with semantic payload (`NodeKey`, `GraphViewId`, target hint), and workbench authority resolves placement.
+- Workbench does not become content-truth authority. Any durable graph mutation must flow through reducer intent application.
+
+Persistence is tiered:
+
+- durable graph tier: `GraphId`, nodes, edges, saved view definitions.
+- durable workspace tier: frame/tile arrangement and pane-to-surface bindings.
+- ephemeral pane-session tier: viewer navigation/session memory for a specific pane binding.
+
+Reopen policy:
+
+- reopen in the same pane binding: restore that pane-session memory when available.
+- open in a new pane binding: default to a fresh session unless an explicit reuse policy is enabled.
+- restore from persisted workspace snapshot: rehydrate pane-session state best-effort; if unavailable, degrade to canonical node/view open state with explicit diagnostics.
 
 ---
 
