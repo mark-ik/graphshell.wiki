@@ -211,6 +211,8 @@
         - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-05_hybrid_graph_view_overview_atlas_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/canvas/agent_derived_edges_spec)
         - [CANVAS](design_docs/graphshell_docs/implementation_strategy/canvas/CANVAS)
+        - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/canvas/facet_pane_routing_spec)
+        - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/canvas/faceted_filter_surface_spec)
         - [graph_node_edge_interaction_spec](design_docs/graphshell_docs/implementation_strategy/canvas/graph_node_edge_interaction_spec)
         - [layout_algorithm_portfolio_spec](design_docs/graphshell_docs/implementation_strategy/canvas/layout_algorithm_portfolio_spec)
         - [layout_behaviors_and_physics_spec](design_docs/graphshell_docs/implementation_strategy/canvas/layout_behaviors_and_physics_spec)
