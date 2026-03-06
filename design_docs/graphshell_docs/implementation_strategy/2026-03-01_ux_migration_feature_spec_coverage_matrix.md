@@ -44,26 +44,26 @@
 | UX migration feature | Primary source section | Current spec anchors | Coverage | Three-tree gate | Action needed |
 |---|---|---|---|---|---|
 | Three-phase event dispatch | UX migration §3.2, §7 | `aspect_input/input_interaction_spec.md`, `subsystem_ux_semantics/ux_tree_and_probe_spec.md`, `subsystem_ux_semantics/ux_event_dispatch_spec.md` | Green | Pass | Baseline dispatch contract closure implemented and validated via `#261` + `#269` (phase sequencing, modal isolation, fallback diagnostics, shortcut capture tests) |
-| UxTree as UX source of truth trajectory | UX migration §3.3 | `subsystem_ux_semantics/ux_tree_and_probe_spec.md` | Yellow | Partial (trajectory defined, migration gates not fully staged) | Add **UxTree Convergence Roadmap** spec with gated milestones and non-goals |
+| UxTree as UX source of truth trajectory | UX migration §3.3 | `subsystem_ux_semantics/ux_tree_and_probe_spec.md` | Yellow | Partial (UxTree semantic projection and `ux:tree_build`/`ux:tree_snapshot_built` contract channels are wired, but AccessKit consumer closure is incomplete) | Keep Yellow until all Green-exit gates are met: (1) functional WebView subtree injection from UxTree-mapped semantics, (2) Graph Reader virtual-tree projection integrated under same authority model, (3) probe lifecycle channels wired under `ux-probes` runtime, (4) CI scenario evidence for happy-path and degraded-path contracts |
 | Faceted node schema (PMEST) | UX migration §4.1 | UX migration only | Red | Missing | Create **Faceted Filter Surface Spec** (schema, operators, index strategy, result model) |
 | Faceted filter operations | UX migration §4.2 | UX migration only | Red | Missing | Same as above; include acceptance tests and omnibar/palette integration |
 | Facet rail + Enter-to-pane routing | UX migration §4.3, §5.1A | UX migration only | Red | Missing | Create **Facet Pane Routing Spec** (input context, focus return, pane target resolution, UxTree exposure) |
-| Selection and lasso semantics | UX migration §5.1 | `canvas/graph_node_edge_interaction_spec.md`, `aspect_input/input_interaction_spec.md` | Yellow | Partial | Add lasso modifier and boundary semantics to canvas canonical spec + tests |
-| Target-locked/pointer-relative zoom | UX migration §5.2 | `canvas/graph_node_edge_interaction_spec.md` | Yellow | Partial | Add explicit pointer-anchor invariants and passive-input rule to canonical canvas spec |
-| Node manipulation (create/delete/pin/group-move) | UX migration §5.3 | `canvas/graph_node_edge_interaction_spec.md` | Yellow | Partial | Add complete key/action mapping and group-move mode contract in canonical spec |
-| Edge management interactions | UX migration §5.4 | `canvas/graph_node_edge_interaction_spec.md`, `subsystem_history/edge_traversal_spec.md` | Yellow | Partial | Align edge-focus traversal policy between canvas and history specs |
+| Selection and lasso semantics | UX migration §5.1 | `canvas/graph_node_edge_interaction_spec.md`, `aspect_input/input_interaction_spec.md` | Green | Pass | Canonical lasso modifier and boundary-inclusion semantics are explicit with gesture-owner precedence and diagnostics assertions |
+| Target-locked/pointer-relative zoom | UX migration §5.2 | `canvas/graph_node_edge_interaction_spec.md` | Green | Pass | Pointer-anchor resolution, sticky target-lock behavior, and passive-input ownership rule are explicit and diagnostics-backed |
+| Node manipulation (create/delete/pin/group-move) | UX migration §5.3 | `canvas/graph_node_edge_interaction_spec.md` | Green | Pass | Canonical semantic action map and group-move invariants are explicit and deterministic |
+| Edge management interactions | UX migration §5.4 | `canvas/graph_node_edge_interaction_spec.md`, `subsystem_history/edge_traversal_spec.md` | Green | Pass | Canvas/history parity now defines inspection-vs-traversal boundaries and reducer-only traversal append assertions with diagnostics expectations |
 | Traversal event stream interaction | UX migration §5.4A | `subsystem_history/edge_traversal_spec.md` (§2.3A) | Green | Pass | Keep glossary/spec parity checks in future doc passes |
 | Physics controls (toggle/reheat/preset) | UX migration §5.5 | `canvas/layout_behaviors_and_physics_spec.md` | Green | Pass | None |
-| Command palette mode unification (global/context/radial) | UX migration §5.6 | `aspect_command/command_surface_interaction_spec.md`, `aspect_input/input_interaction_spec.md` | Yellow | Partial | Implement shared two-tier model + right-click contextual shell + omnibar contract via `#263` + `#270` |
+| Command palette mode unification (global/context/radial) | UX migration §5.6 | `aspect_command/command_surface_interaction_spec.md`, `aspect_input/input_interaction_spec.md` | Yellow | Partial | Shared two-tier model + right-click contextual shell + cross-mode context/recency/pin ordering parity are implemented; remaining gap is omnibar parity closure (action meaning + target scope + disabled-state parity) and CI scenario gate expansion for keyboard/palette/radial/omnibar parity |
 | Radial palette geometry/readability redesign | UX migration §5.6 | `aspect_command/command_surface_interaction_spec.md`, `aspect_command/radial_menu_geometry_and_overflow_spec.md` | Green | Pass | Keep radial diagnostics channels (`ux:radial_layout`, `ux:radial_overflow`, `ux:radial_label_collision`) and unit coverage in CI gate |
 | Frame management basics | UX migration §5.7 | `workbench/workbench_frame_tile_interaction_spec.md` | Green | Pass | None |
 | Graph-first frame semantics (cross-tree) | UX migration §5.7A | `workbench/graph_first_frame_semantics_spec.md` | Green | Pass | Propagate terminology to remaining canvas docs |
 | Multiple graph views (canonical/divergent) | UX migration §5.8 | `canvas/multi_view_pane_spec.md` | Green | Pass | None |
-| Multiple workbenches | UX migration §5.9 | `workbench/workbench_frame_tile_interaction_spec.md` | Yellow | Partial | Add explicit inter-workbench switch/open semantics to canonical workbench spec |
-| User-configurable WorkbenchProfile | UX migration §5.10 | `aspect_input/input_interaction_spec.md` (InputProfile), `aspect_control/settings_and_control_surfaces_spec.md` | Yellow | Partial | Create **WorkbenchProfile & Workflow Composition Spec** |
-| Layout mode portfolio | UX migration §6.1 | `canvas/layout_behaviors_and_physics_spec.md` | Yellow | Partial | Create **Layout Algorithm Portfolio Spec** |
-| Readability-driven adaptation | UX migration §6.2 | UX migration + research refs only | Red | Missing | Extend layout canonical spec with readability metric contract/channels |
-| LOD semantic zoom policy | UX migration §6.3 | `canvas/graph_node_edge_interaction_spec.md` (partial), UxTree C5 in `ux_tree_and_probe_spec.md` | Yellow | Partial | Add explicit LOD threshold contract to canonical canvas spec and UxTree emission contract cross-link |
+| Multiple workbenches | UX migration §5.9 | `workbench/workbench_frame_tile_interaction_spec.md` | Green | Pass | Canonical inter-workbench switch/open/restore contract is defined with deterministic cross-workbench focus return and route/focus diagnostics assertions |
+| User-configurable WorkbenchProfile | UX migration §5.10 | `workbench/workbench_profile_and_workflow_composition_spec.md`, `aspect_input/input_interaction_spec.md` (InputProfile), `aspect_control/settings_and_control_surfaces_spec.md` | Green | Pass | Canonical WorkbenchProfile schema now composes interaction, pane defaults, command-surface preferences, and workflow presets with explicit persistence scope rules wired through settings |
+| Layout mode portfolio | UX migration §6.1 | `canvas/layout_behaviors_and_physics_spec.md`, `canvas/layout_algorithm_portfolio_spec.md` | Green | Pass | Canonical portfolio spec now defines algorithm catalog, selection/fallback policy, quality metrics, per-mode constraints, and diagnostics-backed acceptance criteria |
+| Readability-driven adaptation | UX migration §6.2 | `canvas/layout_algorithm_portfolio_spec.md` | Green | Pass | Canonical readability adaptation ladder, invariants, and diagnostics-backed metric channel policy are defined in the layout portfolio contract |
+| LOD semantic zoom policy | UX migration §6.3 | `canvas/graph_node_edge_interaction_spec.md` (§4.8), `subsystem_ux_semantics/ux_tree_and_probe_spec.md` (C5/C5A) | Green | Pass | Explicit LOD thresholds, hysteresis, diagnostics assertions, and UxTree emission parity cross-link are canonicalized |
 | Modal isolation and focus return | UX migration §7.3 | `aspect_input/input_interaction_spec.md`, `subsystem_focus/focus_and_region_navigation_spec.md`, UxTree spec | Yellow | Partial | Add shared modal isolation contract table across Input + Focus + UxTree specs |
 | Command Semantics Matrix deliverable | UX integration research §10 D1 | `../design/command_semantics_matrix.md`, `aspect_command/command_surface_interaction_spec.md`, UX register family | Green | Pass | `#292` canonical matrix landed; keep matrix synchronized with `ActionRegistry`/dispatch changes |
 | Focus/Selection Interaction Contract deliverable | UX integration research §10 D2 | `subsystem_focus/focus_and_region_navigation_spec.md`, `workbench/workbench_frame_tile_interaction_spec.md` | Green | Pass | `#293` deliverable contract merged (selection scope, ownership map, handoff/arbitration rules, checklist + test references); `#300` predictability closure is implemented with deterministic focus/selection mapping and return-path test evidence |
@@ -78,10 +78,9 @@
 
 1. **Faceted Filter Surface Spec** (Red)
 2. **Facet Pane Routing Spec** (Red)
-3. **Radial Palette Geometry & Overflow Spec** (Red)
-4. **Layout Algorithm Portfolio Spec** (Yellow→Green)
-5. **WorkbenchProfile & Workflow Composition Spec** (Yellow→Green)
-6. **UxTree Event Dispatch Spec** or equivalent UxTree spec expansion (Yellow→Green)
+3. **Layout Algorithm Portfolio Spec** (Closed)
+4. **WorkbenchProfile & Workflow Composition Spec** (Closed)
+5. **UxTree Event Dispatch Spec** or equivalent UxTree spec expansion (Yellow→Green)
 
 ---
 

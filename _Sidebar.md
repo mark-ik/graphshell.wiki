@@ -167,6 +167,7 @@
       - [2026-03-05_camera_navigation_fix_postmortem](design_docs/archive_docs/checkpoint_2026-03-05/2026-03-05_camera_navigation_fix_postmortem)
   - **graphshell_docs**
     - **design**
+      - [accessibility_aa_waiver_register](design_docs/graphshell_docs/design/accessibility_aa_waiver_register)
       - [accessibility_baseline_checklist](design_docs/graphshell_docs/design/accessibility_baseline_checklist)
       - [command_semantics_matrix](design_docs/graphshell_docs/design/command_semantics_matrix)
       - [KEYBINDINGS](design_docs/graphshell_docs/design/KEYBINDINGS)
@@ -211,6 +212,7 @@
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/canvas/agent_derived_edges_spec)
         - [CANVAS](design_docs/graphshell_docs/implementation_strategy/canvas/CANVAS)
         - [graph_node_edge_interaction_spec](design_docs/graphshell_docs/implementation_strategy/canvas/graph_node_edge_interaction_spec)
+        - [layout_algorithm_portfolio_spec](design_docs/graphshell_docs/implementation_strategy/canvas/layout_algorithm_portfolio_spec)
         - [layout_behaviors_and_physics_spec](design_docs/graphshell_docs/implementation_strategy/canvas/layout_behaviors_and_physics_spec)
         - [multi_view_pane_spec](design_docs/graphshell_docs/implementation_strategy/canvas/multi_view_pane_spec)
         - [node_badge_and_tagging_spec](design_docs/graphshell_docs/implementation_strategy/canvas/node_badge_and_tagging_spec)
@@ -318,6 +320,7 @@
         - [pane_presentation_and_locking_spec](design_docs/graphshell_docs/implementation_strategy/workbench/pane_presentation_and_locking_spec)
         - [WORKBENCH](design_docs/graphshell_docs/implementation_strategy/workbench/WORKBENCH)
         - [workbench_frame_tile_interaction_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_frame_tile_interaction_spec)
+        - [workbench_profile_and_workflow_composition_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_profile_and_workflow_composition_spec)
       - [2026-02-28_stabilization_progress_receipt](design_docs/graphshell_docs/implementation_strategy/2026-02-28_stabilization_progress_receipt)
       - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_contract_register)
       - [2026-03-01_backend_bridge_contract_c_plus_f_receipt](design_docs/graphshell_docs/implementation_strategy/2026-03-01_backend_bridge_contract_c_plus_f_receipt)

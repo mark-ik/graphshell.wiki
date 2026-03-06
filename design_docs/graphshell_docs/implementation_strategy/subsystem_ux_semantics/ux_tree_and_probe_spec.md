@@ -108,6 +108,16 @@ LOD `Point` are below the legible threshold and are omitted from the UxTree to a
 tree pollution. When all nodes are at `Point` LOD (fully zoomed out), the `GraphView`
 node carries a `StatusIndicator` child with label "Zoom in to interact with nodes."
 
+**C5A — LOD transition emission parity (canvas cross-link)**
+Canvas LOD policy is defined in `../canvas/graph_node_edge_interaction_spec.md §4.8`.
+UxTree build output must match the active LOD tier each frame:
+
+- `Point` tier: omit `GraphNode` children and emit the `StatusIndicator` child.
+- `Compact` / `Expanded` tiers: emit `GraphNode` semantic children for interactable nodes.
+
+Mismatch between active canvas LOD tier and UxTree emission mode must emit
+`ux:navigation_violation` (or `ux:contract_warning` when degraded fallback applies).
+
 ### 3.2 UxNodeId Stability Contracts
 
 **ID1 — Path derivation**
@@ -273,6 +283,14 @@ declared in the mod's `ModManifest` and must not shadow core role names.
 | `GraphEdge` | One edge between two graph nodes (if individually addressable). | `TreeItem` |
 | `GraphNodeGroup` | A cluster of graph nodes (Semantic Gravity group). | `Group` |
 
+### 4.6 Projection and Boundary Roles
+
+| Role | Semantics | AccessKit mapping |
+|------|-----------|-------------------|
+| `GraphViewLensScope` | Graph-view lens/scope projection node carrying active lens/profile/filter semantics for a `GraphViewId`. | `Group` |
+| `FileTreeProjection` | Workbench file-tree navigation projection node carrying containment source, sort/filter state, and row/selection expansion metrics. | `Tree` |
+| `RouteOpenBoundary` | Workbench route/open projection node carrying pending contextual-open boundary state (context target, open-node mode, connected-open scope). | `Group` |
+
 ---
 
 ## 5. UxAction Normative Catalogue
@@ -286,6 +304,7 @@ declared in the mod's `ModManifest` and must not shadow core role names.
 | `Open` | Open the node's content in a pane. | `GraphNode` |
 | `Close` | Close the associated pane or tab. | `NodePane`, `ToolPane`, `Tab` |
 | `ScrollTo` | Scroll the parent container to make this node visible. | `GraphNode`, `ListItem` |
+| `Navigate` | Move semantic navigation context within a projection or route boundary without mutating graph truth ownership. | `GraphView`, `GraphViewLensScope`, `FileTreeProjection`, `RouteOpenBoundary`, `Region` |
 | `Expand` | Expand a collapsed region or group. | `GraphNodeGroup`, collapsible `Region` |
 | `Collapse` | Collapse an expanded region or group. | `GraphNodeGroup`, collapsible `Region` |
 
@@ -338,6 +357,28 @@ check if the pane has been in this state for more than 120 consecutive frames.
 maintains a `HashMap<UxNodeId, u64>` of degraded-since frame counters. The counter
 is reset when the node's `degraded` state clears. The counter is removed when the
 node disappears from the tree.
+
+### 6.6 Shared Modal Isolation + Focus Return Contract Table (normative)
+
+This table is canonical and mirrored verbatim in:
+
+- `aspect_input/input_interaction_spec.md`
+- `subsystem_focus/focus_and_region_navigation_spec.md`
+
+| Transition / surface state | Capture owner while active | Required escape path(s) | Deterministic focus return target |
+|---|---|---|---|
+| Modal opened from any host region | Modal surface (`Modal` context) | `Escape` or explicit dismiss action | Stored pre-modal semantic region if still valid; otherwise next valid visible region |
+| Modal dismissed/confirmed | Focus router on pop from `Modal` context | Dismiss action completion | Same region/control anchor captured on modal open (or deterministic fallback as above) |
+| Command palette or radial opened | Command surface (`CommandPalette` context) | `Escape`, click-away dismiss, or explicit close action | Prior semantic region/control captured at open |
+| Command palette or radial dismissed | Focus router on pop from `CommandPalette` context | Dismiss action completion | Prior captured region/control; must not default to omnibar |
+| Omnibar/search explicit focus acquisition | Text-entry control (`TextEntry` context) | `Escape`, explicit unfocus, or region-cycle command | Prior semantic region/control captured before text-entry capture |
+| Embedded content focused | Embedded viewer (`EmbeddedContent` context) with host escape guarantee | Host-focus-reclaim binding (`Escape` or configured equivalent) | Last host semantic region before embedded capture |
+| Region-cycle command (`F6`) while not modal-captured | Focus router | Repeated region-cycle / reverse cycle binding | Next/previous visible landmark in deterministic order; wraps predictably |
+
+UxTree observability requirement: capture owner and focus-return target used by these
+transitions must be inferable from semantic snapshot state (focused owner path + action
+availability + modal presence), and violations must emit `ux:navigation_violation` or
+`ux:contract_warning`.
 
 ---
 
@@ -392,6 +433,11 @@ ux:probe_disabled         Warn     UxProbe disabled (feature gate inactive or pr
 Channels must not be emitted when their feature gate is inactive. `ux:probe_registered`
 and `ux:probe_disabled` emit at startup during probe registration, before the frame loop.
 
+Implementation status note (2026-03-06): `ux:tree_build`, `ux:tree_snapshot_built`, and
+`ux:contract_warning` are wired in the workbench UxTree build/publish path; probe lifecycle
+channels (`ux:probe_registered`, `ux:probe_disabled`) are declared in diagnostics contracts and
+reserved for explicit probe runtime wiring under `ux-probes` feature execution.
+
 ---
 
 ## 10. Degradation Contracts
@@ -428,6 +474,9 @@ UxProbeSet continue operating.
 
 `AC4` — **Graph surface enrichment**
 - Graph semantic nodes carry graph-domain identity (`GraphViewId`) and graph-surface metadata derived from app/graph surface state.
+- Graph view semantic projection includes Lens/Scope state (`lens_id`, layout/physics/theme bindings, filters, dimension, fit-lock state, focused-view state).
+- Workbench semantic projection includes file-tree navigation state (containment source, sort mode, filter, row/selection expansion counts).
+- Workbench semantic projection includes route/open boundary state (pending context target, pending open-node mode, pending connected-open scope).
 
 `AC5` — **Per-frame snapshot diagnostics**
 - Each frame build emits `ux:tree_snapshot_built` with semantic node count payload.
@@ -439,3 +488,8 @@ UxProbeSet continue operating.
 `AC7` — **Boundary test coverage**
 - At least one test proves semantic/presentation ID consistency on healthy path.
 - At least one test injects a presentation-orphan node and verifies consistency probe failure.
+
+`AC8` — **LOD semantic emission parity**
+- At `Point` LOD, `GraphNode` semantic children are omitted and `StatusIndicator` is present.
+- At `Compact` or `Expanded` LOD, `GraphNode` semantic children are present for interactable nodes.
+- Any mismatch emits diagnostics (`ux:navigation_violation` or `ux:contract_warning`).

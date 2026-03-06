@@ -34,6 +34,7 @@ It exists to keep one boundary explicit:
 - command target resolution
 - command dispatch and execution routing
 - consistency across keyboard, Search Palette Mode, Context Palette Mode, Radial Palette Mode, and omnibar
+- context-aware category ordering so summon target context shapes first-category priority across command surfaces
 
 ---
 
@@ -56,3 +57,20 @@ The Command subsystem may expose commands that switch or tune those presets, but
 ## 5. Architectural Rule
 
 If a behavior answers "what does this action mean?" it belongs to the **Command aspect**.
+
+---
+
+## 6. Utility Audit (2026-03-06)
+
+Keep:
+
+- `render/action_registry.rs` shared category-policy helpers (`rank_categories_for_context`, persisted category encode/decode) as the single ranking authority for command surfaces.
+- Shared persisted preference keys for category recency/pins to keep Context Palette Mode and Radial Palette Mode aligned.
+
+Consolidated:
+
+- Duplicate category recency/pin persistence helpers have been moved into shared `render/command_profile.rs` and are now consumed by both `render/command_palette.rs` and `render/radial_menu.rs`.
+
+Defer:
+
+- Full profile-backed radial geometry persistence (current implementation persists geometry via egui context state and keyboard tuning controls).

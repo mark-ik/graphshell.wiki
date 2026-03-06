@@ -132,10 +132,12 @@ Cross-mode equivalence rule:
 - Context Palette Tier 1 horizontal category strip is semantically equivalent to Radial Palette Tier 1 ring.
 - Context Palette Tier 2 vertical command list is semantically equivalent to Radial Palette Tier 2 option ring.
 - Changing category pin/order in one mode updates the same underlying palette profile used by the other mode.
+- Category ordering in all palette modes is context-aware: summon target context determines the first category (for example node summon => Node first), then recent-category recency may promote subsequent categories.
 
 Invocation and dismissal contract:
 
-- Right-click summons contextual command palette shell.
+- Right-click on a graph node summons contextual shell (Context Palette Mode / Radial Palette Mode).
+- Right-click on non-node tile-tree surfaces (canvas background, pane body, tab region, tool pane body) summons Search Palette Mode.
 - The shell may open directly in Search Palette Mode, Context Palette Mode, or Radial Palette Mode per user preference/profile.
 - When Search Palette Mode is opened from right-click contextual invocation, it must show a search bar with a scope dropdown (for example: current target, active pane, active graph, or workbench).
 - Clicking outside current palette context dismisses the shell without command mutation.
@@ -202,6 +204,7 @@ Canonical wording rules:
 **Core controls**
 
 - `Ctrl+K` or equivalent opens Search Palette Mode.
+- `F2` (default shortcut) toggles the same Search Palette Mode shell.
 - Contextual invocation opens the same palette component in Context Palette Mode.
 - Arrow keys move focus.
 - Enter confirms.
@@ -223,6 +226,7 @@ Canonical wording rules:
 - Group actions by `ActionCategory`.
 - Disabled actions remain visible and explain why they are unavailable.
 - Search Palette Mode shows search input plus scope dropdown; Context Palette Mode shows target-scoped results.
+- Search Palette Mode and Context Palette Mode must share the same context-aware category ordering policy.
 - Context Palette Mode Tier 1 is a horizontally scrollable category strip.
 - Tier 1 categories can be pinned and reordered by user customization.
 - Context Palette Mode Tier 2 is a vertically scrollable command list for the selected Tier 1 category.
@@ -333,10 +337,24 @@ Canonical wording rules:
 - Query mode determines whether the user is navigating, searching, or invoking a command.
 - Executing an omnibar command dispatches the same `ActionId` that other command surfaces would invoke.
 
+**Canonical parity contract (normative)**
+
+- Omnibar command rows must resolve to the same `ActionId` semantic meaning used by keyboard, Search Palette Mode, Context Palette Mode, and Radial Palette Mode.
+- Target scope resolution for omnibar-invoked `ActionId`s must use the same `ActionContext` authority path as other command surfaces.
+- Disabled command rows in omnibar must remain visible with the same precondition explanation text used by other command surfaces; silent suppression is forbidden.
+- If omnibar cannot resolve command target scope deterministically, it must degrade to explicit blocked-state feedback (or clarification UI), not implicit retargeting.
+
 **Visual feedback**
 
 - Result rows must clearly distinguish navigation targets from commands.
 - Contextual invocations must clearly indicate the current target scope.
+
+**Focus ownership and identification (normative)**
+
+- Omnibar/search text fields must expose explicit focus ownership state even when caret rendering is unavailable (for example: focus ring, field highlight, focus badge, or equivalent deterministic indicator).
+- Focus must be applied to omnibar/search fields only through explicit user selection actions (pointer selection, `Ctrl+L`/platform equivalent, or explicit command intent).
+- On app/frame open, command-surface open, and context-menu summon paths, focus must not default to omnibar.
+- Keyboard command handling must remain owned by the currently focused semantic region unless omnibar focus has been explicitly requested.
 
 **Fallback / degraded behavior**
 
@@ -395,5 +413,7 @@ Canonical wording rules:
 6. Disabled actions remain visible and explain why they are unavailable.
 7. Dismissal and focus return are deterministic.
 8. Blocked command execution is explicit and diagnosable.
+9. Omnibar command rows execute the same `ActionId` semantics and target-scope resolution as keyboard/palette/radial surfaces.
+10. Omnibar and search fields do not capture keyboard commands by default; focus is explicit and visibly identifiable.
 
 
