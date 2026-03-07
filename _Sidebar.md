@@ -223,6 +223,7 @@
         - [layout_behaviors_and_physics_spec](design_docs/graphshell_docs/implementation_strategy/canvas/layout_behaviors_and_physics_spec)
         - [multi_view_pane_spec](design_docs/graphshell_docs/implementation_strategy/canvas/multi_view_pane_spec)
         - [node_badge_and_tagging_spec](design_docs/graphshell_docs/implementation_strategy/canvas/node_badge_and_tagging_spec)
+        - [petgraph_algorithm_utilization_spec](design_docs/graphshell_docs/implementation_strategy/canvas/petgraph_algorithm_utilization_spec)
         - [semantic_tagging_and_knowledge_spec](design_docs/graphshell_docs/implementation_strategy/canvas/semantic_tagging_and_knowledge_spec)
         - [view_dimension_spec](design_docs/graphshell_docs/implementation_strategy/canvas/view_dimension_spec)
       - **subsystem_accessibility**
