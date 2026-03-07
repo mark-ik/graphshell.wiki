@@ -288,6 +288,7 @@
         - [2026-03-05_cp4_p2p_sync_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_cp4_p2p_sync_plan)
         - [2026-03-05_network_architecture](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_network_architecture)
         - [2026-03-05_nostr_mod_system](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_nostr_mod_system)
+        - [2026-03-06_reducer_only_mutation_enforcement_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_reducer_only_mutation_enforcement_plan)
         - [control_panel_spec](design_docs/graphshell_docs/implementation_strategy/system/control_panel_spec)
         - [coop_session_spec](design_docs/graphshell_docs/implementation_strategy/system/coop_session_spec)
         - [register_layer_spec](design_docs/graphshell_docs/implementation_strategy/system/register_layer_spec)
