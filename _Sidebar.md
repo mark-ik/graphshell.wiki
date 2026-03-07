@@ -165,6 +165,11 @@
       - [2026-03-01_issue_180_scissor_box_restoration_fix_receipt](design_docs/archive_docs/checkpoint_2026-03-01/2026-03-01_issue_180_scissor_box_restoration_fix_receipt)
     - **checkpoint_2026-03-05**
       - [2026-03-05_camera_navigation_fix_postmortem](design_docs/archive_docs/checkpoint_2026-03-05/2026-03-05_camera_navigation_fix_postmortem)
+    - **checkpoint_2026-03-07**
+      - [2026-03-06_clat_domain_state_core_extraction](design_docs/archive_docs/checkpoint_2026-03-07/2026-03-06_clat_domain_state_core_extraction)
+      - [2026-03-06_foundational_reset_architecture_vision](design_docs/archive_docs/checkpoint_2026-03-07/2026-03-06_foundational_reset_architecture_vision)
+      - [2026-03-06_foundational_reset_demolition_plan](design_docs/archive_docs/checkpoint_2026-03-07/2026-03-06_foundational_reset_demolition_plan)
+      - [2026-03-06_foundational_reset_migration_governance](design_docs/archive_docs/checkpoint_2026-03-07/2026-03-06_foundational_reset_migration_governance)
   - **graphshell_docs**
     - **design**
       - [accessibility_aa_waiver_register](design_docs/graphshell_docs/design/accessibility_aa_waiver_register)
@@ -288,6 +293,8 @@
         - [2026-03-05_cp4_p2p_sync_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_cp4_p2p_sync_plan)
         - [2026-03-05_network_architecture](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_network_architecture)
         - [2026-03-05_nostr_mod_system](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_nostr_mod_system)
+        - [2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map)
+        - [2026-03-06_foundational_reset_implementation_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_implementation_plan)
         - [2026-03-06_reducer_only_mutation_enforcement_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_reducer_only_mutation_enforcement_plan)
         - [control_panel_spec](design_docs/graphshell_docs/implementation_strategy/system/control_panel_spec)
         - [coop_session_spec](design_docs/graphshell_docs/implementation_strategy/system/coop_session_spec)
