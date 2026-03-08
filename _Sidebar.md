@@ -314,6 +314,8 @@
         - [2026-03-02_filesystem_ingest_graph_mapping_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-02_filesystem_ingest_graph_mapping_plan)
         - [2026-03-02_unified_source_directory_mapping_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-02_unified_source_directory_mapping_plan)
         - [2026-03-05_node_viewport_preview_minimal_slice_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-05_node_viewport_preview_minimal_slice_plan)
+        - [2026-03-08_servo_text_editor_architecture_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-08_servo_text_editor_architecture_plan)
+        - [2026-03-08_simple_document_engine_target_spec](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-08_simple_document_engine_target_spec)
         - [clipping_and_dom_extraction_spec](design_docs/graphshell_docs/implementation_strategy/viewer/clipping_and_dom_extraction_spec)
         - [node_lifecycle_and_runtime_reconcile_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_lifecycle_and_runtime_reconcile_spec)
         - [node_viewport_preview_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_viewport_preview_spec)
