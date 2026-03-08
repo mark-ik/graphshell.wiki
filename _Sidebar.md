@@ -373,6 +373,7 @@
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
       - [2026-02-27_presentation_provider_and_ai_orchestration](design_docs/graphshell_docs/technical_architecture/2026-02-27_presentation_provider_and_ai_orchestration)
       - [2026-03-01_dependency_inventory](design_docs/graphshell_docs/technical_architecture/2026-03-01_dependency_inventory)
+      - [2026-03-08_graphshell_core_extraction_plan](design_docs/graphshell_docs/technical_architecture/2026-03-08_graphshell_core_extraction_plan)
       - [ARCHITECTURAL_CONCERNS](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_CONCERNS)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
