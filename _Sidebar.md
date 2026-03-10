@@ -254,6 +254,7 @@
         - [SUBSYSTEM_MODS](design_docs/graphshell_docs/implementation_strategy/subsystem_mods/SUBSYSTEM_MODS)
       - **subsystem_security**
         - [2026-03-08_unified_security_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_security/2026-03-08_unified_security_architecture_plan)
+        - [2026-03-09_intelligence_distillation_privacy_boundary_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_security/2026-03-09_intelligence_distillation_privacy_boundary_plan)
         - [security_and_access_control_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_security/security_and_access_control_spec)
         - [SUBSYSTEM_SECURITY](design_docs/graphshell_docs/implementation_strategy/subsystem_security/SUBSYSTEM_SECURITY)
       - **subsystem_storage**
@@ -414,9 +415,11 @@
       - [2026-02-23_verse_tier1_sync_plan](design_docs/verse_docs/implementation_strategy/2026-02-23_verse_tier1_sync_plan)
       - [2026-02-25_verse_presence_plan](design_docs/verse_docs/implementation_strategy/2026-02-25_verse_presence_plan)
       - [2026-02-26_intelligence_memory_architecture_stm_ltm_engrams_plan](design_docs/verse_docs/implementation_strategy/2026-02-26_intelligence_memory_architecture_stm_ltm_engrams_plan)
+      - [2026-03-09_agent_wal_and_distillery_architecture_plan](design_docs/verse_docs/implementation_strategy/2026-03-09_agent_wal_and_distillery_architecture_plan)
       - [community_governance_spec](design_docs/verse_docs/implementation_strategy/community_governance_spec)
       - [engram_spec](design_docs/verse_docs/implementation_strategy/engram_spec)
       - [flora_submission_checkpoint_spec](design_docs/verse_docs/implementation_strategy/flora_submission_checkpoint_spec)
+      - [lineage_dag_spec](design_docs/verse_docs/implementation_strategy/lineage_dag_spec)
       - [PHASE5_STEP5.1_COMPLETE](design_docs/verse_docs/implementation_strategy/PHASE5_STEP5.1_COMPLETE)
       - [PHASE5_STEP5.2_COMPLETE](design_docs/verse_docs/implementation_strategy/PHASE5_STEP5.2_COMPLETE)
       - [PHASE5_STEP5.3_COMPLETE](design_docs/verse_docs/implementation_strategy/PHASE5_STEP5.3_COMPLETE)
