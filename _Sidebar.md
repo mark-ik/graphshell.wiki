@@ -170,6 +170,12 @@
       - [2026-03-06_foundational_reset_architecture_vision](design_docs/archive_docs/checkpoint_2026-03-07/2026-03-06_foundational_reset_architecture_vision)
       - [2026-03-06_foundational_reset_demolition_plan](design_docs/archive_docs/checkpoint_2026-03-07/2026-03-06_foundational_reset_demolition_plan)
       - [2026-03-06_foundational_reset_migration_governance](design_docs/archive_docs/checkpoint_2026-03-07/2026-03-06_foundational_reset_migration_governance)
+    - **checkpoint_2026-03-10**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **viewer**
+            - [2026-02-26_composited_viewer_pass_contract](design_docs/archive_docs/checkpoint_2026-03-10/graphshell_docs/implementation_strategy/viewer/2026-02-26_composited_viewer_pass_contract)
+      - [2026-03-10_planning_register_audit_cleanup_receipt](design_docs/archive_docs/checkpoint_2026-03-10/2026-03-10_planning_register_audit_cleanup_receipt)
   - **graphshell_docs**
     - **design**
       - [accessibility_aa_waiver_register](design_docs/graphshell_docs/design/accessibility_aa_waiver_register)
