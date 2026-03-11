@@ -222,6 +222,7 @@
         - [2026-02-27_roadmap_lane_19_readiness_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-02-27_roadmap_lane_19_readiness_plan)
         - [2026-02-27_viewdimension_acceptance_contract](design_docs/graphshell_docs/implementation_strategy/canvas/2026-02-27_viewdimension_acceptance_contract)
         - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-05_hybrid_graph_view_overview_atlas_plan)
+        - [2026-03-11_graph_enrichment_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-11_graph_enrichment_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/canvas/agent_derived_edges_spec)
         - [CANVAS](design_docs/graphshell_docs/implementation_strategy/canvas/CANVAS)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/canvas/facet_pane_routing_spec)
