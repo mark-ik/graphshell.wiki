@@ -324,6 +324,7 @@
         - [2026-03-08_graph_app_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_graph_app_decomposition_plan)
         - [2026-03-08_servoshell_debtclear_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_debtclear_plan)
         - [2026-03-08_servoshell_residue_audit](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_residue_audit)
+        - [2026-03-10_nostr_nip_completion_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-10_nostr_nip_completion_plan)
         - [control_panel_spec](design_docs/graphshell_docs/implementation_strategy/system/control_panel_spec)
         - [coop_session_spec](design_docs/graphshell_docs/implementation_strategy/system/coop_session_spec)
         - [register_layer_spec](design_docs/graphshell_docs/implementation_strategy/system/register_layer_spec)
