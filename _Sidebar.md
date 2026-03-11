@@ -178,6 +178,7 @@
       - [2026-03-10_planning_register_audit_cleanup_receipt](design_docs/archive_docs/checkpoint_2026-03-10/2026-03-10_planning_register_audit_cleanup_receipt)
   - **graphshell_docs**
     - **design**
+      - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
       - [accessibility_aa_waiver_register](design_docs/graphshell_docs/design/accessibility_aa_waiver_register)
       - [accessibility_baseline_checklist](design_docs/graphshell_docs/design/accessibility_baseline_checklist)
       - [command_semantics_matrix](design_docs/graphshell_docs/design/command_semantics_matrix)

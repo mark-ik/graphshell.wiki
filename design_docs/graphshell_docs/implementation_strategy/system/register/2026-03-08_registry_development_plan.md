@@ -22,6 +22,10 @@ The goal is a fully operable Register layer in which every registry is:
 - Tested at the contract boundary via unit and scenario tests
 - Connected to other registries only through the `SignalRoutingLayer` or `ControlPanel`, never via direct inter-registry calls
 
+Archive note:
+- This master plan is not ready to archive. `RendererRegistry` (Sector B) and the remaining Sector
+  G WASM/mod-theme follow-ons are still open.
+
 ---
 
 ## Registry Inventory
@@ -35,29 +39,29 @@ All registries in the system spec family are listed here. Implementation state i
 
 | Registry | Kind | Struct | API | Wired | Tested | Diag | Sector |
 |---|---|---|---|---|---|---|---|
-| `ProtocolRegistry` | Atomic | ✅ | ⚠️ partial | ✅ | ✅ | ✅ | [A](#sector-a) |
-| `ViewerRegistry` | Atomic | ✅ (atomic) | ⚠️ partial | ✅ | ⚠️ | ✅ | [A](#sector-a) |
-| `ViewerSurfaceRegistry` | Surface | ❌ | ❌ | ❌ | ❌ | ❌ | [A](#sector-a) |
-| `LensRegistry` | Cross-domain | ⚠️ stub | ❌ | ⚠️ | ❌ | ❌ | [A](#sector-a) |
+| `ProtocolRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [A](#sector-a) |
+| `ViewerRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [A](#sector-a) |
+| `ViewerSurfaceRegistry` | Surface | ✅ | ✅ | ✅ | ✅ | ✅ | [A](#sector-a) |
+| `LensRegistry` | Cross-domain | ✅ | ✅ | ✅ | ✅ | ✅ | [A](#sector-a) |
 | `InputRegistry` | Domain | ✅ | ⚠️ partial | ✅ | ✅ | ✅ | [B](#sector-b) |
 | `ActionRegistry` | Atomic | ✅ | ⚠️ partial | ✅ | ✅ | ✅ | [B](#sector-b) |
 | `RendererRegistry` | Atomic (new) | ❌ | ❌ | ❌ | ❌ | ❌ | [B](#sector-b) |
 | `IdentityRegistry` | Atomic | ✅ | ⚠️ stub crypto | ✅ | ✅ | ✅ | [C](#sector-c) |
 | `NostrCoreRegistry` | Native mod | ✅ | ✅ | ✅ | ✅ | ✅ | [C](#sector-c) |
-| `CanvasRegistry` | Surface | ❌ | ❌ | ❌ | ❌ | ❌ | [D](#sector-d) |
-| `LayoutRegistry` | Atomic | ❌ | ❌ | ❌ | ❌ | ❌ | [D](#sector-d) |
-| `PhysicsProfileRegistry` | Atomic | ❌ | ❌ | ❌ | ❌ | ❌ | [D](#sector-d) |
-| `LayoutDomainRegistry` | Domain | ❌ | ❌ | ❌ | ❌ | ❌ | [D](#sector-d) |
-| `PresentationDomainRegistry` | Domain | ❌ | ❌ | ❌ | ❌ | ❌ | [D](#sector-d) |
-| `WorkbenchSurfaceRegistry` | Surface | ❌ | ❌ | ❌ | ❌ | ❌ | [E](#sector-e) |
-| `WorkflowRegistry` | Domain | ❌ | ❌ | ❌ | ❌ | ❌ | [E](#sector-e) |
-| `KnowledgeRegistry` | Atomic | ⚠️ shim | ⚠️ reconcile-only | ⚠️ | ✅ | ❌ | [F](#sector-f) |
-| `IndexRegistry` | Atomic | ❌ | ❌ | ❌ | ❌ | ❌ | [F](#sector-f) |
-| `DiagnosticsRegistry` | Atomic | ✅ (atomic) | ⚠️ | ✅ | ⚠️ | — | [F](#sector-f) |
+| `CanvasRegistry` | Surface | ✅ | ✅ | ✅ | ✅ | ✅ | [D](#sector-d) |
+| `LayoutRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [D](#sector-d) |
+| `PhysicsProfileRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [D](#sector-d) |
+| `LayoutDomainRegistry` | Domain | ✅ | ✅ | ✅ | ✅ | ✅ | [D](#sector-d) |
+| `PresentationDomainRegistry` | Domain | ✅ | ✅ | ✅ | ✅ | ✅ | [D](#sector-d) |
+| `WorkbenchSurfaceRegistry` | Surface | ✅ | ✅ | ✅ | ✅ | ✅ | [E](#sector-e) |
+| `WorkflowRegistry` | Domain | ✅ | ✅ | ✅ | ✅ | ✅ | [E](#sector-e) |
+| `KnowledgeRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [F](#sector-f) |
+| `IndexRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [F](#sector-f) |
+| `DiagnosticsRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [F](#sector-f) |
 | `ModRegistry` | Atomic | ✅ (atomic) | ✅ | ✅ | ✅ | ✅ | [G](#sector-g) |
-| `AgentRegistry` | Atomic | ❌ | ❌ | ❌ | ❌ | ❌ | [G](#sector-g) |
-| `ThemeRegistry` | Atomic | ❌ | ❌ | ❌ | ❌ | ❌ | [G](#sector-g) |
-| `SignalRoutingLayer` → `SignalBus` | Infrastructure | ✅ skeleton | ⚠️ narrow topics | ✅ | ✅ | ✅ | [H](#sector-h) |
+| `AgentRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [G](#sector-g) |
+| `ThemeRegistry` | Atomic | ✅ | ✅ | ✅ | ✅ | ✅ | [G](#sector-g) |
+| `SignalRoutingLayer` → `SignalBus` | Infrastructure | ✅ | ✅ | ✅ | ✅ | ✅ | [H](#sector-h) |
 
 ---
 
@@ -110,7 +114,12 @@ URI → ProtocolRegistry (scheme → MIME) → ViewerRegistry (MIME → ViewerId
 
 This is the core rendering contract. Every node that displays content depends on it.
 
-Current state: `ProtocolRegistry` has a good scaffold but lacks async MIME probing and mod-provided scheme handlers. `ViewerRegistry` exists in the atomic layer but lacks the domain surface wiring. `ViewerSurfaceRegistry` does not exist as a struct. `LensRegistry` is a one-line stub.
+Current state: Sector A is implemented. `ProtocolRegistry` now drives URI-aware MIME inference and
+cancellable content-type probes, `ViewerRegistry` exposes capability descriptions and canonical
+fallback behavior, the existing layout-domain `ViewerSurfaceRegistry` now resolves viewer-specific
+surface profiles at runtime, and `LensRegistry` now supports content-aware + semantic-overlay
+resolution/composition. Remaining work in this area is refinement, not missing authority
+existence.
 
 ---
 
@@ -139,9 +148,15 @@ Current state: Both `InputRegistry` and `ActionRegistry` have functional cores b
 **Registries:** `IdentityRegistry`, `NostrCoreRegistry`
 **Plan:** [2026-03-08_sector_c_identity_verse_plan.md](2026-03-08_sector_c_identity_verse_plan.md)
 
-Identity and Verse are co-dependent: Nostr event signing draws on the identity keypair, device sync requires trusted peer identity, and NIP-46 delegation bridges the two registries.
+Identity and Verse are co-dependent, but they no longer share one cryptographic lane: transport
+trust and `NodeId` stay in `IdentityRegistry`, while public/user signing remains the unfinished
+`UserIdentity` lane on the Nostr side.
 
-Current state: `IdentityRegistry` is functional but uses SHA256 stub signing (no real ed25519 keypair). `NostrCoreRegistry` is the most complete registry in the system but lacks a real relay backend and NIP-46 signer implementation. Keypair ownership is duplicated across both registries.
+Current state: `IdentityRegistry` now owns real Ed25519 node signing, key persistence, Verse trust
+state, and signed presence-binding assertions. `NostrCoreRegistry` now has a supervised websocket
+relay backend, restart-safe subscription persistence, relay connection diagnostics, and a local
+secp256k1 user-signing lane. NIP-46 delegated signing is now landed on top of that lane, so the
+remaining work in Sector C is policy/UX follow-on depth rather than registry-runtime closure.
 
 ---
 
@@ -150,7 +165,9 @@ Current state: `IdentityRegistry` is functional but uses SHA256 stub signing (no
 **Registries:** `CanvasRegistry`, `LayoutRegistry`, `PhysicsProfileRegistry`, `LayoutDomainRegistry`, `PresentationDomainRegistry`
 **Plan:** [2026-03-08_sector_d_canvas_surface_plan.md](2026-03-08_sector_d_canvas_surface_plan.md)
 
-The canvas surface registries govern everything about how the graph looks and moves. None of these registries have Rust implementations yet; the graph is driven by hardcoded constants in `render/mod.rs` and `graph_app.rs`.
+The canvas surface registries now exist as live runtime authorities. The sector work moved graph
+physics, canvas interaction policy, layout algorithm ownership, layout-domain coordination, and
+presentation tokens out of ad hoc render logic and into registry-owned runtime paths.
 
 These five registries are tightly coupled by the layout-first principle (layout resolves before presentation) and must be developed together.
 
@@ -163,7 +180,8 @@ These five registries are tightly coupled by the layout-first principle (layout 
 
 The workbench surface registries govern tile-tree layout policy and session modes. `WorkbenchSurfaceRegistry` owns the tile-tree policy authority that SYSTEM_REGISTER names as one of the two mutation authorities. `WorkflowRegistry` composes Lens × WorkbenchProfile into named session modes.
 
-Both registries are not yet implemented. Their development enables the complete two-authority model to be enforced.
+Both registries are implemented. Remaining work in this sector is rollback/stabilization depth, not
+authority existence.
 
 ---
 
@@ -172,9 +190,16 @@ Both registries are not yet implemented. Their development enables the complete 
 **Registries:** `KnowledgeRegistry`, `IndexRegistry`, `DiagnosticsRegistry`
 **Plan:** [2026-03-08_sector_f_knowledge_index_plan.md](2026-03-08_sector_f_knowledge_index_plan.md)
 
-The knowledge and index registries form the semantic layer. `KnowledgeRegistry` currently exists as a reconcile shim. `IndexRegistry` does not exist. `DiagnosticsRegistry` exists in the atomic layer but lacks the versioned payload schema contract from its spec.
+The knowledge/index/diagnostics registries now exist as live runtime authorities. `KnowledgeRegistry`
+owns bundled UDC seed data, validation, query APIs, semantic-distance helpers, and semantic-index
+lifecycle signaling. `IndexRegistry` owns `index:local` / `index:history` / `index:knowledge`
+fanout and now backs the omnibox submit/action path. `DiagnosticsRegistry` now carries schema,
+severity, retention, sampling, invariant, and config-roundtrip contract surfaces.
 
-Diagnostics must be advanced first in this sector as it is a prerequisite for cross-sector test harness confidence.
+Residual follow-ons are now explicit rather than hidden sector blockers:
+- omnibar suggestion-dropdown UI still uses a legacy candidate pipeline instead of `IndexRegistry`
+- semantic placement-anchor consumption still needs a semantic-tagged node-creation caller
+- `index:timeline` remains a future history-coupled stub rather than a live provider
 
 ---
 
@@ -183,7 +208,18 @@ Diagnostics must be advanced first in this sector as it is a prerequisite for cr
 **Registries:** `ModRegistry`, `AgentRegistry`, `ThemeRegistry`
 **Plan:** [2026-03-08_sector_g_mod_agent_plan.md](2026-03-08_sector_g_mod_agent_plan.md)
 
-`ModRegistry` is the most complete registry in the system (already wired, tested, discovery via `inventory`). The sector work is advancing the other two: `AgentRegistry` is the Register-owned version of supervised background capability, complementing the `ControlPanel`'s worker model. `ThemeRegistry` provides the visual token resolution that the presentation domain needs.
+Sector G now has real runtime-owned `AgentRegistry` and `ThemeRegistry` authorities. The GUI and
+phase-helper surfaces now share one global `RegistryRuntime` authority, `ControlPanel` supervises
+registered agents, and the built-in `agent:tag_suggester` uses the signal bus plus reducer intent
+ingress instead of direct app-state mutation.
+
+Remaining Sector G work is explicit rather than hidden:
+- `ModRegistry` still lacks a real WASM host / intent bridge.
+- `GraphIntent::ModDeactivated` still does not exist as the reducer-carried unload receipt from the
+  original plan.
+- Theme activation is runtime-owned, but startup OS-theme detection and mod-provided theme
+  activation remain follow-on work.
+- Theme token migration is substantial but not yet absolute across all `render/` literals.
 
 ---
 
@@ -192,7 +228,7 @@ Diagnostics must be advanced first in this sector as it is a prerequisite for cr
 **Registries:** `SignalRoutingLayer` → `SignalBus`
 **Plan:** [2026-03-08_sector_h_signal_infrastructure_plan.md](2026-03-08_sector_h_signal_infrastructure_plan.md)
 
-The signal routing layer exists as a functional skeleton (SR2/SR3 done gates met) but is narrow in scope. The full `SignalBus` abstraction with typed topics, async observers, dead-letter visibility, and backpressure policy is the SR3 → SR4 migration target.
+Sector H is implemented. `SignalRoutingLayer` now backs an explicit `SignalBus` trait facade, the topic model includes navigation/lifecycle/sync/registry-event/input-event families, dead-letter and lag visibility are surfaced through diagnostics, and async subscribers are available through the runtime signal APIs. The main remaining follow-on is consumer adoption in Sector G, not missing signal-bus authority.
 
 ---
 

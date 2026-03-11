@@ -252,6 +252,16 @@ A self-hosted relay is a single process with SQLite backing (strfry, nostr-rs-re
 
 These cannot be unified into a single keypair without a protocol change. The two-layer model (`UserIdentity` / `NodeId`) is the correct response — bind them via a signed assertion in the presence broadcast rather than trying to use one keypair for both purposes.
 
+Implementation note as of 2026-03-10:
+
+- Graphshell now carries a short-lived signed presence-binding assertion on the Verse discovery path.
+- That assertion binds the transport `NodeId` to a user-identity claim for a scoped audience/TTL.
+- The current local user-identity signer is now a dedicated secp256k1 lane, separate from the
+  Ed25519 transport identity.
+- NIP-46 delegated signing is now wired through the relay worker for remote signer flows.
+- Remaining follow-ons are bunker-URI/policy UX and other signer-surface integrations, not the
+  underlying two-layer identity model.
+
 ### libp2p-iroh bridge
 
 The `libp2p-iroh` crate allows iroh's QUIC transport and NAT traversal to be used by a libp2p host. This means Verse's libp2p swarm can use iroh's superior hole-punching without reimplementing it. Use this bridge when implementing Verse — do not run iroh and libp2p as completely separate stacks.

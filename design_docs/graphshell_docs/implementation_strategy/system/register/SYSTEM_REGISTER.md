@@ -48,7 +48,7 @@ This hub remains the navigation/index surface and historical implementation guid
 
 The **Control Panel** is the async adapter layer that allows concurrent background producers — network device sync, prefetch scheduler, memory monitor, mod loader lifecycle — to feed intents into the synchronous two-phase reducer without compromising determinism or testability.
 
-The Control Panel is a core component of **The Register** (implemented today as `RegistryRuntime` + `ControlPanel`, with a transitional signal-routing layer and a planned `SignalBus`-class abstraction).
+The Control Panel is a core component of **The Register** (implemented today as `RegistryRuntime` + `ControlPanel` + an explicit `SignalBus` trait backed by `SignalRoutingLayer`).
 
 **Key principle:** The reducer stays 100% synchronous and testable. All I/O and background work happens in supervised tokio tasks that communicate exclusively via the current intent queue. This is an async *adapter layer* around a deterministic sync core, not an async rewrite.
 
@@ -80,19 +80,40 @@ Implemented:
 - `ControlPanel` async worker supervision and multi-producer intent queueing
 - Main GUI integration for control-panel worker lifecycle and intent draining
 - RegistryRuntime composition root for atomic/domain registries and mod/runtime services
+- Shared `RegistryRuntime` authority across GUI-owned runtime state and `phase3_*` helper paths
 - RegistryRuntime provider-wired phase0 protocol/viewer dispatch paths and diagnostics coverage
+- Runtime-owned content-pipeline completion: URI-aware protocol MIME inference, cancellable
+  content-type probes, viewer capability description, viewer-surface profile resolution, and
+  content-aware lens composition
 - Folded viewer/surface capability-conformance declarations with runtime diagnostics inspection hooks
+- Runtime-owned canvas, physics, layout-domain, and presentation-domain profile resolution paths
+- Runtime-owned diagnostics, knowledge, and index authorities with semantic lifecycle signaling and
+  omnibox submit-path search fanout
+- Runtime-owned theme activation, built-in theme descriptors, and tokenized command/radial surfaces
+- Register-owned `AgentRegistry` with `ControlPanel` supervision and built-in `agent:tag_suggester`
+  signal-driven suggestion ingress
 
 Gaps / active architectural work:
-- Signal/event routing is still transitional (no dedicated `SignalBus` abstraction/API yet)
 - Canonical docs/terminology wording still needs tightening around `Signal` vs `Intent` vs direct calls (routing rules are defined here but not yet propagated everywhere)
 - Some authority-boundary misroutes are still too silent in fallback/no-op paths and should surface more explicitly during development
+- Layout execution still uses `egui_graphs` as the widget substrate, but algorithm ownership is now
+  registry-owned through `LayoutRegistry` + `app/graph_layout.rs`; remaining work here is
+  stabilization, not missing authority structure
+- Omnibar suggestion-dropdown UI still has a legacy local candidate pipeline; only the submit/action
+  path is currently unified through `IndexRegistry`
+- `index:timeline` remains future history work; the provider shape is planned, but no live timeline
+  index source exists yet
+- `ModRegistry` still lacks a real WASM host / intent bridge, so Sector G is not fully closed
+- Theme activation is runtime-owned, but startup OS-theme detection and mod-provided theme
+  activation remain open follow-ons
+- The registry development plan cannot be archived yet; `RendererRegistry` (Sector B) and the
+  remaining Sector G mod follow-ons are still active work
 
 ## Architecture Roles (Register vs Control Panel vs SignalBus)
 
 - **The Register**: Runtime composition root / infrastructure host (`RegistryRuntime`) that owns registries, mod/runtime wiring, and supervises the `ControlPanel`.
 - **Control Panel**: Async coordination/process host for workers that produce intents and background runtime tasks.
-- **SignalBus (or equivalent)**: Typed event distribution fabric for decoupled publish/subscribe between registries, mods, subsystems, and observers. Architectural role is expected; concrete API is future work.
+- **SignalBus**: Typed event distribution fabric for decoupled publish/subscribe between registries, mods, subsystems, and observers. Implemented today as a trait facade over `SignalRoutingLayer`.
 
 ## Routing Decision Rules (Signal vs Intent vs Call)
 
@@ -141,16 +162,21 @@ architecture — not a gap — **provided the intercept is documented and
 consistent**.
 
 **Current status (2026-03-10):**
-- The old silent-no-op gap has been partially addressed by adding a reducer-side
+- The old silent-no-op gap has been addressed by a reducer-side
   warning/classification seam for graph-carrier intents that are actually
   workbench-authority bridges.
-- The practical current seam is not raw `WorkbenchIntent` reaching
+- `WorkbenchSurfaceRegistry` now exists and is the concrete workbench authority
+  object reached by the frame-loop adapter path.
+- The practical bridge seam is still not raw `WorkbenchIntent` reaching
   `apply_intents()` by type; it is graph-carrier bridge intents such as
   `RouteGraphViewToWorkbench` reaching reducer ingress before being forwarded to
   workbench authority.
-- This closes the "silent misroute" problem at the current carrier layer, but
-  does **not** mean `WorkbenchSurfaceRegistry` exists yet. Full authority
-  embodiment still belongs to Sector E.
+- Workflow lifecycle changes now publish through the Register signal-routing
+  layer, and Sector D now provides runtime-stateful canvas/physics/layout
+  authorities for those activations.
+- Semantic-index changes now also publish through the Register signal-routing
+  layer, and the GUI-side observer path re-resolves registry-backed view lenses
+  when those lifecycle notifications arrive.
 
 ### Routing anti-patterns to avoid
 
@@ -220,7 +246,7 @@ Core requirements:
 - Diagnostics hooks (queue depth, dropped signals, handler failures, latency)
 
 Done gates:
-- [x] Register signal bus/fabric implementation replaces transitional direct routing in selected paths (navigation path)
+- [x] Register signal bus/fabric implementation replaces transitional direct routing in selected paths (navigation + lifecycle + registry/input event paths)
 - [x] Diagnostics channels report signal routing health (`register.signal_routing.*`)
 - [x] Mod-triggered cross-registry workflow path uses signal routing instead of direct wiring (mod lifecycle route via `phase3_route_mod_lifecycle_event`)
 - [x] Subsystem health propagation path uses signal routing (or equivalent observer fabric) (`phase3_propagate_subsystem_health_memory_pressure`)
@@ -236,7 +262,7 @@ Done gates:
 - [x] Legacy dispatch callsites removed or wrapped behind Register APIs (phase0/phase2/phase3 runtime dispatch wrappers)
 - [x] Legacy dispatch callsites removed or wrapped behind Register APIs (phase0 navigation/provider-wired runtime dispatch slice; see `#82`)
 - [x] Internal settings workbench routes (`verso://settings/*` canonical, legacy `graphshell://settings/*` alias) are pane-authority and no longer reducer-panel owned
-- [x] `RegistryRuntime` + signal routing layer responsibilities are documented and tested (SR2/SR3 routing tests + runtime dispatch tests)
+- [x] `RegistryRuntime` + `SignalBus` responsibilities are documented and tested (SR2/SR3/SR4 routing tests + runtime dispatch tests)
 - [x] `ControlPanel` API surface reflects coordinator/process-host role only (queue internals private; coordination exposed via spawn/drain/shutdown and command/lifecycle policy APIs)
 
 ---
