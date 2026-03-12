@@ -267,6 +267,8 @@
         - [SUBSYSTEM_SECURITY](design_docs/graphshell_docs/implementation_strategy/subsystem_security/SUBSYSTEM_SECURITY)
       - **subsystem_storage**
         - [2026-03-08_unified_storage_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_storage/2026-03-08_unified_storage_architecture_plan)
+        - [2026-03-11_client_storage_manager_implementation_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_storage/2026-03-11_client_storage_manager_implementation_plan)
+        - [2026-03-11_graphstore_vs_client_storage_manager_note](design_docs/graphshell_docs/implementation_strategy/subsystem_storage/2026-03-11_graphstore_vs_client_storage_manager_note)
         - [storage_and_persistence_integrity_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_storage/storage_and_persistence_integrity_spec)
         - [SUBSYSTEM_STORAGE](design_docs/graphshell_docs/implementation_strategy/subsystem_storage/SUBSYSTEM_STORAGE)
       - **subsystem_ux_semantics**
@@ -375,6 +377,7 @@
       - [2026-03-03_pre_wgpu_feature_validation_gate_checklist](design_docs/graphshell_docs/implementation_strategy/2026-03-03_pre_wgpu_feature_validation_gate_checklist)
       - [2026-03-03_pre_wgpu_plot](design_docs/graphshell_docs/implementation_strategy/2026-03-03_pre_wgpu_plot)
       - [2026-03-03_spec_conflict_resolution_register](design_docs/graphshell_docs/implementation_strategy/2026-03-03_spec_conflict_resolution_register)
+      - [2026-03-11_boa_scripting_engine_plan](design_docs/graphshell_docs/implementation_strategy/2026-03-11_boa_scripting_engine_plan)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
