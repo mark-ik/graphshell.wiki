@@ -3,6 +3,7 @@
 This wiki is auto-synced from the repository `design_docs/` directory.
 
 ## Top-level Docs
+- [2026-03-14_documentation_compression_plan](design_docs/2026-03-14_documentation_compression_plan)
 - [AI_USAGE](design_docs/AI_USAGE)
 - [DOC_POLICY](design_docs/DOC_POLICY)
 - [DOC_README](design_docs/DOC_README)

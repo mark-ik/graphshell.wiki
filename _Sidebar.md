@@ -473,6 +473,7 @@
       - [2026-03-05_verse_economic_model](design_docs/verse_docs/technical_architecture/2026-03-05_verse_economic_model)
       - [2026-03-05_verse_nostr_dvm_integration](design_docs/verse_docs/technical_architecture/2026-03-05_verse_nostr_dvm_integration)
       - [VERSE_AS_NETWORK](design_docs/verse_docs/technical_architecture/VERSE_AS_NETWORK)
+  - [2026-03-14_documentation_compression_plan](design_docs/2026-03-14_documentation_compression_plan)
   - [AI_USAGE](design_docs/AI_USAGE)
   - [DOC_POLICY](design_docs/DOC_POLICY)
   - [DOC_README](design_docs/DOC_README)
