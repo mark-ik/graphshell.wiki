@@ -176,6 +176,24 @@
           - **viewer**
             - [2026-02-26_composited_viewer_pass_contract](design_docs/archive_docs/checkpoint_2026-03-10/graphshell_docs/implementation_strategy/viewer/2026-02-26_composited_viewer_pass_contract)
       - [2026-03-10_planning_register_audit_cleanup_receipt](design_docs/archive_docs/checkpoint_2026-03-10/2026-03-10_planning_register_audit_cleanup_receipt)
+    - **checkpoint_2026-03-18**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **aspect_render**
+            - [2026-02-27_egui_wgpu_custom_canvas_migration_strategy](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/aspect_render/2026-02-27_egui_wgpu_custom_canvas_migration_strategy)
+            - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_readiness_gate_feature_guardrails)
+          - **system**
+            - **register**
+              - [2026-03-08_sector_a_content_pipeline_plan](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_a_content_pipeline_plan)
+              - [2026-03-08_sector_d_canvas_surface_plan](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_d_canvas_surface_plan)
+              - [2026-03-08_sector_f_knowledge_index_plan](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_f_knowledge_index_plan)
+            - [2026-02-22_registry_layer_plan](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/system/2026-02-22_registry_layer_plan)
+            - [2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map)
+          - [2026-02-28_stabilization_progress_receipt](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/2026-02-28_stabilization_progress_receipt)
+          - [2026-03-01_backend_bridge_contract_c_plus_f_receipt](design_docs/archive_docs/checkpoint_2026-03-18/graphshell_docs/implementation_strategy/2026-03-01_backend_bridge_contract_c_plus_f_receipt)
+      - [2026-03-18_event_log_fact_store_query_architecture](design_docs/archive_docs/checkpoint_2026-03-18/2026-03-18_event_log_fact_store_query_architecture)
+      - [2026-03-18_fact_query_type_sketch](design_docs/archive_docs/checkpoint_2026-03-18/2026-03-18_fact_query_type_sketch)
+      - [node_navigation_history_spec](design_docs/archive_docs/checkpoint_2026-03-18/node_navigation_history_spec)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -204,8 +222,6 @@
         - [toolbar_omnibar_behavior_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/toolbar_omnibar_behavior_spec)
       - **aspect_render**
         - [2026-02-20_embedder_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-20_embedder_decomposition_plan)
-        - [2026-02-27_egui_wgpu_custom_canvas_migration_strategy](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-27_egui_wgpu_custom_canvas_migration_strategy)
-        - [2026-03-01_webrender_readiness_gate_feature_guardrails](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_readiness_gate_feature_guardrails)
         - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan)
         - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
         - [2026-03-08_render_mod_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
@@ -269,6 +285,7 @@
         - [2026-02-11_bookmarks_history_import_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-02-11_bookmarks_history_import_plan)
         - [2026-02-20_edge_traversal_impl_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-02-20_edge_traversal_impl_plan)
         - [2026-03-08_unified_history_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-03-08_unified_history_architecture_plan)
+        - [2026-03-18_mixed_timeline_contract](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-03-18_mixed_timeline_contract)
         - [edge_traversal_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/edge_traversal_spec)
         - [history_timeline_and_temporal_navigation_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/history_timeline_and_temporal_navigation_spec)
         - [node_audit_log_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/node_audit_log_spec)
@@ -302,12 +319,9 @@
       - **system**
         - **register**
           - [2026-03-08_registry_development_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_registry_development_plan)
-          - [2026-03-08_sector_a_content_pipeline_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_a_content_pipeline_plan)
           - [2026-03-08_sector_b_input_dispatch_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_b_input_dispatch_plan)
           - [2026-03-08_sector_c_identity_verse_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_c_identity_verse_plan)
-          - [2026-03-08_sector_d_canvas_surface_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_d_canvas_surface_plan)
           - [2026-03-08_sector_e_workbench_surface_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_e_workbench_surface_plan)
-          - [2026-03-08_sector_f_knowledge_index_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_f_knowledge_index_plan)
           - [2026-03-08_sector_g_mod_agent_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_g_mod_agent_plan)
           - [2026-03-08_sector_h_signal_infrastructure_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_h_signal_infrastructure_plan)
           - [2026-03-17_matrix_core_type_sketch](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-17_matrix_core_type_sketch)
@@ -337,12 +351,10 @@
           - [workbench_surface_registry_spec](design_docs/graphshell_docs/implementation_strategy/system/register/workbench_surface_registry_spec)
           - [workflow_registry_spec](design_docs/graphshell_docs/implementation_strategy/system/register/workflow_registry_spec)
         - [2026-02-21_lifecycle_intent_model](design_docs/graphshell_docs/implementation_strategy/system/2026-02-21_lifecycle_intent_model)
-        - [2026-02-22_registry_layer_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-02-22_registry_layer_plan)
         - [2026-03-03_graphshell_address_scheme_implementation_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-03_graphshell_address_scheme_implementation_plan)
         - [2026-03-05_cp4_p2p_sync_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_cp4_p2p_sync_plan)
         - [2026-03-05_network_architecture](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_network_architecture)
         - [2026-03-05_nostr_mod_system](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_nostr_mod_system)
-        - [2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map)
         - [2026-03-06_foundational_reset_implementation_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_implementation_plan)
         - [2026-03-06_reducer_only_mutation_enforcement_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_reducer_only_mutation_enforcement_plan)
         - [2026-03-08_graph_app_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_graph_app_decomposition_plan)
@@ -399,9 +411,7 @@
         - [workbench_backlog_pack](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_backlog_pack)
         - [workbench_frame_tile_interaction_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_frame_tile_interaction_spec)
         - [workbench_profile_and_workflow_composition_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_profile_and_workflow_composition_spec)
-      - [2026-02-28_stabilization_progress_receipt](design_docs/graphshell_docs/implementation_strategy/2026-02-28_stabilization_progress_receipt)
       - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_contract_register)
-      - [2026-03-01_backend_bridge_contract_c_plus_f_receipt](design_docs/graphshell_docs/implementation_strategy/2026-03-01_backend_bridge_contract_c_plus_f_receipt)
       - [2026-03-01_complete_feature_inventory](design_docs/graphshell_docs/implementation_strategy/2026-03-01_complete_feature_inventory)
       - [2026-03-01_ux_migration_design_spec](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_design_spec)
       - [2026-03-01_ux_migration_feature_spec_coverage_matrix](design_docs/graphshell_docs/implementation_strategy/2026-03-01_ux_migration_feature_spec_coverage_matrix)
