@@ -194,6 +194,10 @@
       - [2026-03-18_event_log_fact_store_query_architecture](design_docs/archive_docs/checkpoint_2026-03-18/2026-03-18_event_log_fact_store_query_architecture)
       - [2026-03-18_fact_query_type_sketch](design_docs/archive_docs/checkpoint_2026-03-18/2026-03-18_fact_query_type_sketch)
       - [node_navigation_history_spec](design_docs/archive_docs/checkpoint_2026-03-18/node_navigation_history_spec)
+    - **checkpoint_2026-03-19**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - [2026-03-19_graph_app_decomposition_plan](design_docs/archive_docs/checkpoint_2026-03-19/graphshell_docs/implementation_strategy/2026-03-19_graph_app_decomposition_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
