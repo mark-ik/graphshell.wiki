@@ -198,6 +198,8 @@
       - **graphshell_docs**
         - **implementation_strategy**
           - [2026-03-19_graph_app_decomposition_plan](design_docs/archive_docs/checkpoint_2026-03-19/graphshell_docs/implementation_strategy/2026-03-19_graph_app_decomposition_plan)
+    - **checkpoint_2026-03-21**
+      - [2026-03-20_arrangement_graph_projection_plan](design_docs/archive_docs/checkpoint_2026-03-21/2026-03-20_arrangement_graph_projection_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -251,6 +253,8 @@
         - [2026-03-14_edge_operability_matrix](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-14_edge_operability_matrix)
         - [2026-03-14_edge_visual_encoding_spec](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-14_edge_visual_encoding_spec)
         - [2026-03-14_graph_relation_families](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-14_graph_relation_families)
+        - [2026-03-21_edge_family_and_provenance_expansion_plan](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-21_edge_family_and_provenance_expansion_plan)
+        - [2026-03-21_edge_payload_type_sketch](design_docs/graphshell_docs/implementation_strategy/canvas/2026-03-21_edge_payload_type_sketch)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/canvas/agent_derived_edges_spec)
         - [CANVAS](design_docs/graphshell_docs/implementation_strategy/canvas/CANVAS)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/canvas/facet_pane_routing_spec)
@@ -414,6 +418,7 @@
         - [WORKBENCH](design_docs/graphshell_docs/implementation_strategy/workbench/WORKBENCH)
         - [workbench_backlog_pack](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_backlog_pack)
         - [workbench_frame_tile_interaction_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_frame_tile_interaction_spec)
+        - [workbench_layout_policy_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_layout_policy_spec)
         - [workbench_profile_and_workflow_composition_spec](design_docs/graphshell_docs/implementation_strategy/workbench/workbench_profile_and_workflow_composition_spec)
       - [2026-02-28_ux_contract_register](design_docs/graphshell_docs/implementation_strategy/2026-02-28_ux_contract_register)
       - [2026-03-01_complete_feature_inventory](design_docs/graphshell_docs/implementation_strategy/2026-03-01_complete_feature_inventory)
