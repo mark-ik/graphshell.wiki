@@ -410,6 +410,7 @@
         - [2026-03-03_pane_opening_mode_and_simplification_suppressed_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-03_pane_opening_mode_and_simplification_suppressed_plan)
         - [frame_persistence_format_spec](design_docs/graphshell_docs/implementation_strategy/workbench/frame_persistence_format_spec)
         - [graph_first_frame_semantics_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graph_first_frame_semantics_spec)
+        - [graphlet_projection_binding_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graphlet_projection_binding_spec)
         - [navigator_backlog_pack](design_docs/graphshell_docs/implementation_strategy/workbench/navigator_backlog_pack)
         - [navigator_graph_isomorphism_spec](design_docs/graphshell_docs/implementation_strategy/workbench/navigator_graph_isomorphism_spec)
         - [pane_chrome_and_promotion_spec](design_docs/graphshell_docs/implementation_strategy/workbench/pane_chrome_and_promotion_spec)
