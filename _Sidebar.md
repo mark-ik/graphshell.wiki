@@ -200,6 +200,14 @@
           - [2026-03-19_graph_app_decomposition_plan](design_docs/archive_docs/checkpoint_2026-03-19/graphshell_docs/implementation_strategy/2026-03-19_graph_app_decomposition_plan)
     - **checkpoint_2026-03-21**
       - [2026-03-20_arrangement_graph_projection_plan](design_docs/archive_docs/checkpoint_2026-03-21/2026-03-20_arrangement_graph_projection_plan)
+    - **checkpoint_2026-03-22**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **aspect_render**
+            - [2026-02-20_embedder_decomposition_plan](design_docs/archive_docs/checkpoint_2026-03-22/graphshell_docs/implementation_strategy/aspect_render/2026-02-20_embedder_decomposition_plan)
+          - **system**
+            - [2026-03-08_servoshell_debtclear_plan](design_docs/archive_docs/checkpoint_2026-03-22/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_debtclear_plan)
+            - [2026-03-08_servoshell_residue_audit](design_docs/archive_docs/checkpoint_2026-03-22/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_residue_audit)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -227,7 +235,6 @@
         - [semantic_event_pipeline_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/semantic_event_pipeline_spec)
         - [toolbar_omnibar_behavior_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/toolbar_omnibar_behavior_spec)
       - **aspect_render**
-        - [2026-02-20_embedder_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-02-20_embedder_decomposition_plan)
         - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan)
         - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
         - [2026-03-08_render_mod_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
@@ -366,8 +373,6 @@
         - [2026-03-06_foundational_reset_implementation_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_implementation_plan)
         - [2026-03-06_reducer_only_mutation_enforcement_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_reducer_only_mutation_enforcement_plan)
         - [2026-03-08_graph_app_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_graph_app_decomposition_plan)
-        - [2026-03-08_servoshell_debtclear_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_debtclear_plan)
-        - [2026-03-08_servoshell_residue_audit](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_residue_audit)
         - [2026-03-10_nostr_nip_completion_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-10_nostr_nip_completion_plan)
         - [2026-03-12_architectural_inconsistency_register](design_docs/graphshell_docs/implementation_strategy/system/2026-03-12_architectural_inconsistency_register)
         - [2026-03-12_workspace_decomposition_and_renaming_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-12_workspace_decomposition_and_renaming_plan)
