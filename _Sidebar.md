@@ -281,6 +281,11 @@
         - [NAVIGATOR](design_docs/graphshell_docs/implementation_strategy/navigator/NAVIGATOR)
         - [navigator_backlog_pack](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_backlog_pack)
         - [navigator_interaction_contract](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_interaction_contract)
+      - **shell**
+        - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
+        - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
+        - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
+        - [shell_overview_surface_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_overview_surface_spec)
       - **subsystem_accessibility**
         - [accessibility_interaction_and_capability_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_accessibility/accessibility_interaction_and_capability_spec)
         - [SUBSYSTEM_ACCESSIBILITY](design_docs/graphshell_docs/implementation_strategy/subsystem_accessibility/SUBSYSTEM_ACCESSIBILITY)
@@ -439,6 +444,8 @@
       - [2026-03-03_spec_conflict_resolution_register](design_docs/graphshell_docs/implementation_strategy/2026-03-03_spec_conflict_resolution_register)
       - [2026-03-11_boa_scripting_engine_plan](design_docs/graphshell_docs/implementation_strategy/2026-03-11_boa_scripting_engine_plan)
       - [core-interaction-model-plan](design_docs/graphshell_docs/implementation_strategy/core-interaction-model-plan)
+      - [domain_interaction_acceptance_matrix](design_docs/graphshell_docs/implementation_strategy/domain_interaction_acceptance_matrix)
+      - [plan-featureFirstNowRefactorFriendlyLater.prompt](design_docs/graphshell_docs/implementation_strategy/plan-featureFirstNowRefactorFriendlyLater.prompt)
       - [PLANNING_REGISTER](design_docs/graphshell_docs/implementation_strategy/PLANNING_REGISTER)
     - **research**
       - [2026-02-18_graph_ux_research_report](design_docs/graphshell_docs/research/2026-02-18_graph_ux_research_report)
@@ -463,6 +470,7 @@
       - [2026-03-01_webrender_wgpu_renderer_research](design_docs/graphshell_docs/research/2026-03-01_webrender_wgpu_renderer_research)
       - [2026-03-02_ux_integration_research](design_docs/graphshell_docs/research/2026-03-02_ux_integration_research)
       - [2026-03-04_standards_alignment_report](design_docs/graphshell_docs/research/2026-03-04_standards_alignment_report)
+      - [2026-03-24_tool_comparison_product_lessons](design_docs/graphshell_docs/research/2026-03-24_tool_comparison_product_lessons)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
@@ -474,9 +482,12 @@
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
+      - [domain_interaction_scenarios](design_docs/graphshell_docs/technical_architecture/domain_interaction_scenarios)
+      - [graphlet_model](design_docs/graphshell_docs/technical_architecture/graphlet_model)
       - [GRAPHSHELL_AS_BROWSER](design_docs/graphshell_docs/technical_architecture/GRAPHSHELL_AS_BROWSER)
       - [QUICKSTART](design_docs/graphshell_docs/technical_architecture/QUICKSTART)
       - [TERM_ARCHITECTURE_DESC](design_docs/graphshell_docs/technical_architecture/TERM_ARCHITECTURE_DESC)
+      - [unified_view_model](design_docs/graphshell_docs/technical_architecture/unified_view_model)
       - [VERSO_AS_PEER](design_docs/graphshell_docs/technical_architecture/VERSO_AS_PEER)
       - [VERSO_SERVO_ARCHITECTURE](design_docs/graphshell_docs/technical_architecture/VERSO_SERVO_ARCHITECTURE)
     - **testing**
