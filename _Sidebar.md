@@ -208,6 +208,10 @@
           - **system**
             - [2026-03-08_servoshell_debtclear_plan](design_docs/archive_docs/checkpoint_2026-03-22/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_debtclear_plan)
             - [2026-03-08_servoshell_residue_audit](design_docs/archive_docs/checkpoint_2026-03-22/graphshell_docs/implementation_strategy/system/2026-03-08_servoshell_residue_audit)
+    - **checkpoint_2026-03-27**
+      - **graphshell_docs**
+        - **technical_architecture**
+          - [ARCHITECTURAL_CONCERNS](design_docs/archive_docs/checkpoint_2026-03-27/graphshell_docs/technical_architecture/ARCHITECTURAL_CONCERNS)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -479,7 +483,6 @@
       - [2026-03-01_dependency_inventory](design_docs/graphshell_docs/technical_architecture/2026-03-01_dependency_inventory)
       - [2026-03-08_graphshell_core_extraction_plan](design_docs/graphshell_docs/technical_architecture/2026-03-08_graphshell_core_extraction_plan)
       - [2026-03-12_specification_coverage_register](design_docs/graphshell_docs/technical_architecture/2026-03-12_specification_coverage_register)
-      - [ARCHITECTURAL_CONCERNS](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_CONCERNS)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
