@@ -243,6 +243,8 @@
         - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
         - [2026-03-08_render_mod_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
         - [2026-03-12_compositor_expansion_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-12_compositor_expansion_plan)
+        - [2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan)
+        - [2026-03-27_physics_spike_metrics](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_physics_spike_metrics)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
