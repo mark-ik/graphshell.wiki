@@ -14,7 +14,10 @@ This wiki is auto-synced from the repository `design_docs/` directory.
 ## Sections
 - **archive_docs**
 - **graphshell_docs**
+- **matrix_docs**
+- **nostr_docs**
 - **verse_docs**
+- **verso_docs**
 
 Use `_Sidebar` for full directory navigation.
 
