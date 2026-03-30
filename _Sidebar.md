@@ -212,6 +212,13 @@
       - **graphshell_docs**
         - **technical_architecture**
           - [ARCHITECTURAL_CONCERNS](design_docs/archive_docs/checkpoint_2026-03-27/graphshell_docs/technical_architecture/ARCHITECTURAL_CONCERNS)
+    - **checkpoint_2026-03-28**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **graph**
+            - [2026-03-27_lens_decomposition_and_view_policy_plan](design_docs/archive_docs/checkpoint_2026-03-28/graphshell_docs/implementation_strategy/graph/2026-03-27_lens_decomposition_and_view_policy_plan)
+          - **viewer**
+            - [2026-02-23_wry_integration_strategy](design_docs/archive_docs/checkpoint_2026-03-28/graphshell_docs/implementation_strategy/viewer/2026-02-23_wry_integration_strategy)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -268,7 +275,6 @@
         - [2026-03-14_graph_relation_families](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-14_graph_relation_families)
         - [2026-03-21_edge_family_and_provenance_expansion_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_family_and_provenance_expansion_plan)
         - [2026-03-21_edge_payload_type_sketch](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_payload_type_sketch)
-        - [2026-03-27_lens_decomposition_and_view_policy_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-27_lens_decomposition_and_view_policy_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
@@ -296,6 +302,8 @@
       - **social**
         - **comms**
           - [COMMS_AS_APPLETS](design_docs/graphshell_docs/implementation_strategy/social/comms/COMMS_AS_APPLETS)
+        - **contacts**
+          - [CONTACTS](design_docs/graphshell_docs/implementation_strategy/social/contacts/CONTACTS)
         - **profile**
           - [2026-03-28_social_profile_type_sketch](design_docs/graphshell_docs/implementation_strategy/social/profile/2026-03-28_social_profile_type_sketch)
           - [CAPSULE_PROFILE](design_docs/graphshell_docs/implementation_strategy/social/profile/CAPSULE_PROFILE)
@@ -402,7 +410,6 @@
         - [VERSIONING_POLICY](design_docs/graphshell_docs/implementation_strategy/system/VERSIONING_POLICY)
       - **viewer**
         - [2026-02-11_clipping_dom_extraction_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-11_clipping_dom_extraction_plan)
-        - [2026-02-23_wry_integration_strategy](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-23_wry_integration_strategy)
         - [2026-02-24_universal_content_model_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-24_universal_content_model_plan)
         - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-25_interactive_html_export_plan)
         - [2026-02-26_composited_viewer_pass_contract](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-26_composited_viewer_pass_contract)
@@ -411,6 +418,7 @@
         - [2026-03-02_unified_source_directory_mapping_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-02_unified_source_directory_mapping_plan)
         - [2026-03-05_node_viewport_preview_minimal_slice_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-05_node_viewport_preview_minimal_slice_plan)
         - [2026-03-08_servo_text_editor_architecture_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-08_servo_text_editor_architecture_plan)
+        - [2026-03-28_wry_composited_texture_feasibility_spike](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-28_wry_composited_texture_feasibility_spike)
         - [clipping_and_dom_extraction_spec](design_docs/graphshell_docs/implementation_strategy/viewer/clipping_and_dom_extraction_spec)
         - [node_lifecycle_and_runtime_reconcile_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_lifecycle_and_runtime_reconcile_spec)
         - [node_viewport_preview_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_viewport_preview_spec)
@@ -478,6 +486,7 @@
       - [2026-03-04_standards_alignment_report](design_docs/graphshell_docs/research/2026-03-04_standards_alignment_report)
       - [2026-03-24_tool_comparison_product_lessons](design_docs/graphshell_docs/research/2026-03-24_tool_comparison_product_lessons)
       - [2026-03-27_ambient_graph_visual_effects](design_docs/graphshell_docs/research/2026-03-27_ambient_graph_visual_effects)
+      - [2026-03-29_graph_interaction_brainstorm](design_docs/graphshell_docs/research/2026-03-29_graph_interaction_brainstorm)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
@@ -485,6 +494,9 @@
       - [2026-03-01_dependency_inventory](design_docs/graphshell_docs/technical_architecture/2026-03-01_dependency_inventory)
       - [2026-03-08_graphshell_core_extraction_plan](design_docs/graphshell_docs/technical_architecture/2026-03-08_graphshell_core_extraction_plan)
       - [2026-03-12_specification_coverage_register](design_docs/graphshell_docs/technical_architecture/2026-03-12_specification_coverage_register)
+      - [2026-03-29_middlenet_engine_spec](design_docs/graphshell_docs/technical_architecture/2026-03-29_middlenet_engine_spec)
+      - [2026-03-29_portable_web_core_host_envelopes](design_docs/graphshell_docs/technical_architecture/2026-03-29_portable_web_core_host_envelopes)
+      - [2026-03-29_workspace_restructuring_plan](design_docs/graphshell_docs/technical_architecture/2026-03-29_workspace_restructuring_plan)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
@@ -534,6 +546,7 @@
       - [2026-02-24_wasm_mod_abi_research](design_docs/verse_docs/research/2026-02-24_wasm_mod_abi_research)
       - [2026-02-27_freenet_takeaways_for_verse](design_docs/verse_docs/research/2026-02-27_freenet_takeaways_for_verse)
       - [2026-02-28_verse_concrete_research_agenda](design_docs/verse_docs/research/2026-02-28_verse_concrete_research_agenda)
+      - [2026-03-28_libp2p_nostr_synergy_for_verse](design_docs/verse_docs/research/2026-03-28_libp2p_nostr_synergy_for_verse)
       - [SEARCH_FINDINGS_SUMMARY](design_docs/verse_docs/research/SEARCH_FINDINGS_SUMMARY)
       - [VERSE](design_docs/verse_docs/research/VERSE)
     - **technical_architecture**
@@ -556,6 +569,7 @@
       - [PHASE5_STEP5.3_COMPLETE](design_docs/verso_docs/implementation_strategy/PHASE5_STEP5.3_COMPLETE)
     - **research**
       - [2026-03-28_permacomputing_alignment](design_docs/verso_docs/research/2026-03-28_permacomputing_alignment)
+      - [2026-03-28_rss_feed_graph_model](design_docs/verso_docs/research/2026-03-28_rss_feed_graph_model)
       - [2026-03-28_smolnet_dependency_health_audit](design_docs/verso_docs/research/2026-03-28_smolnet_dependency_health_audit)
       - [2026-03-28_smolnet_follow_on_audit](design_docs/verso_docs/research/2026-03-28_smolnet_follow_on_audit)
     - **technical_architecture**
