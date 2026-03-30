@@ -487,6 +487,7 @@
       - [2026-03-24_tool_comparison_product_lessons](design_docs/graphshell_docs/research/2026-03-24_tool_comparison_product_lessons)
       - [2026-03-27_ambient_graph_visual_effects](design_docs/graphshell_docs/research/2026-03-27_ambient_graph_visual_effects)
       - [2026-03-29_graph_interaction_brainstorm](design_docs/graphshell_docs/research/2026-03-29_graph_interaction_brainstorm)
+      - [2026-03-30_middlenet_vision_synthesis](design_docs/graphshell_docs/research/2026-03-30_middlenet_vision_synthesis)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
@@ -497,6 +498,7 @@
       - [2026-03-29_middlenet_engine_spec](design_docs/graphshell_docs/technical_architecture/2026-03-29_middlenet_engine_spec)
       - [2026-03-29_portable_web_core_host_envelopes](design_docs/graphshell_docs/technical_architecture/2026-03-29_portable_web_core_host_envelopes)
       - [2026-03-29_workspace_restructuring_plan](design_docs/graphshell_docs/technical_architecture/2026-03-29_workspace_restructuring_plan)
+      - [2026-03-30_protocol_modularity_and_host_capability_model](design_docs/graphshell_docs/technical_architecture/2026-03-30_protocol_modularity_and_host_capability_model)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
