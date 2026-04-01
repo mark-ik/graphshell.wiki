@@ -268,7 +268,6 @@
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
         - [running_app_state_boundary_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/running_app_state_boundary_spec)
       - **graph**
-        - [2026-02-23_udc_semantic_tagging_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-23_udc_semantic_tagging_plan)
         - [2026-02-24_layout_behaviors_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
         - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_physics_engine_extensibility_plan)
         - [2026-02-25_doi_fisheye_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-25_doi_fisheye_plan)
