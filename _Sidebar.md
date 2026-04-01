@@ -224,6 +224,7 @@
         - **implementation_strategy**
           - **graph**
             - [2026-02-20_node_badge_and_tagging_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-20_node_badge_and_tagging_plan)
+            - [2026-02-22_multi_graph_pane_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-22_multi_graph_pane_plan)
             - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
   - **graphshell_docs**
     - **design**
@@ -263,7 +264,6 @@
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
         - [running_app_state_boundary_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/running_app_state_boundary_spec)
       - **graph**
-        - [2026-02-22_multi_graph_pane_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-22_multi_graph_pane_plan)
         - [2026-02-23_graph_interaction_consistency_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-23_graph_interaction_consistency_plan)
         - [2026-02-23_udc_semantic_tagging_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-23_udc_semantic_tagging_plan)
         - [2026-02-24_layout_behaviors_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
