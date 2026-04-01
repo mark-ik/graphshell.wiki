@@ -219,6 +219,12 @@
             - [2026-03-27_lens_decomposition_and_view_policy_plan](design_docs/archive_docs/checkpoint_2026-03-28/graphshell_docs/implementation_strategy/graph/2026-03-27_lens_decomposition_and_view_policy_plan)
           - **viewer**
             - [2026-02-23_wry_integration_strategy](design_docs/archive_docs/checkpoint_2026-03-28/graphshell_docs/implementation_strategy/viewer/2026-02-23_wry_integration_strategy)
+    - **checkpoint_2026-04-01**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **graph**
+            - [2026-02-20_node_badge_and_tagging_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-20_node_badge_and_tagging_plan)
+            - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -257,7 +263,6 @@
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
         - [running_app_state_boundary_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/running_app_state_boundary_spec)
       - **graph**
-        - [2026-02-20_node_badge_and_tagging_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-20_node_badge_and_tagging_plan)
         - [2026-02-22_multi_graph_pane_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-22_multi_graph_pane_plan)
         - [2026-02-23_graph_interaction_consistency_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-23_graph_interaction_consistency_plan)
         - [2026-02-23_udc_semantic_tagging_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-23_udc_semantic_tagging_plan)
@@ -275,7 +280,6 @@
         - [2026-03-14_graph_relation_families](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-14_graph_relation_families)
         - [2026-03-21_edge_family_and_provenance_expansion_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_family_and_provenance_expansion_plan)
         - [2026-03-21_edge_payload_type_sketch](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_payload_type_sketch)
-        - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
