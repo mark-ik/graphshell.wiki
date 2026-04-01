@@ -225,6 +225,8 @@
           - **graph**
             - [2026-02-20_node_badge_and_tagging_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-20_node_badge_and_tagging_plan)
             - [2026-02-22_multi_graph_pane_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-22_multi_graph_pane_plan)
+            - [2026-02-23_graph_interaction_consistency_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-23_graph_interaction_consistency_plan)
+            - [2026-02-23_udc_semantic_tagging_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-23_udc_semantic_tagging_plan)
             - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-25_progressive_lens_and_physics_binding_plan)
             - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-05_hybrid_graph_view_overview_atlas_plan)
             - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
@@ -266,7 +268,6 @@
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
         - [running_app_state_boundary_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/running_app_state_boundary_spec)
       - **graph**
-        - [2026-02-23_graph_interaction_consistency_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-23_graph_interaction_consistency_plan)
         - [2026-02-23_udc_semantic_tagging_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-23_udc_semantic_tagging_plan)
         - [2026-02-24_layout_behaviors_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
         - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_physics_engine_extensibility_plan)
@@ -281,6 +282,7 @@
         - [2026-03-14_graph_relation_families](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-14_graph_relation_families)
         - [2026-03-21_edge_family_and_provenance_expansion_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_family_and_provenance_expansion_plan)
         - [2026-03-21_edge_payload_type_sketch](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_payload_type_sketch)
+        - [2026-04-01_swatch_spec_extraction_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-01_swatch_spec_extraction_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
