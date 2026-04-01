@@ -225,6 +225,7 @@
           - **graph**
             - [2026-02-20_node_badge_and_tagging_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-20_node_badge_and_tagging_plan)
             - [2026-02-22_multi_graph_pane_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-22_multi_graph_pane_plan)
+            - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-25_progressive_lens_and_physics_binding_plan)
             - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
   - **graphshell_docs**
     - **design**
@@ -269,7 +270,6 @@
         - [2026-02-24_layout_behaviors_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
         - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_physics_engine_extensibility_plan)
         - [2026-02-25_doi_fisheye_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-25_doi_fisheye_plan)
-        - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-25_progressive_lens_and_physics_binding_plan)
         - [2026-02-27_roadmap_lane_19_readiness_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-27_roadmap_lane_19_readiness_plan)
         - [2026-02-27_viewdimension_acceptance_contract](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-27_viewdimension_acceptance_contract)
         - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-05_hybrid_graph_view_overview_atlas_plan)
