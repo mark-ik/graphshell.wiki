@@ -275,6 +275,7 @@
         - [2026-03-14_graph_relation_families](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-14_graph_relation_families)
         - [2026-03-21_edge_family_and_provenance_expansion_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_family_and_provenance_expansion_plan)
         - [2026-03-21_edge_payload_type_sketch](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_payload_type_sketch)
+        - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
