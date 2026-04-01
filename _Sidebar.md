@@ -226,6 +226,7 @@
             - [2026-02-20_node_badge_and_tagging_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-20_node_badge_and_tagging_plan)
             - [2026-02-22_multi_graph_pane_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-22_multi_graph_pane_plan)
             - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-25_progressive_lens_and_physics_binding_plan)
+            - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-05_hybrid_graph_view_overview_atlas_plan)
             - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
   - **graphshell_docs**
     - **design**

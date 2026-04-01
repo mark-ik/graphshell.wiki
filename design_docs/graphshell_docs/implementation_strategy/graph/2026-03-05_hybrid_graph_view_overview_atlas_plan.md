@@ -1,8 +1,8 @@
 # Hybrid Graph-View Management Plan (Graph Overview Plane + Navigator Atlas)
 
 **Date**: 2026-03-05
-**Status**: Active implementation follow-on (updated 2026-04-01)
-**Priority**: High (UX semantics)
+**Status**: Closed / Archived 2026-04-01 — retained as migration history only; canonical authority now lives in `multi_view_pane_spec.md` and `../navigator/NAVIGATOR.md`
+**Priority**: Historical migration receipt
 
 **Related**:
 
@@ -36,6 +36,7 @@ Refined stance:
 
 - The **Overview Plane** remains graph-owned and is the explicit authoring surface for graph-view regions.
 - The **Atlas** is not a second graph manager. It is a Navigator-hosted orientation surface that may project graph views as swatches, lists, or strips depending on host form factor.
+- The Atlas swatch should eventually be backed by a reusable **Swatch Spec** so Graphshell can embed small interactive graph projections in multiple UI contexts without inventing a new minimap widget each time.
 - **Sidebar** Navigator hosts may render a true overview swatch or minimap-like card when there is enough space.
 - **Toolbar** Navigator hosts should degrade to compact chips, strips, and counts rather than forcing a tiny canvas that is too cramped for reliable manipulation.
 - **Freefloating Navigator hosts are deferred**. The current host model is edge-mounted; a floating Navigator would require a separate Shell host-model expansion instead of being smuggled into this plan.
@@ -54,9 +55,12 @@ Implementation receipt as of 2026-04-01:
 
 - Explicit Overview Plane entry/exit is now implemented via reducer-owned manager state, keyboard/palette/toolbar entry points, and `Escape` close semantics.
 - Overview Plane region interactions currently route through reducer intents for focus, open, create-adjacent, rename, archive, restore, and move/swap operations.
-- Sidebar Navigator hosts now project a compact overview swatch with focus/open/manage affordances; toolbar hosts continue to degrade to compact strips/summaries rather than a minimap.
-- The first slice is still intentionally narrower than the full plan: no resize carrier, no cross-view transfer gesture, no Atlas drag-transfer parity, no archived-view filter toggle, and no aggregated cross-view relationship hints yet.
-- Current Atlas limitation: the sidebar swatch currently renders whenever a graph-scoped sidebar host is present; the planned host-width gate and explicit list-first fallback are still open.
+- Explicit node ownership masks and transfer semantics now exist for ordinary graph views; transferring the focused selection to another view materializes an ownership partition, moves the nodes, transfers selection/focus, and keeps specialty graphlet views out of the flow.
+- Sidebar Navigator hosts now ship list-first with an optional width-gated swatch card, archived-view filter toggles, and aggregated occupancy / external-link hints; toolbar hosts continue to degrade to compact strips/summaries rather than a minimap.
+- Graph-view layout-manager persistence is now covered by restart round-trip evidence, including archived-slot restore using persisted coordinates.
+- Transfer and region mutation diagnostics channels now exist, and Overview Plane ships keyboard parity for traversal, focus, open, move/create-adjacent, and explicit transfer handoff.
+- Spacious sidebar Navigator hosts now support Atlas drag-transfer parity through the same reducer intent path as Overview Plane when the swatch can keep transfer targets spacious enough for reliable interaction.
+- The first slice remains intentionally narrower than the full original sketch: there is still no resize carrier, and generalized `SwatchSpec` extraction remains deferred beyond the Atlas shipping path.
 
 ---
 
@@ -158,6 +162,43 @@ Non-goal:
 
 - Atlas does not become a second persisted region model or an alternate source of truth for graph-view layout.
 
+### 4.3 Swatch Spec (reusable embedded graph projection)
+
+The Atlas overview card should be treated as one host of a broader **Swatch
+Spec** concept rather than as a one-off minimap implementation.
+
+Definition:
+
+- A `SwatchSpec` is a reusable rendering contract for small, optionally interactive graph projections embedded throughout the UI.
+- It chooses an appropriate compact layout and interaction profile from host context, flags, and size constraints.
+
+Potential hosts:
+
+- Navigator Atlas overview cards
+- graph-view or graphlet summary cards
+- selected-node neighborhood previews
+- workbench/session/history previews that need a compact graph representation
+- help, inspector, or documentation surfaces that need alternate graph projections
+
+Contract dimensions:
+
+- **Source scope**: whole graph, graph view, graphlet, local neighborhood, semantic subset, or other derived representation
+- **Layout profile**: region overview, local neighborhood, hierarchy/tree, strip, clustered summary, or other host-selected compact layout
+- **Density policy**: labels on/off, edge suppression, aggregation hints, occupancy badges, and archived-item visibility
+- **Interaction profile**: passive preview, focus/routing target, selection/reveal affordance, or transfer-capable target where ergonomics permit
+- **Host options**: size class, chrome level, counts/badges, animation policy, and context-specific feature flags
+
+Rules:
+
+- `SwatchSpec` configures compact rendering and allowed interactions only; it does not introduce a second persistence model.
+- Mutating interactions remain reducer-authoritative and may be disabled entirely for hosts that are preview-only.
+- Different hosts may choose different layouts for the same underlying data without changing graph truth.
+
+First-shipping guidance:
+
+- Do not block the current Atlas slice on a fully generalized swatch framework.
+- As new compact graph surfaces appear, prefer extracting toward `SwatchSpec` instead of cloning bespoke minimap widgets.
+
 ---
 
 ## 5. Implementation Roadmap
@@ -184,10 +225,10 @@ Goals:
 
 Done gates:
 
-- [ ] reducer tests cover create/move/resize/archive/restore and overlap guardrails
-  Current state: create/move/archive/restore lifecycle and overlap collision tests are landed; resize is not yet modeled, so the full gate remains open.
-- [ ] reducer tests cover node transfer move semantics
-- [ ] persistence round-trip covers region layout manager state
+- [x] reducer tests cover create/move/archive/restore and overlap guardrails for the shipping slice
+  Current state: resize remains explicitly deferred because there is no persisted resize carrier in this milestone.
+- [x] reducer tests cover node transfer move semantics
+- [x] persistence round-trip covers region layout manager state
 
 ### H2 - Overview Plane UX
 
@@ -201,7 +242,7 @@ Done gates:
 
 - [x] command/shortcut opens and exits Overview mode deterministically
 - [x] region interactions produce reducer-authoritative intents only
-- [ ] transfer gesture emits deterministic move intent
+- [x] transfer gesture or equivalent explicit Overview handoff emits deterministic move intent
 
 ### H3 - Atlas UX
 
@@ -215,12 +256,11 @@ Goals:
 Done gates:
 
 - [x] Navigator Atlas click focuses target view deterministically
-- [ ] first sidebar Atlas ships as list-first with optional swatch-card gating instead of requiring a minimap-first layout
-  Current state: sidebar hosts already expose the swatch and list surfaces, but the swatch is not yet width-gated and there is no forced list-first fallback when host space becomes too tight.
-- [ ] sidebar-host Atlas drag transfer uses same reducer intent path as Overview
+- [x] first sidebar Atlas ships as list-first with optional swatch-card gating instead of requiring a minimap-first layout
+- [x] sidebar-host Atlas drag transfer uses same reducer intent path as Overview
 - [x] toolbar-host Atlas degrades to non-minimap list/strip semantics without losing routing parity
-- [ ] archived graph views are hidden by default and surfaced through an explicit filter toggle in compact Navigator contexts
-- [ ] high-density cross-view relationships degrade to aggregated hints rather than detailed inter-view edge rendering
+- [x] archived graph views are hidden by default and surfaced through an explicit filter toggle in compact Navigator contexts
+- [x] high-density cross-view relationships degrade to aggregated hints rather than detailed inter-view edge rendering
 - [x] focused-view transitions are test-covered
 
 ### H4 - Diagnostics and Accessibility
@@ -233,10 +273,9 @@ Goals:
 
 Done gates:
 
-- [ ] diagnostics channels exist for region mutation and transfer outcomes
-- [ ] keyboard path exists for core region + transfer actions
-  Current state: keyboard parity exists for Overview Plane entry/exit and close semantics, but transfer-specific keyboard paths remain open with transfer itself.
-- [ ] regression coverage for disabled-state reason text and focus traversal
+- [x] diagnostics channels exist for region mutation and transfer outcomes
+- [x] keyboard path exists for core region + transfer actions
+- [x] regression coverage for disabled-state reason text and focus traversal
 
 ### H5 - Deferred Extensions
 
@@ -245,10 +284,11 @@ Deferred (not in this plan slice):
 - projection mode (`Project`)
 - copy mode (`Copy`)
 - true graph-of-graphs browse mode
+- generalized `SwatchSpec` extraction beyond the current Atlas/overview card slice
 
 Done gates:
 
-- [ ] deferred backlog items are tracked with explicit non-goals for current milestone
+- [x] deferred backlog items are tracked with explicit non-goals for current milestone
 
 ---
 
@@ -262,6 +302,7 @@ Done gates:
 6. `H3.2`: sidebar Atlas drag transfer parity with Overview and toolbar degradation rules.
 7. `H4.1`: diagnostics channels for region/transfer outcomes.
 8. `H4.2`: keyboard and accessibility parity for hybrid surfaces.
+9. `H5.1`: extract a reusable `SwatchSpec` contract for compact embedded graph projections once multiple hosts need it.
 
 ---
 
@@ -279,14 +320,13 @@ Still open after H2/H3 entry:
 
 1. Should aggregated cross-view hints differentiate semantic families, or remain view-level only in the first Atlas slice?
 2. What host-width threshold should enable the optional swatch card without destabilizing Navigator layout density?
+3. Which compact layout profiles should be first-class in `SwatchSpec` once Atlas is no longer the only host?
 
 ## 8. Current Remainder (2026-04-01)
 
-What is still left for this plan to close:
+This plan no longer carries required active work.
 
-1. H1 persistence and transfer completion: add explicit persistence round-trip evidence for graph-view layout-manager state and implement reducer-tested node-transfer move semantics.
-2. H2 transfer completion: add a deterministic selected-node transfer gesture or equivalent Overview Plane handoff.
-3. H3 Atlas completion: add host-width swatch gating, archived-view filter controls, aggregated inter-view hints, and any drag-transfer parity only in spacious hosts.
-4. H4 closure: add diagnostics coverage for region/transfer outcomes and accessibility/keyboard parity beyond the initial Overview Plane toggle/close paths.
+Future work, if needed, belongs elsewhere:
 
-Until those land, this plan is no longer a broad discovery draft; it is a narrow follow-on for transfer, persistence evidence, Atlas completion, and diagnostics/accessibility closure.
+1. Promote generalized `SwatchSpec` extraction only if multiple compact graph surfaces beyond Navigator need the same rendering contract.
+2. Treat any richer minimap gestures beyond the shipped spacious-host drag parity as a fresh enhancement, not as unfinished core scope from this plan.
