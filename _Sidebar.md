@@ -233,6 +233,8 @@
     - **checkpoint_2026-04-02**
       - **graphshell_docs**
         - **implementation_strategy**
+          - **graph**
+            - [2026-02-24_layout_behaviors_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
           - **workbench**
             - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
   - **graphshell_docs**
@@ -273,7 +275,6 @@
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
         - [running_app_state_boundary_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/running_app_state_boundary_spec)
       - **graph**
-        - [2026-02-24_layout_behaviors_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
         - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_physics_engine_extensibility_plan)
         - [2026-02-25_doi_fisheye_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-25_doi_fisheye_plan)
         - [2026-02-27_roadmap_lane_19_readiness_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-27_roadmap_lane_19_readiness_plan)
