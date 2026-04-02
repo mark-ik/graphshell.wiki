@@ -235,6 +235,8 @@
         - **implementation_strategy**
           - **graph**
             - [2026-02-24_layout_behaviors_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
+          - **subsystem_history**
+            - [2026-02-11_bookmarks_history_import_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/subsystem_history/2026-02-11_bookmarks_history_import_plan)
           - **workbench**
             - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
   - **graphshell_docs**
@@ -258,11 +260,19 @@
         - [2026-03-02_graphshell_profile_registry_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-03-02_graphshell_profile_registry_spec)
         - [ASPECT_CONTROL](design_docs/graphshell_docs/implementation_strategy/aspect_control/ASPECT_CONTROL)
         - [settings_and_control_surfaces_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/settings_and_control_surfaces_spec)
+      - **aspect_distillery**
+        - [ASPECT_DISTILLERY](design_docs/graphshell_docs/implementation_strategy/aspect_distillery/ASPECT_DISTILLERY)
+        - [distillation_request_and_artifact_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_distillery/distillation_request_and_artifact_contract_spec)
+        - [semantic_scene_scaffolding_note](design_docs/graphshell_docs/implementation_strategy/aspect_distillery/semantic_scene_scaffolding_note)
       - **aspect_input**
         - [ASPECT_INPUT](design_docs/graphshell_docs/implementation_strategy/aspect_input/ASPECT_INPUT)
         - [input_interaction_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/input_interaction_spec)
         - [semantic_event_pipeline_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/semantic_event_pipeline_spec)
         - [toolbar_omnibar_behavior_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/toolbar_omnibar_behavior_spec)
+      - **aspect_projection**
+        - [ASPECT_PROJECTION](design_docs/graphshell_docs/implementation_strategy/aspect_projection/ASPECT_PROJECTION)
+        - [projection_interdomain_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_projection/projection_interdomain_contract_spec)
+        - [projection_runtime_lifecycle_spec](design_docs/graphshell_docs/implementation_strategy/aspect_projection/projection_runtime_lifecycle_spec)
       - **aspect_render**
         - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
         - [2026-03-08_render_mod_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
@@ -287,6 +297,8 @@
         - [2026-03-21_edge_family_and_provenance_expansion_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_family_and_provenance_expansion_plan)
         - [2026-03-21_edge_payload_type_sketch](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-21_edge_payload_type_sketch)
         - [2026-04-01_swatch_spec_extraction_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-01_swatch_spec_extraction_plan)
+        - [2026-04-02_parry2d_scene_enrichment_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-02_parry2d_scene_enrichment_plan)
+        - [2026-04-02_scene_mode_ux_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-02_scene_mode_ux_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
@@ -337,10 +349,11 @@
         - [focus_state_machine_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_focus/focus_state_machine_spec)
         - [SUBSYSTEM_FOCUS](design_docs/graphshell_docs/implementation_strategy/subsystem_focus/SUBSYSTEM_FOCUS)
       - **subsystem_history**
-        - [2026-02-11_bookmarks_history_import_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-02-11_bookmarks_history_import_plan)
         - [2026-02-20_edge_traversal_impl_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-02-20_edge_traversal_impl_plan)
         - [2026-03-08_unified_history_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-03-08_unified_history_architecture_plan)
         - [2026-03-18_mixed_timeline_contract](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-03-18_mixed_timeline_contract)
+        - [2026-04-02_bookmarks_import_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-02_bookmarks_import_plan)
+        - [2026-04-02_browser_history_import_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-02_browser_history_import_plan)
         - [edge_traversal_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/edge_traversal_spec)
         - [history_timeline_and_temporal_navigation_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/history_timeline_and_temporal_navigation_spec)
         - [node_audit_log_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/node_audit_log_spec)
@@ -499,6 +512,9 @@
       - [2026-03-27_ambient_graph_visual_effects](design_docs/graphshell_docs/research/2026-03-27_ambient_graph_visual_effects)
       - [2026-03-29_graph_interaction_brainstorm](design_docs/graphshell_docs/research/2026-03-29_graph_interaction_brainstorm)
       - [2026-03-30_middlenet_vision_synthesis](design_docs/graphshell_docs/research/2026-03-30_middlenet_vision_synthesis)
+      - [2026-04-02_intelligence_capability_tiers_and_blockers](design_docs/graphshell_docs/research/2026-04-02_intelligence_capability_tiers_and_blockers)
+      - [2026-04-02_intelligence_taxonomy](design_docs/graphshell_docs/research/2026-04-02_intelligence_taxonomy)
+      - [2026-04-02_scene_mode_ux_sketch](design_docs/graphshell_docs/research/2026-04-02_scene_mode_ux_sketch)
       - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
