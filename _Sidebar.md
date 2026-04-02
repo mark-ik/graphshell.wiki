@@ -230,6 +230,11 @@
             - [2026-02-25_progressive_lens_and_physics_binding_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-02-25_progressive_lens_and_physics_binding_plan)
             - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-05_hybrid_graph_view_overview_atlas_plan)
             - [2026-03-31_node_badge_and_tagging_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-01/graphshell_docs/implementation_strategy/graph/2026-03-31_node_badge_and_tagging_follow_on_plan)
+    - **checkpoint_2026-04-02**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **workbench**
+            - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -437,7 +442,6 @@
         - [webview_lifecycle_and_crash_recovery_spec](design_docs/graphshell_docs/implementation_strategy/viewer/webview_lifecycle_and_crash_recovery_spec)
         - [wry_integration_spec](design_docs/graphshell_docs/implementation_strategy/viewer/wry_integration_spec)
       - **workbench**
-        - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
         - [2026-03-03_pane_opening_mode_and_simplification_suppressed_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-03_pane_opening_mode_and_simplification_suppressed_plan)
         - [2026-03-26_frame_layout_hint_spec](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-26_frame_layout_hint_spec)
         - [frame_persistence_format_spec](design_docs/graphshell_docs/implementation_strategy/workbench/frame_persistence_format_spec)

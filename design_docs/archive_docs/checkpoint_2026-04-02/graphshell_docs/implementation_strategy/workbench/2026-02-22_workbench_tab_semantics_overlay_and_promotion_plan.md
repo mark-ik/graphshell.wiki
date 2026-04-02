@@ -5,27 +5,30 @@
 # Workbench Semantic Tab Overlay and Pane-Rest Execution Note
 
 **Date**: 2026-02-22
-**Status**: Active execution note — partially implemented runtime slice; broader semantic-tab rollout remains in progress
+**Status**: Closed / Archived 2026-04-02 — retained as implementation history; canonical semantic-tab authority now lives in `../../../../../graphshell_docs/implementation_strategy/graph/multi_view_pane_spec.md §7`
+**Archived on**: 2026-04-02
+**Reason**: Stage 8 rollout landed in runtime code; active authority remains with the semantic contract and persisted format specs, not this execution note
 
 **Canonical authority chain**:
 
-- `../graph/multi_view_pane_spec.md §7` — canonical contract for `FrameTabSemantics`, hoist/unhoist, pane-rest semantics, and simplify-safe invariants
-- `2026-03-03_pane_opening_mode_and_simplification_suppressed_plan.md` — canonical authority for `PaneOpeningMode`, `SimplificationSuppressed`, and graph-enrollment promotion semantics
-- `pane_chrome_and_promotion_spec.md` — pane chrome and opening semantics cross-reference only; not the canonical owner of `FrameTabSemantics`
+- `../../../../../graphshell_docs/implementation_strategy/graph/multi_view_pane_spec.md §7` — canonical contract for `FrameTabSemantics`, hoist/unhoist, pane-rest semantics, and simplify-safe invariants
+- `../../../../../graphshell_docs/implementation_strategy/workbench/2026-03-03_pane_opening_mode_and_simplification_suppressed_plan.md` — canonical authority for `PaneOpeningMode`, `SimplificationSuppressed`, and graph-enrollment promotion semantics
+- `../../../../../graphshell_docs/implementation_strategy/workbench/pane_chrome_and_promotion_spec.md` — pane chrome and opening semantics cross-reference only; not the canonical owner of `FrameTabSemantics`
 
 **Relates to**:
 
-- `../../archive_docs/checkpoint_2026-02-22/2026-02-22_workbench_workspace_manifest_persistence_plan.md` — completed manifest migration foundation (archived 2026-02-24); `PaneId` and `FrameManifest` types defined there, plus frame membership/routing context lineage
-- `frame_persistence_format_spec.md` — canonical current persisted frame-bundle shape, including the optional additive `frame_tab_semantics` field
-- `../system/register/workbench_surface_registry_spec.md` — `WorkbenchSurfaceRegistry` owns layout/interaction policy for tile containers, including simplification options; overlay restore/collapse logic must read those options (the former `2026-02-22_registry_layer_plan.md` Phase 3 is now canonicalized here)
-- `../system/2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map.md` — current `GraphWorkspace`/`AppServices` field-ownership status; `FrameTabSemantics` target home after state-ownership migration
+- `../../../../checkpoint_2026-02-22/2026-02-22_workbench_workspace_manifest_persistence_plan.md` — completed manifest migration foundation (archived 2026-02-24); `PaneId` and `FrameManifest` types defined there, plus frame membership/routing context lineage
+- `../../../../../graphshell_docs/implementation_strategy/workbench/frame_persistence_format_spec.md` — canonical current persisted frame-bundle shape, including the optional additive `frame_tab_semantics` field
+- `../../../../../graphshell_docs/implementation_strategy/system/register/workbench_surface_registry_spec.md` — `WorkbenchSurfaceRegistry` owns layout/interaction policy for tile containers, including simplification options; overlay restore/collapse logic must read those options (the former `2026-02-22_registry_layer_plan.md` Phase 3 is now canonicalized here)
+- `../../../../../graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_graphbrowserapp_field_ownership_map.md` — current `GraphWorkspace`/`AppServices` field-ownership status; `FrameTabSemantics` target home after state-ownership migration
 
 ---
 
 ## Purpose
 
-This note keeps the `FrameTabSemantics` direction active as an implementation guide while
-tracking the partial runtime slice that has now landed.
+This note is retained as the historical execution record for the `FrameTabSemantics` rollout.
+Do not treat it as the canonical active implementation guide; use the active contract and
+format specs listed above for ongoing work.
 
 The target remains the same:
 
@@ -38,14 +41,17 @@ Current reality:
 - runtime code now contains a persisted `FrameTabSemantics` carrier on saved frame bundles
 - save/load paths now derive, validate, and repair semantic tab metadata as frame state
 - explicit `RepairFrameTabSemantics` intent plumbing now exists via runtime lifecycle bridge -> app command -> frame persistence repair/resave path
-- omnibar saved-frame tab discovery now uses an overlay-first semantic helper path
-- live workbench tab-shape queries now flow through shared `tile_grouping` helpers instead of duplicating node-tab membership rules per consumer
+- repair paths now emit typed `FrameTabSemanticsRepairReport` data plus one aggregated warning summary per load/restore/repair operation by default
+- omnibar saved-frame and live local-tab discovery now use overlay-first semantic helper paths
+- live workbench tab-aware queries now flow through a dedicated `desktop/workbench/semantic_tabs.rs` helper surface, while `tile_grouping` remains structural-only fallback/reconciliation logic
 - restore-time frame loading can now rewrap pane-rest bundles back into visual tabs when saved semantic metadata provides the missing group members
 - runtime code now contains reducer-owned `RestorePaneToSemanticTabGroup` / `CollapseSemanticTabGroupToPaneRest` intent carriers, workbench-surface application, and runtime-resident semantic overlay state for the active frame
 - live collapse-to-pane-rest state now persists through named-frame bundle saves instead of being lost when saving from a structurally collapsed tree
 - workbench host pane rows now expose `Tabs` / `Rest` affordances for pane-rest restore and live collapse, backed by the shared semantic-tab query helper
 - keyboard command wiring now exists through `InputRegistry` for toggling the focused pane between pane-rest and semantic-tab-group form
-- some other tab-aware behavior still infers semantics directly from live tile-tree shape
+- live tab-range selection order now consults the active semantic overlay before falling back to visual tree order
+- post-render drag/drop reconciliation now resynchronizes the touched runtime semantic tab groups after structural tab edits while preserving unrelated collapsed pane-rest groups
+- restore/collapse completion now requires explicit post-transition runtime confirmation of the intended semantic tab state
 - the concept remains intended architecture and is still referenced by active graph/workbench docs
 
 ---
@@ -155,17 +161,15 @@ For all tab-aware behavior (omnibar saved tabs, pin UI, tab affordances):
 
 Implement through shared helper APIs — not per-feature ad hoc logic.
 
-Current gap this work is meant to close:
-
-- some remaining live consumers still read tab meaning from tree shape instead of a shared overlay-first semantic query surface
-
-Proposed helper surface (exact module TBD; name/location should be chosen to fit the current desktop/workbench module layout rather than the older monolithic owner-file era structure):
+Landed helper surface:
 
 ```rust
 fn semantic_tab_groups_for_frame(semantics: &FrameTabSemantics) -> &[TabGroupMetadata];
 fn saved_tab_nodes_for_frame(semantics: Option<&FrameTabSemantics>, tree: &Tree<TileKind>) -> Vec<NodeKey>;
 fn pane_semantic_tab_state(pane_id: PaneId, semantics: Option<&FrameTabSemantics>) -> PaneSemanticState;
 ```
+
+The exact helper names evolved with the current module layout, but the work is now consolidated under the dedicated `desktop/workbench/semantic_tabs.rs` query surface. Structural post-render reconciliation remains in `tile_grouping` on purpose and is not treated as a user-facing semantic-query consumer.
 
 ---
 
@@ -259,12 +263,12 @@ Example: `Frame 'research-1': repaired tab group g42 (missing active pane p9). P
 
 ## Stage 8 Execution Plan
 
-Stage 8A (design lock) is complete as documentation only. Stages 8B and 8C now have an initial
-runtime slice landed; Stages 8D–8E remain implementation work.
+Stage 8A (design lock) is complete as documentation only. Stages 8B-8D are now complete in the
+current runtime slice; Stage 8E remains implementation work.
 
 ### Stage 8B: Overlay Persistence + Validation
 
-**Status**: Partial
+**Status**: Complete
 
 Goal: persist optional tab semantics metadata in the frame bundle and validate/repair it on load.
 
@@ -272,40 +276,42 @@ Goal: persist optional tab semantics metadata in the frame bundle and validate/r
 - Implement validation helpers: check each invariant in order, collect all violations before repairing
   (initial load-time repair landed for persisted bundle invariants).
 - Implement repair helpers: drop/correct invalid entries; preserve valid entries; return repair log
-  (load-time repair log strings landed; explicit repair command path now lands repair + resave for named frames).
+  (typed repair reports now landed; explicit repair command path lands repair + resave for named frames).
 - Implement `RepairFrameTabSemantics` intent handling in reducer
   (intent carrier landed through runtime lifecycle bridge and app command path; reducer-owned graph-delta semantics are still not needed here).
 - Add roundtrip tests: bundle with overlay, bundle without overlay, bundle with invalid overlay
   (initial save/load and repair coverage landed).
 - Add repair invariant tests: duplicate pane, invalid active pane, missing pane (landed).
+- Aggregate one warning summary per load/restore/repair operation by default while keeping per-repair detail in typed report data and debug logs (landed).
 
-Remaining gate: structured repair events and any future reducer-owned graph-state coupling still
-need to land before Stage 8B can be called complete.
+Done gate met for Stage 8B: persisted frame bundles now have additive semantic-tab state, validation/repair,
+explicit repair/resave plumbing, typed repair reports, and aggregated warning summaries.
 
 ### Stage 8C: Overlay-First Query APIs + Consumer Migration
 
-**Status**: Partial
+**Status**: Complete
 
 Goal: route all tab-aware features through shared semantic queries; eliminate direct tree-shape
 inference from consumers.
 
 - Add overlay-first helper APIs in a current desktop/workbench semantic-query module
-  (initial persistence helper path landed in `persistence_ops`; shared live-tree helper coverage landed in `tile_grouping`).
+  (landed via `desktop/workbench/semantic_tabs.rs`, with persisted bundle helpers remaining in `persistence_ops` and structural fallback/reconciliation remaining in `tile_grouping`).
 - Update omnibar saved-tab discovery to use `saved_tab_nodes_for_frame()` (landed via
   bundle-level semantic helper path).
 - Consolidate live tab-group ordering/membership queries onto shared helpers so omnibar, post-render
-  grouping, and tab chrome stop duplicating node-tab membership rules (landed for current
-  tree-shape consumers).
-- Update pin UI tab-aware queries to use `pane_semantic_tab_state()`.
+  grouping, and tab chrome stop duplicating node-tab membership rules (landed for the active user-facing
+  tab-aware consumers).
+- Keep `tile_grouping` structural-only for post-render reconciliation instead of treating it as the semantic-query owner (landed).
 - Preserve tree-shape fallback in the helpers during rollout; do not require overlay presence.
 - No new direct tree-shape inference paths in migrated consumers.
 
-Remaining gate: migrate the rest of the tab-aware consumers, then consolidate the helper surface
-into a shared semantic-query module.
+Done gate met for Stage 8C: active tab-aware consumers now route through the shared overlay-first
+semantic query surface, while structural tree-shape reconciliation remains isolated in
+`tile_grouping`.
 
 ### Stage 8D: Restore / Collapse + Pane Rest State
 
-**Status**: Partial
+**Status**: Complete
 
 Goal: implement semantic lifecycle transitions and on-demand rewrap affordance.
 
@@ -315,19 +321,20 @@ Goal: implement semantic lifecycle transitions and on-demand rewrap affordance.
   frame bundles, and live-runtime restore/collapse now routes through the same reducer -> workbench-surface boundary (landed).
 - Desktop apply layer: implement tree rewrap (hoist/unhoist), runtime lifecycle dispatch
   (resume/suspend), UI readiness update on confirmation
-  (tree rewrap + idempotent semantic sequencing landed; explicit runtime suspend/resume confirmation remains future work).
+  (tree rewrap + idempotent semantic sequencing landed; explicit post-transition runtime confirmation now gates success for the current runtime path).
 - Implement idempotency: applying restore/collapse twice has same effect as once (landed for the structural runtime path).
 - Implement single-pane inverted-tab affordance in `desktop/ui/toolbar/` or pane chrome render
   (current runtime slice landed in the workbench host pane rows as `Tabs` / `Rest` affordances).
 - Register keyboard equivalent in `InputRegistry` (landed as focused-pane semantic-tab toggle wiring).
-- Connect lifecycle ordering: restore waits for runtime confirmation before updating UI readiness.
+- Connect lifecycle ordering: restore waits for runtime confirmation before updating UI readiness (landed for the current workbench runtime path).
 
-Remaining gate: stricter runtime lifecycle confirmation and any final polish on affordance placement
-outside the workbench host are still required before Stage 8D can be called complete.
+Done gate met for Stage 8D: live restore/collapse now has reducer-owned intents, structural rewrap,
+idempotent state transitions, keyboard/UI affordances, and explicit runtime confirmation before
+success is reported.
 
 ### Stage 8E: Simplify-Safe Restore Integration
 
-**Status**: Not started — blocked on Stage 8D done gate
+**Status**: Complete
 
 Goal: allow `egui_tiles::simplify()` to run without losing Graphshell tab semantics.
 
@@ -338,9 +345,10 @@ Goal: allow `egui_tiles::simplify()` to run without losing Graphshell tab semant
   4. If a group collapsed to a single pane, keep overlay metadata (pane rest state).
   5. If pane IDs were remapped by simplify (currently not the case with stable PaneId, but guard
      against it), update overlay membership accordingly.
+- Post-render runtime reconciliation now treats simplify-driven tab-group membership drift like other structural tab edits, and preserves surviving single-pane groups as pane-rest semantic state instead of dropping the overlay outright (landed).
 - Add cross-transform roundtrip tests: `save → restore → simplify → reapply → save` preserves
-  overlay semantics.
-- Document compatibility guarantees in this plan's Findings section once confirmed.
+  overlay semantics (landed).
+- Document compatibility guarantees in this plan's Findings section once confirmed (landed).
 
 Done gate: `egui_tiles::simplify()` no longer conflicts with Graphshell tab semantics. No pane loss
 or tab metadata loss under supported transforms.
@@ -411,8 +419,12 @@ This section absorbs and replaces the 2026-02-24 frame-routing polish plan.
 
 ## Findings
 
-To be populated during and after Stage 8B–8E implementation. Document compatibility guarantees from
-Stage 8E here once confirmed.
+- Compatibility confirmed for supported simplify-driven structural collapse: when a semantic tab
+  group loses visual tab-container shape but retains one or more surviving panes, post-render
+  reconciliation preserves the group as pane-rest semantic state instead of dropping it.
+- Compatibility confirmed for persisted roundtrip coverage: `save -> simplify -> reapply -> save ->
+  restore` preserves surviving semantic tab membership in saved bundles and restored runtime
+  semantics.
 
 ---
 
@@ -441,7 +453,16 @@ Stage 8E here once confirmed.
 
 - Retitled from the older overlay-and-promotion wording to keep `promotion` reserved for graph enrollment only.
 - Status corrected: `FrameTabSemantics` is now partially implemented in runtime code, but the
-  restore/collapse lifecycle and broader consumer migration remain planned work.
-- Canonical authority chain updated to point at `../graph/multi_view_pane_spec.md` for the semantic contract.
+  simplify-safe restore integration still remains planned work.
+- Canonical authority chain updated to point at `../../../../../graphshell_docs/implementation_strategy/graph/multi_view_pane_spec.md` for the semantic contract.
 - Stale ownership wording replaced with current reducer/app-layer and desktop/workbench apply-layer language.
-- Current open coupling called out explicitly: omnibar saved-tab discovery still reads semantic tab membership from tile-tree shape.
+- Runtime gap closed for Stage 8D: restore/collapse now confirms the resulting semantic tab state before reporting success, while Stage 8E remains future work.
+
+### 2026-04-02 (Stage 8E closure)
+
+- Stage 8E completed: post-render reconciliation now treats simplify-driven structural tab collapse
+  as semantic drift to repair, preserving surviving single-pane groups as pane-rest semantic state.
+- Cross-transform regression coverage landed for `save -> simplify -> reapply -> save -> restore`
+  so persisted bundles and restored runtime semantics keep the surviving semantic group intact.
+- Top-level status updated from in-progress rollout to complete execution note; the plan is now
+  archive-ready.
