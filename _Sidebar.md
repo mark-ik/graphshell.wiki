@@ -264,7 +264,6 @@
         - [semantic_event_pipeline_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/semantic_event_pipeline_spec)
         - [toolbar_omnibar_behavior_spec](design_docs/graphshell_docs/implementation_strategy/aspect_input/toolbar_omnibar_behavior_spec)
       - **aspect_render**
-        - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-01_webrender_wgpu_renderer_implementation_plan)
         - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
         - [2026-03-08_render_mod_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
         - [2026-03-12_compositor_expansion_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-12_compositor_expansion_plan)
@@ -500,6 +499,7 @@
       - [2026-03-27_ambient_graph_visual_effects](design_docs/graphshell_docs/research/2026-03-27_ambient_graph_visual_effects)
       - [2026-03-29_graph_interaction_brainstorm](design_docs/graphshell_docs/research/2026-03-29_graph_interaction_brainstorm)
       - [2026-03-30_middlenet_vision_synthesis](design_docs/graphshell_docs/research/2026-03-30_middlenet_vision_synthesis)
+      - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
       - [2026-02-18_universal_node_content_model](design_docs/graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model)
