@@ -240,6 +240,11 @@
             - [2026-02-20_edge_traversal_impl_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/subsystem_history/2026-02-20_edge_traversal_impl_plan)
           - **workbench**
             - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
+    - **checkpoint_2026-04-03**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **viewer**
+            - [2026-02-11_clipping_dom_extraction_plan](design_docs/archive_docs/checkpoint_2026-04-03/graphshell_docs/implementation_strategy/viewer/2026-02-11_clipping_dom_extraction_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -434,7 +439,6 @@
         - [system_architecture_spec](design_docs/graphshell_docs/implementation_strategy/system/system_architecture_spec)
         - [VERSIONING_POLICY](design_docs/graphshell_docs/implementation_strategy/system/VERSIONING_POLICY)
       - **viewer**
-        - [2026-02-11_clipping_dom_extraction_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-11_clipping_dom_extraction_plan)
         - [2026-02-24_universal_content_model_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-24_universal_content_model_plan)
         - [2026-02-25_interactive_html_export_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-25_interactive_html_export_plan)
         - [2026-02-26_composited_viewer_pass_contract](design_docs/graphshell_docs/implementation_strategy/viewer/2026-02-26_composited_viewer_pass_contract)
@@ -444,6 +448,7 @@
         - [2026-03-05_node_viewport_preview_minimal_slice_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-05_node_viewport_preview_minimal_slice_plan)
         - [2026-03-08_servo_text_editor_architecture_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-08_servo_text_editor_architecture_plan)
         - [2026-03-28_wry_composited_texture_feasibility_spike](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-28_wry_composited_texture_feasibility_spike)
+        - [2026-04-03_clipping_viewer_follow_on_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-04-03_clipping_viewer_follow_on_plan)
         - [clipping_and_dom_extraction_spec](design_docs/graphshell_docs/implementation_strategy/viewer/clipping_and_dom_extraction_spec)
         - [node_lifecycle_and_runtime_reconcile_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_lifecycle_and_runtime_reconcile_spec)
         - [node_viewport_preview_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_viewport_preview_spec)
