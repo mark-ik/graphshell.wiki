@@ -237,6 +237,7 @@
             - [2026-02-24_layout_behaviors_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/graph/2026-02-24_layout_behaviors_plan)
           - **subsystem_history**
             - [2026-02-11_bookmarks_history_import_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/subsystem_history/2026-02-11_bookmarks_history_import_plan)
+            - [2026-02-20_edge_traversal_impl_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/subsystem_history/2026-02-20_edge_traversal_impl_plan)
           - **workbench**
             - [2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan](design_docs/archive_docs/checkpoint_2026-04-02/graphshell_docs/implementation_strategy/workbench/2026-02-22_workbench_tab_semantics_overlay_and_promotion_plan)
   - **graphshell_docs**
@@ -349,7 +350,6 @@
         - [focus_state_machine_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_focus/focus_state_machine_spec)
         - [SUBSYSTEM_FOCUS](design_docs/graphshell_docs/implementation_strategy/subsystem_focus/SUBSYSTEM_FOCUS)
       - **subsystem_history**
-        - [2026-02-20_edge_traversal_impl_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-02-20_edge_traversal_impl_plan)
         - [2026-03-08_unified_history_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-03-08_unified_history_architecture_plan)
         - [2026-03-18_mixed_timeline_contract](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-03-18_mixed_timeline_contract)
         - [2026-04-02_bookmarks_import_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-02_bookmarks_import_plan)
@@ -515,6 +515,7 @@
       - [2026-04-02_intelligence_capability_tiers_and_blockers](design_docs/graphshell_docs/research/2026-04-02_intelligence_capability_tiers_and_blockers)
       - [2026-04-02_intelligence_taxonomy](design_docs/graphshell_docs/research/2026-04-02_intelligence_taxonomy)
       - [2026-04-02_scene_mode_ux_sketch](design_docs/graphshell_docs/research/2026-04-02_scene_mode_ux_sketch)
+      - [2026-04-03_servo_slint_wgpu_hal_interop_research](design_docs/graphshell_docs/research/2026-04-03_servo_slint_wgpu_hal_interop_research)
       - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
