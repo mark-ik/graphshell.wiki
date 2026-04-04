@@ -98,6 +98,43 @@ Done shape:
 - persistent Shell chrome has explicit authority and content rules
 - ambient status is legible as system/runtime truth, not graph or workbench truth
 
+Current checkpoint as of `2026-04-04`:
+
+- `shell_status_bar` is now a real Shell slot rather than latent layout metadata.
+- sync, interruption-return context, and diagnostics attention are surfaced as ambient Shell chrome
+  instead of being mixed into command-entry controls.
+- ambient attention ordering now admits both analyzer alerts and direct runtime/channel risk
+  signals such as navigation violations and compositor fallback pressure.
+- settings-route ingress in `shell/desktop/ui/gui.rs` now routes through a dedicated Shell helper
+  that preserves `prefer_overlay` while reusing canonical open-decision diagnostics.
+- workbench-host surface navigation and overview-plane surface navigation now converge on
+  `WorkbenchIntent` for focus/open/transfer/toggle actions instead of each surface pushing its own
+  direct reducer path.
+- remaining workbench-host frame-layout and navigator-specialty reducer hops now enqueue
+     `WorkbenchIntent` as well, leaving direct setter mutation as the primary unresolved host-action
+     routing seam.
+- workbench-host layout/policy setters for pin state, draft constraint edits, host scope,
+     first-use policy, and session-only suppression now also enqueue `WorkbenchIntent`, narrowing the
+     remaining host-action exceptions to persistence/request helpers.
+- workbench-host rename/delete/save/restore/prune actions now also route through shared
+     `WorkbenchIntent`, so `apply_workbench_host_action(...)` no longer performs direct persistence or
+     request dispatch itself.
+
+Next bypass seam after the current checkpoint:
+
+1. Workbench-host chrome in `shell/desktop/ui/workbench_host.rs` still has direct frame pin/unpin
+     affordances outside the host-action router (`delete_workspace_layout(...)` /
+     `request_save_frame_snapshot_named(...)` in the focused-pane and workspace pin buttons). The
+     next audit should decide whether those controls should emit `WorkbenchHostAction` /
+     `WorkbenchIntent` like the rest of Shell chrome or remain explicit local persistence bridges.
+2. Overview-plane interactions in `shell/desktop/ui/overview_plane.rs` still keep graph-layout
+     mutation local (`CreateGraphViewSlot`, `MoveGraphViewSlot`, `RenameGraphViewSlot`, archive /
+     restore, exit). That is likely correct, but Workstream C should make the split explicit in the
+     Shell overview contract so only graph-owned layout mutations bypass the workbench authority.
+3. Direct frame pin/unpin controls in `shell/desktop/ui/workbench_host.rs` are now the clearest
+     remaining candidates for either a dedicated Shell host-action request contract or a documented
+     exception rather than remaining view-local shortcuts.
+
 ### Workstream C — Overview Surface
 
 Primary backlog IDs: `SH03`, `SHS02`
