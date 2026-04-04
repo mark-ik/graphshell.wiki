@@ -336,6 +336,7 @@
         - [navigator_backlog_pack](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_backlog_pack)
         - [navigator_interaction_contract](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_interaction_contract)
       - **shell**
+        - [2026-04-03_shell_command_bar_execution_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-03_shell_command_bar_execution_plan)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
