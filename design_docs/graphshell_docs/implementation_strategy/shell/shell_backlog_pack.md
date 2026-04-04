@@ -119,21 +119,29 @@ Current checkpoint as of `2026-04-04`:
 - workbench-host rename/delete/save/restore/prune actions now also route through shared
      `WorkbenchIntent`, so `apply_workbench_host_action(...)` no longer performs direct persistence or
      request dispatch itself.
+- workbench-host and toolbar pin/unpin controls now emit shared frame intents instead of calling
+     persistence helpers directly from the view layer.
+- toolbar Navigator view tabs now route graph-view focus through `WorkbenchIntent` instead of
+     writing directly to the raw graph-intent buffer.
+- toolbar Overview toggle now routes through `WorkbenchIntent::ToggleOverviewPlane`, matching the
+     workbench host and overview plane surfaces.
+- omnibar provider suggestions already run through `ControlPanel::spawn_blocking_host_request(...)`
+     and a frame-bound mailbox with diagnostics, so the first Workstream D audit did not expose a
+     new shell-visible detached-worker bug to fix.
 
 Next bypass seam after the current checkpoint:
 
-1. Workbench-host chrome in `shell/desktop/ui/workbench_host.rs` still has direct frame pin/unpin
-     affordances outside the host-action router (`delete_workspace_layout(...)` /
-     `request_save_frame_snapshot_named(...)` in the focused-pane and workspace pin buttons). The
-     next audit should decide whether those controls should emit `WorkbenchHostAction` /
-     `WorkbenchIntent` like the rest of Shell chrome or remain explicit local persistence bridges.
-2. Overview-plane interactions in `shell/desktop/ui/overview_plane.rs` still keep graph-layout
-     mutation local (`CreateGraphViewSlot`, `MoveGraphViewSlot`, `RenameGraphViewSlot`, archive /
-     restore, exit). That is likely correct, but Workstream C should make the split explicit in the
-     Shell overview contract so only graph-owned layout mutations bypass the workbench authority.
-3. Direct frame pin/unpin controls in `shell/desktop/ui/workbench_host.rs` are now the clearest
-     remaining candidates for either a dedicated Shell host-action request contract or a documented
-     exception rather than remaining view-local shortcuts.
+1. Shell chrome routing surfaces are now substantially converged: workbench-host chrome, toolbar
+     frame controls, toolbar Navigator view tabs, and overview-plane surface actions all use the
+     shared `WorkbenchIntent` path for frame requests and surface routing. The next routing audit
+     should only reopen if a newly added Shell surface bypasses that contract.
+2. Overview-plane graph-view-slot edits in `shell/desktop/ui/overview_plane.rs` remain explicitly
+     Graph-owned layout mutations. Any future overview interaction that changes surface routing,
+     focus, or pane activation should stay on the `WorkbenchIntent` path instead.
+3. Workstream D should now focus on proving the host-thread/mailbox boundary rather than chasing
+     already-routed chrome actions: the remaining Shell-facing async bridges are the frame-bound
+     signal relays in `shell/desktop/ui/gui.rs`, which should either stay documented as intentional
+     channel bridges or be folded into a shared mailbox abstraction if a stronger contract is needed.
 
 ### Workstream C — Overview Surface
 
