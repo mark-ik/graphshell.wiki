@@ -128,6 +128,9 @@ Current checkpoint as of `2026-04-04`:
 - omnibar provider suggestions already run through `ControlPanel::spawn_blocking_host_request(...)`
      and a frame-bound mailbox with diagnostics, so the first Workstream D audit did not expose a
      new shell-visible detached-worker bug to fix.
+- `gui.rs` now centralizes its long-lived lifecycle/registry signal bridges behind a typed
+     `GuiFrameInbox`, making frame-bound drain semantics explicit without collapsing those relays
+     into a generic request/result mailbox.
 
 Next bypass seam after the current checkpoint:
 
@@ -142,6 +145,9 @@ Next bypass seam after the current checkpoint:
      already-routed chrome actions: the remaining Shell-facing async bridges are the frame-bound
      signal relays in `shell/desktop/ui/gui.rs`, which should either stay documented as intentional
      channel bridges or be folded into a shared mailbox abstraction if a stronger contract is needed.
+4. Future Shell-facing async subscriptions should prefer the typed frame-inbox/signal-relay-set
+     pattern when they are long-lived and frame-drained; request/result mailboxes should remain the
+     default only for one-shot background jobs such as omnibar provider suggestion fetches.
 
 ### Workstream C — Overview Surface
 
@@ -164,6 +170,27 @@ Concrete slices:
      Shell.
 4. Add explicit `DI05` acceptance evidence for overview-to-domain handoff behavior.
 
+Current status:
+
+- first standard-mode slice landed: the overview plane now builds Active Context, Graph Context,
+     Workbench Context, Viewer/Content, Runtime/Attention, and Suggested Next Actions from live
+     `GraphBrowserApp` state plus `WorkbenchChromeProjection::from_tree(...)`, while keeping
+     graph-view slot create/rename/move/archive/restore controls in the graph-owned manager below
+     the summary cards
+- per-card action affordances now route through explicit owning-domain Graph or Workbench paths,
+     with focused `DI05` evidence tests covering graph-card, viewer-card, and runtime-card routing
+- compact mode now reuses the same live overview summary model inside the Navigator host via a
+     compact context/runtime chip bar above the existing mini-grid and region list
+- overview domain summaries now distinguish warm vs cold active-graphlet members, expose
+     frontier-ready cold peers, and report semantic-tab linked vs detached workbench binding in
+     both standard cards and compact chips
+- viewer/content summaries now expose effective backend, override-vs-auto selection, placeholder
+     fallback reasons, and runtime blocked/crashed state, with a viewer-owned diagnostics route
+     when the active pane is degraded
+- focused `DI05` evidence now also covers an integrated overview reorientation scenario spanning
+     graph, workbench, viewer fallback, runtime attention, and compact-chip surfacing
+- Workstream C can close here unless broader end-to-end overview UI rendering evidence is needed
+
 Done shape:
 
 - Shell overview exists as a real host-owned summary surface
@@ -184,9 +211,26 @@ Concrete slices:
      or top-level chrome paths.
 2. Move those tasks under `ControlPanel`/Register supervision where they represent real background
      work.
-3. Define mailbox/result carriers for Shell-owned frame-bound surfaces and drain them only at frame
-     boundaries.
+3. Define mailbox/result carriers for one-shot Shell-owned background requests, and use a typed
+     frame inbox / signal relay set for long-lived subscription bridges that Shell drains only at
+     frame boundaries.
 4. Emit diagnostics for failed handoff, stale mailbox delivery, and interruption-return routing.
+
+Current status:
+
+- first host-thread cleanup slice landed: `Gui::new` no longer spawns raw signal subscription
+     tasks for Shell-facing frame relays; `GuiFrameInbox::spawn(...)` now installs those relays
+     under `ControlPanel` supervision with an explicit Shell signal-relay worker tier while
+     preserving frame-bound drain semantics
+- one-shot Shell-owned provider fetches now return through a typed `HostRequestMailbox<T>`
+     carrier from `ControlPanel`, so the omnibar no longer stores or polls raw host-request
+     receivers directly on the frame thread
+- no additional user-visible one-shot Shell-owned background requests currently bypass typed
+     mailbox/result carriers; remaining Workstream D follow-up should target interruption-return
+     evidence (`SHS03` / `DI06`) rather than more mailbox conversion
+- diagnostics-pane routing now participates in the same tool-surface return capture/restore path
+     as settings/history, giving Shell-owned evidence that an interruption surface can open and
+     return to the prior graph/workbench anchor without losing domain context
 
 Done shape:
 
