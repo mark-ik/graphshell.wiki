@@ -398,6 +398,7 @@
         - [2026-03-08_unified_ux_semantics_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-08_unified_ux_semantics_architecture_plan)
         - [2026-03-13_chrome_scope_split_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-13_chrome_scope_split_plan)
         - [2026-03-23_navigator_host_runtime_naming_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-23_navigator_host_runtime_naming_plan)
+        - [2026-04-05_command_surface_observability_and_at_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-04-05_command_surface_observability_and_at_plan)
         - [SUBSYSTEM_UX_SEMANTICS](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/SUBSYSTEM_UX_SEMANTICS)
         - [ux_event_dispatch_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_event_dispatch_spec)
         - [ux_scenario_and_harness_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_scenario_and_harness_spec)
