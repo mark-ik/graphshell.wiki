@@ -44,6 +44,13 @@ Progress checkpoint (2026-04-05):
 - structured command-surface provenance channels are now landed for `resolved`, `blocked`, `fallback`, and `no-target` routing outcomes, with retained payload fields visible in recent diagnostics receipts.
 - Shell command chrome now publishes command-surface semantic metadata that projects into UxTree semantic/presentation/trace snapshots and the accessibility inspector's semantic-node summary.
 - focused cleanup is already complete for the immediate fallout from those schema and receipt changes: stale diagnostics expectations, scenario schema assertions, and committed pre-wgpu UxTree baselines have been updated.
+- scoped helper-style UxTree probes now cover command-surface capture-owner conflicts, missing command-surface return paths, orphan trace-layer IDs, and missing semantic parent links via the existing publish-time diagnostics seam.
+- helper-style UxTree probes now also cover interactive label presence for command-surface and other interactive nodes, tightening the semantic baseline that AT-facing surfaces rely on.
+- command-surface scenario coverage now includes an explicit healthy UxTree snapshot case with stable command-bar labeling and valid return-path semantics, and the command-palette diff-gate scenario has been refreshed to the current normalized snapshot contract.
+- scenario coverage now also includes a scenario-level `UXCS03` fallback receipt case for stale command-palette return targets, so command-surface dismiss/restore degradation is asserted beyond the lower-level orchestration unit tests.
+- the broad `shell::desktop` slice is green again after reconciling two stale tests to the current anchored-placement and default-lens contracts.
+- the accessibility baseline checklist now carries explicit first-pass command-surface AT tasks and notes the initial semantic evidence already landed in code.
+- the accessibility checklist now includes a concrete Windows NVDA/Narrator execution recipe for the first command-surface AT pass, turning the remaining manual validation work into a bounded evidence-gathering task.
 - the main work still open in this companion lane is stronger scenario coverage and manual AT validation, not the initial provenance vocabulary or projection plumbing.
 
 ---

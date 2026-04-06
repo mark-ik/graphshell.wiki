@@ -245,6 +245,11 @@
         - **implementation_strategy**
           - **viewer**
             - [2026-02-11_clipping_dom_extraction_plan](design_docs/archive_docs/checkpoint_2026-04-03/graphshell_docs/implementation_strategy/viewer/2026-02-11_clipping_dom_extraction_plan)
+    - **checkpoint_2026-04-06**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **subsystem_ux_semantics**
+            - [2026-03-23_navigator_host_runtime_naming_plan](design_docs/archive_docs/checkpoint_2026-04-06/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-23_navigator_host_runtime_naming_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -397,7 +402,6 @@
         - [2026-03-04_per_control_audit_grid](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-04_per_control_audit_grid)
         - [2026-03-08_unified_ux_semantics_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-08_unified_ux_semantics_architecture_plan)
         - [2026-03-13_chrome_scope_split_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-13_chrome_scope_split_plan)
-        - [2026-03-23_navigator_host_runtime_naming_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-23_navigator_host_runtime_naming_plan)
         - [2026-04-05_command_surface_observability_and_at_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-04-05_command_surface_observability_and_at_plan)
         - [SUBSYSTEM_UX_SEMANTICS](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/SUBSYSTEM_UX_SEMANTICS)
         - [ux_event_dispatch_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_ux_semantics/ux_event_dispatch_spec)
