@@ -249,6 +249,7 @@
       - **graphshell_docs**
         - **implementation_strategy**
           - **subsystem_ux_semantics**
+            - [2026-03-13_chrome_scope_split_plan](design_docs/archive_docs/checkpoint_2026-04-06/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-13_chrome_scope_split_plan)
             - [2026-03-23_navigator_host_runtime_naming_plan](design_docs/archive_docs/checkpoint_2026-04-06/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-23_navigator_host_runtime_naming_plan)
   - **graphshell_docs**
     - **design**
@@ -583,6 +584,7 @@
       - [2026-02-26_intelligence_memory_architecture_stm_ltm_engrams_plan](design_docs/verse_docs/implementation_strategy/2026-02-26_intelligence_memory_architecture_stm_ltm_engrams_plan)
       - [2026-03-09_agent_wal_and_distillery_architecture_plan](design_docs/verse_docs/implementation_strategy/2026-03-09_agent_wal_and_distillery_architecture_plan)
       - [2026-03-28_decentralized_storage_bank_spec](design_docs/verse_docs/implementation_strategy/2026-03-28_decentralized_storage_bank_spec)
+      - [2026-04-06_sync_badge_verse_controls_plan](design_docs/verse_docs/implementation_strategy/2026-04-06_sync_badge_verse_controls_plan)
       - [community_governance_spec](design_docs/verse_docs/implementation_strategy/community_governance_spec)
       - [engram_spec](design_docs/verse_docs/implementation_strategy/engram_spec)
       - [flora_submission_checkpoint_spec](design_docs/verse_docs/implementation_strategy/flora_submission_checkpoint_spec)
