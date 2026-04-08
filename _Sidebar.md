@@ -251,6 +251,11 @@
           - **subsystem_ux_semantics**
             - [2026-03-13_chrome_scope_split_plan](design_docs/archive_docs/checkpoint_2026-04-06/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-13_chrome_scope_split_plan)
             - [2026-03-23_navigator_host_runtime_naming_plan](design_docs/archive_docs/checkpoint_2026-04-06/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-23_navigator_host_runtime_naming_plan)
+    - **checkpoint_2026-04-07**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **subsystem_ux_semantics**
+            - [2026-04-07_ux_tree_probe_closure_plan](design_docs/archive_docs/checkpoint_2026-04-07/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-04-07_ux_tree_probe_closure_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -383,6 +388,7 @@
         - [SUBSYSTEM_HISTORY](design_docs/graphshell_docs/implementation_strategy/subsystem_history/SUBSYSTEM_HISTORY)
       - **subsystem_mods**
         - [2026-03-08_unified_mods_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_mods/2026-03-08_unified_mods_architecture_plan)
+        - [mod_lifecycle_integrity_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_mods/mod_lifecycle_integrity_spec)
         - [SUBSYSTEM_MODS](design_docs/graphshell_docs/implementation_strategy/subsystem_mods/SUBSYSTEM_MODS)
       - **subsystem_security**
         - [2026-03-08_unified_security_architecture_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_security/2026-03-08_unified_security_architecture_plan)
