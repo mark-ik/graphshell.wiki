@@ -256,6 +256,29 @@
         - **implementation_strategy**
           - **subsystem_ux_semantics**
             - [2026-04-07_ux_tree_probe_closure_plan](design_docs/archive_docs/checkpoint_2026-04-07/graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-04-07_ux_tree_probe_closure_plan)
+    - **checkpoint_2026-04-09**
+      - **wr-wgpu-notes**
+        - [2026-03-01_webrender_wgpu_renderer_implementation_plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-03-01_webrender_wgpu_renderer_implementation_plan)
+        - [2026-04-03_p6_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-03_p6_progress_report)
+        - [2026-04-03_p8_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-03_p8_progress_report)
+        - [2026-04-04_p10_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-04_p10_progress_report)
+        - [2026-04-04_p9_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-04_p9_progress_report)
+        - [2026-04-05_p11_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-05_p11_progress_report)
+        - [2026-04-05_p12_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-05_p12_progress_report)
+        - [2026-04-07_p13_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-07_p13_progress_report)
+        - [2026-04-07_p14_progress_report](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-07_p14_progress_report)
+        - [2026-04-08_live_full_reftest_confirmation](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/2026-04-08_live_full_reftest_confirmation)
+        - [draw_context_plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/draw_context_plan)
+        - [PROGRESS](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/PROGRESS)
+        - [project_wgpu_backend](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/project_wgpu_backend)
+        - [servo_wgpu_integration](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/servo_wgpu_integration)
+        - [shader_translation_journal](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/shader_translation_journal)
+        - [texture_cache_cleanup_plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/texture_cache_cleanup_plan)
+        - [typed_pipeline_metadata_plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/typed_pipeline_metadata_plan)
+        - [wasm-portability-checklist](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/wasm-portability-checklist)
+        - [wgpu-backend-minimal-plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/wgpu-backend-minimal-plan)
+        - [wr_wgpu_debug_plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/wr_wgpu_debug_plan)
+        - [wr_wgpu_diagnostics_archive](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/wr_wgpu_diagnostics_archive)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
