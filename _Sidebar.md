@@ -366,6 +366,9 @@
         - [semantic_tagging_and_knowledge_spec](design_docs/graphshell_docs/implementation_strategy/graph/semantic_tagging_and_knowledge_spec)
         - [view_dimension_spec](design_docs/graphshell_docs/implementation_strategy/graph/view_dimension_spec)
       - **navigator**
+        - [2026-04-09_constellation_projection_plan](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_constellation_projection_plan)
+        - [2026-04-09_discovery_pack_manifest_and_install_flow](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_discovery_pack_manifest_and_install_flow)
+        - [2026-04-09_source_subscription_manager_and_health](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_source_subscription_manager_and_health)
         - [NAVIGATOR](design_docs/graphshell_docs/implementation_strategy/navigator/NAVIGATOR)
         - [navigator_backlog_pack](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_backlog_pack)
         - [navigator_interaction_contract](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_interaction_contract)
@@ -377,6 +380,7 @@
         - [shell_overview_surface_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_overview_surface_spec)
       - **social**
         - **comms**
+          - [2026-04-09_irc_public_comms_lane_positioning](design_docs/graphshell_docs/implementation_strategy/social/comms/2026-04-09_irc_public_comms_lane_positioning)
           - [COMMS_AS_APPLETS](design_docs/graphshell_docs/implementation_strategy/social/comms/COMMS_AS_APPLETS)
         - **contacts**
           - [CONTACTS](design_docs/graphshell_docs/implementation_strategy/social/contacts/CONTACTS)
@@ -386,6 +390,7 @@
           - [PROFILE](design_docs/graphshell_docs/implementation_strategy/social/profile/PROFILE)
           - [serve_profile_on_all_protocols_spec](design_docs/graphshell_docs/implementation_strategy/social/profile/serve_profile_on_all_protocols_spec)
       - **subsystem_accessibility**
+        - [2026-04-09_simple_protocol_assistive_lenses](design_docs/graphshell_docs/implementation_strategy/subsystem_accessibility/2026-04-09_simple_protocol_assistive_lenses)
         - [accessibility_interaction_and_capability_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_accessibility/accessibility_interaction_and_capability_spec)
         - [SUBSYSTEM_ACCESSIBILITY](design_docs/graphshell_docs/implementation_strategy/subsystem_accessibility/SUBSYSTEM_ACCESSIBILITY)
       - **subsystem_diagnostics**
@@ -568,6 +573,9 @@
       - [2026-04-02_intelligence_taxonomy](design_docs/graphshell_docs/research/2026-04-02_intelligence_taxonomy)
       - [2026-04-02_scene_mode_ux_sketch](design_docs/graphshell_docs/research/2026-04-02_scene_mode_ux_sketch)
       - [2026-04-03_servo_slint_wgpu_hal_interop_research](design_docs/graphshell_docs/research/2026-04-03_servo_slint_wgpu_hal_interop_research)
+      - [2026-04-09_smolweb_browser_capability_gaps](design_docs/graphshell_docs/research/2026-04-09_smolweb_browser_capability_gaps)
+      - [2026-04-09_smolweb_discovery_and_aggregation_signal_model](design_docs/graphshell_docs/research/2026-04-09_smolweb_discovery_and_aggregation_signal_model)
+      - [2026-04-09_smolweb_graph_enrichment_and_accessibility_note](design_docs/graphshell_docs/research/2026-04-09_smolweb_graph_enrichment_and_accessibility_note)
       - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
@@ -580,6 +588,9 @@
       - [2026-03-29_portable_web_core_host_envelopes](design_docs/graphshell_docs/technical_architecture/2026-03-29_portable_web_core_host_envelopes)
       - [2026-03-29_workspace_restructuring_plan](design_docs/graphshell_docs/technical_architecture/2026-03-29_workspace_restructuring_plan)
       - [2026-03-30_protocol_modularity_and_host_capability_model](design_docs/graphshell_docs/technical_architecture/2026-03-30_protocol_modularity_and_host_capability_model)
+      - [2026-04-09_browser_envelope_coop_and_degradation_policy](design_docs/graphshell_docs/technical_architecture/2026-04-09_browser_envelope_coop_and_degradation_policy)
+      - [2026-04-09_graphshell_verse_uri_scheme](design_docs/graphshell_docs/technical_architecture/2026-04-09_graphshell_verse_uri_scheme)
+      - [2026-04-09_identity_convergence_and_person_node_model](design_docs/graphshell_docs/technical_architecture/2026-04-09_identity_convergence_and_person_node_model)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
