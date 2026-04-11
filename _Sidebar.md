@@ -350,6 +350,7 @@
         - [2026-04-03_semantic_clustering_follow_on_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-03_semantic_clustering_follow_on_plan)
         - [2026-04-03_twod_twopointfive_isometric_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-03_twod_twopointfive_isometric_plan)
         - [2026-04-03_wasm_layout_runtime_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-03_wasm_layout_runtime_plan)
+        - [2026-04-10_vello_scene_canvas_rapier_scene_mode_architecture_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-10_vello_scene_canvas_rapier_scene_mode_architecture_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
@@ -515,6 +516,7 @@
       - **workbench**
         - [2026-03-03_pane_opening_mode_and_simplification_suppressed_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-03_pane_opening_mode_and_simplification_suppressed_plan)
         - [2026-03-26_frame_layout_hint_spec](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-26_frame_layout_hint_spec)
+        - [2026-04-10_graph_tree_implementation_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-04-10_graph_tree_implementation_plan)
         - [frame_persistence_format_spec](design_docs/graphshell_docs/implementation_strategy/workbench/frame_persistence_format_spec)
         - [graph_first_frame_semantics_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graph_first_frame_semantics_spec)
         - [graphlet_projection_binding_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graphlet_projection_binding_spec)
@@ -577,6 +579,8 @@
       - [2026-04-09_smolweb_browser_capability_gaps](design_docs/graphshell_docs/research/2026-04-09_smolweb_browser_capability_gaps)
       - [2026-04-09_smolweb_discovery_and_aggregation_signal_model](design_docs/graphshell_docs/research/2026-04-09_smolweb_discovery_and_aggregation_signal_model)
       - [2026-04-09_smolweb_graph_enrichment_and_accessibility_note](design_docs/graphshell_docs/research/2026-04-09_smolweb_graph_enrichment_and_accessibility_note)
+      - [2026-04-10_servo_wpt_mountain_and_wr_wgpu_leverage](design_docs/graphshell_docs/research/2026-04-10_servo_wpt_mountain_and_wr_wgpu_leverage)
+      - [2026-04-10_ui_framework_alternatives_and_graph_tree_discovery](design_docs/graphshell_docs/research/2026-04-10_ui_framework_alternatives_and_graph_tree_discovery)
       - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
@@ -597,6 +601,7 @@
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
       - [domain_interaction_scenarios](design_docs/graphshell_docs/technical_architecture/domain_interaction_scenarios)
+      - [graph_tree_spec](design_docs/graphshell_docs/technical_architecture/graph_tree_spec)
       - [graphlet_model](design_docs/graphshell_docs/technical_architecture/graphlet_model)
       - [GRAPHSHELL_AS_BROWSER](design_docs/graphshell_docs/technical_architecture/GRAPHSHELL_AS_BROWSER)
       - [QUICKSTART](design_docs/graphshell_docs/technical_architecture/QUICKSTART)
