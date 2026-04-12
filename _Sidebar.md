@@ -321,6 +321,7 @@
         - [2026-03-27_physics_spike_metrics](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_physics_spike_metrics)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
+        - [gl_to_wgpu_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/gl_to_wgpu_plan)
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
         - [running_app_state_boundary_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/running_app_state_boundary_spec)
       - **graph**
@@ -519,6 +520,7 @@
         - [2026-03-03_pane_opening_mode_and_simplification_suppressed_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-03_pane_opening_mode_and_simplification_suppressed_plan)
         - [2026-03-26_frame_layout_hint_spec](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-26_frame_layout_hint_spec)
         - [2026-04-10_graph_tree_implementation_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-04-10_graph_tree_implementation_plan)
+        - [2026-04-11_egui_tiles_retirement_strategy](design_docs/graphshell_docs/implementation_strategy/workbench/2026-04-11_egui_tiles_retirement_strategy)
         - [2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan)
         - [frame_persistence_format_spec](design_docs/graphshell_docs/implementation_strategy/workbench/frame_persistence_format_spec)
         - [graph_first_frame_semantics_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graph_first_frame_semantics_spec)
@@ -602,6 +604,7 @@
       - [2026-04-09_graph_object_classification_model](design_docs/graphshell_docs/technical_architecture/2026-04-09_graph_object_classification_model)
       - [2026-04-09_graphshell_verse_uri_scheme](design_docs/graphshell_docs/technical_architecture/2026-04-09_graphshell_verse_uri_scheme)
       - [2026-04-09_identity_convergence_and_person_node_model](design_docs/graphshell_docs/technical_architecture/2026-04-09_identity_convergence_and_person_node_model)
+      - [2026-04-11_core_intent_inventory](design_docs/graphshell_docs/technical_architecture/2026-04-11_core_intent_inventory)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
