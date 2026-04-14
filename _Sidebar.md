@@ -319,6 +319,7 @@
         - [2026-03-12_compositor_expansion_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-12_compositor_expansion_plan)
         - [2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan)
         - [2026-03-27_physics_spike_metrics](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_physics_spike_metrics)
+        - [2026-04-12_rendering_pipeline_status_quo_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-04-12_rendering_pipeline_status_quo_plan)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
         - [gl_to_wgpu_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/gl_to_wgpu_plan)
@@ -353,6 +354,7 @@
         - [2026-04-03_wasm_layout_runtime_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-03_wasm_layout_runtime_plan)
         - [2026-04-10_vello_scene_canvas_rapier_scene_mode_architecture_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-10_vello_scene_canvas_rapier_scene_mode_architecture_plan)
         - [2026-04-11_graph_canvas_crate_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-11_graph_canvas_crate_plan)
+        - [2026-04-13_graph_canvas_phase0_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-13_graph_canvas_phase0_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
@@ -392,6 +394,7 @@
           - [CAPSULE_PROFILE](design_docs/graphshell_docs/implementation_strategy/social/profile/CAPSULE_PROFILE)
           - [PROFILE](design_docs/graphshell_docs/implementation_strategy/social/profile/PROFILE)
           - [serve_profile_on_all_protocols_spec](design_docs/graphshell_docs/implementation_strategy/social/profile/serve_profile_on_all_protocols_spec)
+        - [2026-04-12_host_abstractions_plan](design_docs/graphshell_docs/implementation_strategy/social/2026-04-12_host_abstractions_plan)
       - **subsystem_accessibility**
         - [2026-04-09_simple_protocol_assistive_lenses](design_docs/graphshell_docs/implementation_strategy/subsystem_accessibility/2026-04-09_simple_protocol_assistive_lenses)
         - [accessibility_interaction_and_capability_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_accessibility/accessibility_interaction_and_capability_spec)
@@ -659,6 +662,7 @@
       - [2026-02-27_freenet_takeaways_for_verse](design_docs/verse_docs/research/2026-02-27_freenet_takeaways_for_verse)
       - [2026-02-28_verse_concrete_research_agenda](design_docs/verse_docs/research/2026-02-28_verse_concrete_research_agenda)
       - [2026-03-28_libp2p_nostr_synergy_for_verse](design_docs/verse_docs/research/2026-03-28_libp2p_nostr_synergy_for_verse)
+      - [2026-04-13_storage_system_comparison_for_verse](design_docs/verse_docs/research/2026-04-13_storage_system_comparison_for_verse)
       - [SEARCH_FINDINGS_SUMMARY](design_docs/verse_docs/research/SEARCH_FINDINGS_SUMMARY)
       - [VERSE](design_docs/verse_docs/research/VERSE)
     - **technical_architecture**
