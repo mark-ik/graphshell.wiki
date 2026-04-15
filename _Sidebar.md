@@ -33,9 +33,6 @@
       - [Gemini Graphshell Analysis 2.9.26](design_docs/archive_docs/checkpoint_2026-02-09/Gemini Graphshell Analysis 2.9.26)
       - [GRAPHSHELL_CHANGELOG](design_docs/archive_docs/checkpoint_2026-02-09/GRAPHSHELL_CHANGELOG)
     - **checkpoint_2026-02-10**
-      - **.claude**
-        - **memory**
-          - [MEMORY](design_docs/archive_docs/checkpoint_2026-02-10/.claude/memory/MEMORY)
       - [2026-02-10_crate_refactor_plan](design_docs/archive_docs/checkpoint_2026-02-10/2026-02-10_crate_refactor_plan)
       - [2026-02-10_servo_integration_plan](design_docs/archive_docs/checkpoint_2026-02-10/2026-02-10_servo_integration_plan)
       - [claude_camera_result](design_docs/archive_docs/checkpoint_2026-02-10/claude_camera_result)
@@ -86,11 +83,6 @@
       - [2026-02-18_single_window_active_obviation_plan](design_docs/archive_docs/checkpoint_2026-02-20/2026-02-18_single_window_active_obviation_plan)
       - [2026-02-19_ios_port_plan](design_docs/archive_docs/checkpoint_2026-02-20/2026-02-19_ios_port_plan)
     - **checkpoint_2026-02-21**
-      - **.claude**
-        - **memory**
-          - [AI_ASSISTANT_CONTEXT_README](design_docs/archive_docs/checkpoint_2026-02-21/.claude/memory/AI_ASSISTANT_CONTEXT_README)
-          - [MEMORY](design_docs/archive_docs/checkpoint_2026-02-21/.claude/memory/MEMORY)
-          - [README](design_docs/archive_docs/checkpoint_2026-02-21/.claude/memory/README)
       - **readmes**
         - [graphshell_docs_INDEX](design_docs/archive_docs/checkpoint_2026-02-21/readmes/graphshell_docs_INDEX)
         - [graphshell_docs_README](design_docs/archive_docs/checkpoint_2026-02-21/readmes/graphshell_docs_README)
@@ -317,8 +309,10 @@
         - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
         - [2026-03-08_render_mod_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
         - [2026-03-12_compositor_expansion_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-12_compositor_expansion_plan)
+        - [2026-03-23_webrender_wgpu_backend_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-23_webrender_wgpu_backend_implementation_plan)
         - [2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan)
         - [2026-03-27_physics_spike_metrics](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_physics_spike_metrics)
+        - [2026-04-10_wgpu_gui_bridge_interop_architecture_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-04-10_wgpu_gui_bridge_interop_architecture_plan)
         - [2026-04-12_rendering_pipeline_status_quo_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-04-12_rendering_pipeline_status_quo_plan)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
@@ -379,6 +373,7 @@
         - [navigator_interaction_contract](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_interaction_contract)
       - **shell**
         - [2026-04-03_shell_command_bar_execution_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-03_shell_command_bar_execution_plan)
+        - [2026-04-14_iced_host_migration_execution_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-14_iced_host_migration_execution_plan)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
@@ -591,6 +586,7 @@
       - [2026-04-10_ui_framework_alternatives_and_graph_tree_discovery](design_docs/graphshell_docs/research/2026-04-10_ui_framework_alternatives_and_graph_tree_discovery)
       - [2026-04-11_linked_data_over_middlenet_relevance_note](design_docs/graphshell_docs/research/2026-04-11_linked_data_over_middlenet_relevance_note)
       - [2026-04-11_tabfs_tablab_graphshell_relevance_note](design_docs/graphshell_docs/research/2026-04-11_tabfs_tablab_graphshell_relevance_note)
+      - [2026-04-14_wasm_portable_renderer_feasibility](design_docs/graphshell_docs/research/2026-04-14_wasm_portable_renderer_feasibility)
       - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
