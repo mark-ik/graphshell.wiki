@@ -47,7 +47,7 @@ It serves three goals:
 
 ## Design Docs Index
 
-Last updated: April 14, 2026
+Last updated: April 16, 2026
 Project status source: [../README.md](../README.md)
 
 ## Root Documents
@@ -95,6 +95,8 @@ Project status source: [../README.md](../README.md)
 - [graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model.md](graphshell_docs/technical_architecture/2026-02-18_universal_node_content_model.md) - Universal node content model vision.
 - [graphshell_docs/technical_architecture/2026-02-27_presentation_provider_and_ai_orchestration.md](graphshell_docs/technical_architecture/2026-02-27_presentation_provider_and_ai_orchestration.md) - Provider capability contract, node facet taxonomy, and tiered AI orchestration (tiny local model + retrieval + optional large-model escalation).
 - [graphshell_docs/technical_architecture/2026-03-01_dependency_inventory.md](graphshell_docs/technical_architecture/2026-03-01_dependency_inventory.md) - Full direct-dependency inventory: active, transitional (wgpu migration drops), pre-staged (15 unused reserved deps), build-only, and platform-specific. Includes pre-staged→planned-feature mapping and wgpu migration group summary.
+- [graphshell_docs/technical_architecture/2026-03-29_middlenet_engine_spec.md](graphshell_docs/technical_architecture/2026-03-29_middlenet_engine_spec.md) - Middlenet protocol/content-space definition, portable Middlenet engine framing, phased delivery baseline, and single-intermediate-document-model direction.
+- [graphshell_docs/technical_architecture/2026-04-16_middlenet_lane_architecture_spec.md](graphshell_docs/technical_architecture/2026-04-16_middlenet_lane_architecture_spec.md) - Lane-oriented Middlenet architecture: canonical semantic-document core, direct portable renderer, optional Blitz HTML/CSS lane, Servo fallback lane, shared host plumbing, and deterministic lane selection.
 
 ### Graphshell Implementation Strategy
 
@@ -359,3 +361,4 @@ Graphshell social-domain docs cover hosted communication surfaces and related sh
 - [archive_docs/checkpoint_2026-04-02/](archive_docs/checkpoint_2026-04-02/) — archived split-note compatibility redirects and superseded implementation-plan history, including `graphshell_docs/implementation_strategy/subsystem_history/2026-02-11_bookmarks_history_import_plan.md` after splitting it into the active bookmark-import and browser-history-import plans.
 - [archive_docs/checkpoint_2026-04-03/](archive_docs/checkpoint_2026-04-03/) — archived `graphshell_docs/implementation_strategy/viewer/2026-02-11_clipping_dom_extraction_plan.md` as the landed clipping execution-slice record after splitting remaining viewer-lane work into the active `graphshell_docs/implementation_strategy/viewer/2026-04-03_clipping_viewer_follow_on_plan.md`.
 - [archive_docs/checkpoint_2026-04-06/](archive_docs/checkpoint_2026-04-06/) — archived `graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-23_navigator_host_runtime_naming_plan.md` after the host-oriented runtime naming migration landed in workbench host state, persistence, and immediate desktop UI consumers; active chrome/host semantics remain in `graphshell_docs/implementation_strategy/subsystem_ux_semantics/2026-03-13_chrome_scope_split_plan.md` and the Navigator / Shell / Workbench specs.
+- [archive_docs/checkpoint_2026-04-15/](archive_docs/checkpoint_2026-04-15/) — archived 8 completed implementation plans: `system/2026-03-08_graph_app_decomposition_plan.md` (all stages + 8 Stage 5 cleanup slices landed; scope-based selection store is sole authority), `aspect_render/2026-03-08_render_mod_decomposition_plan.md` (exit target met: 1,342 lines), `workbench/2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan.md` (complete 2026-04-11), `graph/2026-03-05_hybrid_graph_view_overview_atlas_plan.md` (closed 2026-04-01; authority in `multi_view_pane_spec.md` and `NAVIGATOR.md`), `system/register/2026-03-08_sector_h_signal_infrastructure_plan.md` (SignalBus with 5 topics, typed signals, async observers), `system/register/2026-03-08_sector_c_identity_verse_plan.md` (Ed25519 + secp256k1 + NIP-46 + relay backend; follow-on: browser-signer UX), `system/register/2026-03-08_sector_e_workbench_surface_plan.md` (WorkbenchSurfaceRegistry + WorkflowRegistry live; follow-on: transaction/rollback semantics), `system/register/2026-03-08_sector_g_mod_agent_plan.md` (ModRegistry + AgentRegistry + ThemeRegistry struct-complete; follow-on: WASM host, mod-provided agents, OS-theme detection).

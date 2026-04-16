@@ -271,6 +271,22 @@
         - [wgpu-backend-minimal-plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/wgpu-backend-minimal-plan)
         - [wr_wgpu_debug_plan](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/wr_wgpu_debug_plan)
         - [wr_wgpu_diagnostics_archive](design_docs/archive_docs/checkpoint_2026-04-09/wr-wgpu-notes/wr_wgpu_diagnostics_archive)
+    - **checkpoint_2026-04-15**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **aspect_render**
+            - [2026-03-08_render_mod_decomposition_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
+          - **graph**
+            - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/graph/2026-03-05_hybrid_graph_view_overview_atlas_plan)
+          - **system**
+            - **register**
+              - [2026-03-08_sector_c_identity_verse_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_c_identity_verse_plan)
+              - [2026-03-08_sector_e_workbench_surface_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_e_workbench_surface_plan)
+              - [2026-03-08_sector_g_mod_agent_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_g_mod_agent_plan)
+              - [2026-03-08_sector_h_signal_infrastructure_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_h_signal_infrastructure_plan)
+            - [2026-03-08_graph_app_decomposition_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/system/2026-03-08_graph_app_decomposition_plan)
+          - **workbench**
+            - [2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/workbench/2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -307,7 +323,6 @@
         - [projection_runtime_lifecycle_spec](design_docs/graphshell_docs/implementation_strategy/aspect_projection/projection_runtime_lifecycle_spec)
       - **aspect_render**
         - [2026-03-03_servo_wgpu_upgrade_audit_report](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-03_servo_wgpu_upgrade_audit_report)
-        - [2026-03-08_render_mod_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-08_render_mod_decomposition_plan)
         - [2026-03-12_compositor_expansion_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-12_compositor_expansion_plan)
         - [2026-03-23_webrender_wgpu_backend_implementation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-23_webrender_wgpu_backend_implementation_plan)
         - [2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_egui_retained_state_efficiency_and_physics_worker_evaluation_plan)
@@ -324,7 +339,6 @@
         - [2026-02-25_doi_fisheye_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-25_doi_fisheye_plan)
         - [2026-02-27_roadmap_lane_19_readiness_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-27_roadmap_lane_19_readiness_plan)
         - [2026-02-27_viewdimension_acceptance_contract](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-27_viewdimension_acceptance_contract)
-        - [2026-03-05_hybrid_graph_view_overview_atlas_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-05_hybrid_graph_view_overview_atlas_plan)
         - [2026-03-11_graph_enrichment_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-11_graph_enrichment_plan)
         - [2026-03-14_canvas_behavior_contract](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-14_canvas_behavior_contract)
         - [2026-03-14_edge_operability_matrix](design_docs/graphshell_docs/implementation_strategy/graph/2026-03-14_edge_operability_matrix)
@@ -449,10 +463,6 @@
         - **register**
           - [2026-03-08_registry_development_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_registry_development_plan)
           - [2026-03-08_sector_b_input_dispatch_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_b_input_dispatch_plan)
-          - [2026-03-08_sector_c_identity_verse_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_c_identity_verse_plan)
-          - [2026-03-08_sector_e_workbench_surface_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_e_workbench_surface_plan)
-          - [2026-03-08_sector_g_mod_agent_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_g_mod_agent_plan)
-          - [2026-03-08_sector_h_signal_infrastructure_plan](design_docs/graphshell_docs/implementation_strategy/system/register/2026-03-08_sector_h_signal_infrastructure_plan)
           - [action_registry_contract_spec](design_docs/graphshell_docs/implementation_strategy/system/register/action_registry_contract_spec)
           - [action_registry_spec](design_docs/graphshell_docs/implementation_strategy/system/register/action_registry_spec)
           - [agent_registry_spec](design_docs/graphshell_docs/implementation_strategy/system/register/agent_registry_spec)
@@ -481,7 +491,6 @@
         - [2026-03-05_network_architecture](design_docs/graphshell_docs/implementation_strategy/system/2026-03-05_network_architecture)
         - [2026-03-06_foundational_reset_implementation_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_foundational_reset_implementation_plan)
         - [2026-03-06_reducer_only_mutation_enforcement_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-06_reducer_only_mutation_enforcement_plan)
-        - [2026-03-08_graph_app_decomposition_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-08_graph_app_decomposition_plan)
         - [2026-03-12_architectural_inconsistency_register](design_docs/graphshell_docs/implementation_strategy/system/2026-03-12_architectural_inconsistency_register)
         - [2026-03-12_workspace_decomposition_and_renaming_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-12_workspace_decomposition_and_renaming_plan)
         - [2026-03-17_multi_identity_binding_rules](design_docs/graphshell_docs/implementation_strategy/system/2026-03-17_multi_identity_binding_rules)
@@ -519,7 +528,6 @@
         - [2026-03-26_frame_layout_hint_spec](design_docs/graphshell_docs/implementation_strategy/workbench/2026-03-26_frame_layout_hint_spec)
         - [2026-04-10_graph_tree_implementation_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-04-10_graph_tree_implementation_plan)
         - [2026-04-11_egui_tiles_retirement_strategy](design_docs/graphshell_docs/implementation_strategy/workbench/2026-04-11_egui_tiles_retirement_strategy)
-        - [2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan](design_docs/graphshell_docs/implementation_strategy/workbench/2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan)
         - [frame_persistence_format_spec](design_docs/graphshell_docs/implementation_strategy/workbench/frame_persistence_format_spec)
         - [graph_first_frame_semantics_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graph_first_frame_semantics_spec)
         - [graphlet_projection_binding_spec](design_docs/graphshell_docs/implementation_strategy/workbench/graphlet_projection_binding_spec)
@@ -604,6 +612,7 @@
       - [2026-04-09_graphshell_verse_uri_scheme](design_docs/graphshell_docs/technical_architecture/2026-04-09_graphshell_verse_uri_scheme)
       - [2026-04-09_identity_convergence_and_person_node_model](design_docs/graphshell_docs/technical_architecture/2026-04-09_identity_convergence_and_person_node_model)
       - [2026-04-11_core_intent_inventory](design_docs/graphshell_docs/technical_architecture/2026-04-11_core_intent_inventory)
+      - [2026-04-16_middlenet_lane_architecture_spec](design_docs/graphshell_docs/technical_architecture/2026-04-16_middlenet_lane_architecture_spec)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
@@ -665,6 +674,7 @@
       - [2026-02-23_verse_tier2_architecture](design_docs/verse_docs/technical_architecture/2026-02-23_verse_tier2_architecture)
       - [2026-03-05_verse_economic_model](design_docs/verse_docs/technical_architecture/2026-03-05_verse_economic_model)
       - [2026-03-05_verse_nostr_dvm_integration](design_docs/verse_docs/technical_architecture/2026-03-05_verse_nostr_dvm_integration)
+      - [2026-04-16_verse_index_protocol_drafts](design_docs/verse_docs/technical_architecture/2026-04-16_verse_index_protocol_drafts)
       - [VERSE_AS_NETWORK](design_docs/verse_docs/technical_architecture/VERSE_AS_NETWORK)
   - **verso_docs**
     - **implementation_strategy**
