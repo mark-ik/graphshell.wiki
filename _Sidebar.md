@@ -388,6 +388,7 @@
       - **shell**
         - [2026-04-03_shell_command_bar_execution_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-03_shell_command_bar_execution_plan)
         - [2026-04-14_iced_host_migration_execution_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-14_iced_host_migration_execution_plan)
+        - [2026-04-16_runtime_boundary_design](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-16_runtime_boundary_design)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
@@ -513,6 +514,7 @@
         - [2026-03-08_servo_text_editor_architecture_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-08_servo_text_editor_architecture_plan)
         - [2026-03-28_wry_composited_texture_feasibility_spike](design_docs/graphshell_docs/implementation_strategy/viewer/2026-03-28_wry_composited_texture_feasibility_spike)
         - [2026-04-03_clipping_viewer_follow_on_plan](design_docs/graphshell_docs/implementation_strategy/viewer/2026-04-03_clipping_viewer_follow_on_plan)
+        - [2026-04-16_smolweb_compliance_and_middlenet_html_contract](design_docs/graphshell_docs/implementation_strategy/viewer/2026-04-16_smolweb_compliance_and_middlenet_html_contract)
         - [clipping_and_dom_extraction_spec](design_docs/graphshell_docs/implementation_strategy/viewer/clipping_and_dom_extraction_spec)
         - [node_lifecycle_and_runtime_reconcile_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_lifecycle_and_runtime_reconcile_spec)
         - [node_viewport_preview_spec](design_docs/graphshell_docs/implementation_strategy/viewer/node_viewport_preview_spec)
@@ -595,6 +597,7 @@
       - [2026-04-11_linked_data_over_middlenet_relevance_note](design_docs/graphshell_docs/research/2026-04-11_linked_data_over_middlenet_relevance_note)
       - [2026-04-11_tabfs_tablab_graphshell_relevance_note](design_docs/graphshell_docs/research/2026-04-11_tabfs_tablab_graphshell_relevance_note)
       - [2026-04-14_wasm_portable_renderer_feasibility](design_docs/graphshell_docs/research/2026-04-14_wasm_portable_renderer_feasibility)
+      - [2026-04-16_rendering_architecture_vision](design_docs/graphshell_docs/research/2026-04-16_rendering_architecture_vision)
       - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
@@ -694,6 +697,7 @@
       - [2026-03-28_rss_feed_graph_model](design_docs/verso_docs/research/2026-03-28_rss_feed_graph_model)
       - [2026-03-28_smolnet_dependency_health_audit](design_docs/verso_docs/research/2026-03-28_smolnet_dependency_health_audit)
       - [2026-03-28_smolnet_follow_on_audit](design_docs/verso_docs/research/2026-03-28_smolnet_follow_on_audit)
+      - [2026-04-16_smolnet_capability_model_and_scroll_alignment](design_docs/verso_docs/research/2026-04-16_smolnet_capability_model_and_scroll_alignment)
     - **technical_architecture**
       - [VERSO_AS_PEER](design_docs/verso_docs/technical_architecture/VERSO_AS_PEER)
       - [VERSO_SERVO_ARCHITECTURE](design_docs/verso_docs/technical_architecture/VERSO_SERVO_ARCHITECTURE)
