@@ -287,6 +287,40 @@
             - [2026-03-08_graph_app_decomposition_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/system/2026-03-08_graph_app_decomposition_plan)
           - **workbench**
             - [2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan](design_docs/archive_docs/checkpoint_2026-04-15/graphshell_docs/implementation_strategy/workbench/2026-04-11_graph_tree_egui_tiles_decoupling_follow_on_plan)
+    - **checkpoint_2026-04-17**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **shell**
+            - [2026-04-16_runtime_boundary_design](design_docs/archive_docs/checkpoint_2026-04-17/graphshell_docs/implementation_strategy/shell/2026-04-16_runtime_boundary_design)
+      - **verse_docs**
+        - **technical_architecture**
+          - [2026-04-17_verse_distributed_index_protocol_v0.1](design_docs/archive_docs/checkpoint_2026-04-17/verse_docs/technical_architecture/2026-04-17_verse_distributed_index_protocol_v0.1)
+    - **checkpoint_2026-04-19**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **shell**
+            - [2026-04-18_egui_graphs_retirement_plan](design_docs/archive_docs/checkpoint_2026-04-19/graphshell_docs/implementation_strategy/shell/2026-04-18_egui_graphs_retirement_plan)
+    - **checkpoint_2026-04-20**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **graph**
+            - [2026-04-19_persistent_rapier_adapter_plan](design_docs/archive_docs/checkpoint_2026-04-20/graphshell_docs/implementation_strategy/graph/2026-04-19_persistent_rapier_adapter_plan)
+          - **shell**
+            - [2026-04-19_graph_canvas_overlays_and_camera_relands_plan](design_docs/archive_docs/checkpoint_2026-04-20/graphshell_docs/implementation_strategy/shell/2026-04-19_graph_canvas_overlays_and_camera_relands_plan)
+            - [2026-04-20_navigation_policy_plan](design_docs/archive_docs/checkpoint_2026-04-20/graphshell_docs/implementation_strategy/shell/2026-04-20_navigation_policy_plan)
+            - [2026-04-20_node_style_configurability_sweep_plan](design_docs/archive_docs/checkpoint_2026-04-20/graphshell_docs/implementation_strategy/shell/2026-04-20_node_style_configurability_sweep_plan)
+          - **testing**
+            - [2026-04-19_flaky_test_hygiene_plan](design_docs/archive_docs/checkpoint_2026-04-20/graphshell_docs/implementation_strategy/testing/2026-04-19_flaky_test_hygiene_plan)
+      - **verso_docs**
+        - **implementation_strategy**
+          - [2026-03-08_simple_document_engine_target_spec](design_docs/archive_docs/checkpoint_2026-04-20/verso_docs/implementation_strategy/2026-03-08_simple_document_engine_target_spec)
+    - **checkpoint_2026-04-21**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **aspect_control**
+            - [2026-04-20_action_surfaces_redesign_plan](design_docs/archive_docs/checkpoint_2026-04-21/graphshell_docs/implementation_strategy/aspect_control/2026-04-20_action_surfaces_redesign_plan)
+          - **system**
+            - [2026-04-21_verso_shell_authority_refactor_plan](design_docs/archive_docs/checkpoint_2026-04-21/graphshell_docs/implementation_strategy/system/2026-04-21_verso_shell_authority_refactor_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -363,6 +397,8 @@
         - [2026-04-10_vello_scene_canvas_rapier_scene_mode_architecture_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-10_vello_scene_canvas_rapier_scene_mode_architecture_plan)
         - [2026-04-11_graph_canvas_crate_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-11_graph_canvas_crate_plan)
         - [2026-04-13_graph_canvas_phase0_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-13_graph_canvas_phase0_plan)
+        - [2026-04-19_layouts_as_pluggable_mods_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-19_layouts_as_pluggable_mods_plan)
+        - [2026-04-19_step5_spatial_pattern_layouts_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-04-19_step5_spatial_pattern_layouts_plan)
         - [agent_derived_edges_spec](design_docs/graphshell_docs/implementation_strategy/graph/agent_derived_edges_spec)
         - [facet_pane_routing_spec](design_docs/graphshell_docs/implementation_strategy/graph/facet_pane_routing_spec)
         - [faceted_filter_surface_spec](design_docs/graphshell_docs/implementation_strategy/graph/faceted_filter_surface_spec)
@@ -382,13 +418,17 @@
         - [2026-04-09_constellation_projection_plan](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_constellation_projection_plan)
         - [2026-04-09_discovery_pack_manifest_and_install_flow](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_discovery_pack_manifest_and_install_flow)
         - [2026-04-09_source_subscription_manager_and_health](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_source_subscription_manager_and_health)
+        - [2026-04-21_navigator_projection_pipeline_plan](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-21_navigator_projection_pipeline_plan)
         - [NAVIGATOR](design_docs/graphshell_docs/implementation_strategy/navigator/NAVIGATOR)
         - [navigator_backlog_pack](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_backlog_pack)
         - [navigator_interaction_contract](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_interaction_contract)
+        - [navigator_projection_spec](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_projection_spec)
       - **shell**
         - [2026-04-03_shell_command_bar_execution_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-03_shell_command_bar_execution_plan)
         - [2026-04-14_iced_host_migration_execution_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-14_iced_host_migration_execution_plan)
-        - [2026-04-16_runtime_boundary_design](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-16_runtime_boundary_design)
+        - [2026-04-17_chrome_port_cleanup_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-17_chrome_port_cleanup_plan)
+        - [2026-04-19_graph_canvas_input_accessibility_followon_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-19_graph_canvas_input_accessibility_followon_plan)
+        - [2026-04-20_configurability_sweep_phase2_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-20_configurability_sweep_phase2_plan)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
@@ -428,6 +468,8 @@
         - [2026-04-02_browser_history_import_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-02_browser_history_import_plan)
         - [2026-04-09_owner_scoped_temporal_branching_follow_on](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-09_owner_scoped_temporal_branching_follow_on)
         - [2026-04-11_browser_import_normalized_carrier_sketch](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-11_browser_import_normalized_carrier_sketch)
+        - [2026-04-17_graph_memory_architecture_note](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-17_graph_memory_architecture_note)
+        - [2026-04-21_graph_runtime_projection_layer_plan](design_docs/graphshell_docs/implementation_strategy/subsystem_history/2026-04-21_graph_runtime_projection_layer_plan)
         - [edge_traversal_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/edge_traversal_spec)
         - [history_timeline_and_temporal_navigation_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/history_timeline_and_temporal_navigation_spec)
         - [node_audit_log_spec](design_docs/graphshell_docs/implementation_strategy/subsystem_history/node_audit_log_spec)
@@ -554,6 +596,7 @@
       - [2026-03-03_pre_wgpu_plot](design_docs/graphshell_docs/implementation_strategy/2026-03-03_pre_wgpu_plot)
       - [2026-03-03_spec_conflict_resolution_register](design_docs/graphshell_docs/implementation_strategy/2026-03-03_spec_conflict_resolution_register)
       - [2026-03-11_boa_scripting_engine_plan](design_docs/graphshell_docs/implementation_strategy/2026-03-11_boa_scripting_engine_plan)
+      - [2026-04-20_middlenet_direct_lane_v1_5_plan](design_docs/graphshell_docs/implementation_strategy/2026-04-20_middlenet_direct_lane_v1_5_plan)
       - [core-interaction-model-plan](design_docs/graphshell_docs/implementation_strategy/core-interaction-model-plan)
       - [domain_interaction_acceptance_matrix](design_docs/graphshell_docs/implementation_strategy/domain_interaction_acceptance_matrix)
       - [plan-featureFirstNowRefactorFriendlyLater.prompt](design_docs/graphshell_docs/implementation_strategy/plan-featureFirstNowRefactorFriendlyLater.prompt)
@@ -616,10 +659,12 @@
       - [2026-04-09_identity_convergence_and_person_node_model](design_docs/graphshell_docs/technical_architecture/2026-04-09_identity_convergence_and_person_node_model)
       - [2026-04-11_core_intent_inventory](design_docs/graphshell_docs/technical_architecture/2026-04-11_core_intent_inventory)
       - [2026-04-16_middlenet_lane_architecture_spec](design_docs/graphshell_docs/technical_architecture/2026-04-16_middlenet_lane_architecture_spec)
+      - [2026-04-20_graphshell_gpu_spec](design_docs/graphshell_docs/technical_architecture/2026-04-20_graphshell_gpu_spec)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
       - [domain_interaction_scenarios](design_docs/graphshell_docs/technical_architecture/domain_interaction_scenarios)
+      - [domain_projection_matrix](design_docs/graphshell_docs/technical_architecture/domain_projection_matrix)
       - [graph_canvas_spec](design_docs/graphshell_docs/technical_architecture/graph_canvas_spec)
       - [graph_tree_spec](design_docs/graphshell_docs/technical_architecture/graph_tree_spec)
       - [graphlet_model](design_docs/graphshell_docs/technical_architecture/graphlet_model)
@@ -678,6 +723,7 @@
       - [2026-03-05_verse_economic_model](design_docs/verse_docs/technical_architecture/2026-03-05_verse_economic_model)
       - [2026-03-05_verse_nostr_dvm_integration](design_docs/verse_docs/technical_architecture/2026-03-05_verse_nostr_dvm_integration)
       - [2026-04-16_verse_index_protocol_drafts](design_docs/verse_docs/technical_architecture/2026-04-16_verse_index_protocol_drafts)
+      - [2026-04-17_verse_graph_contribution_protocol_v0_1](design_docs/verse_docs/technical_architecture/2026-04-17_verse_graph_contribution_protocol_v0_1)
       - [VERSE_AS_NETWORK](design_docs/verse_docs/technical_architecture/VERSE_AS_NETWORK)
   - **verso_docs**
     - **implementation_strategy**
