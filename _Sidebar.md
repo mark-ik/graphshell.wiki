@@ -660,6 +660,7 @@
       - [2026-04-11_core_intent_inventory](design_docs/graphshell_docs/technical_architecture/2026-04-11_core_intent_inventory)
       - [2026-04-16_middlenet_lane_architecture_spec](design_docs/graphshell_docs/technical_architecture/2026-04-16_middlenet_lane_architecture_spec)
       - [2026-04-20_graphshell_gpu_spec](design_docs/graphshell_docs/technical_architecture/2026-04-20_graphshell_gpu_spec)
+      - [2026-04-22_browser_subsystem_taxonomy_and_mapping](design_docs/graphshell_docs/technical_architecture/2026-04-22_browser_subsystem_taxonomy_and_mapping)
       - [ARCHITECTURAL_OVERVIEW](design_docs/graphshell_docs/technical_architecture/ARCHITECTURAL_OVERVIEW)
       - [BUILD](design_docs/graphshell_docs/technical_architecture/BUILD)
       - [codebase_guide](design_docs/graphshell_docs/technical_architecture/codebase_guide)
