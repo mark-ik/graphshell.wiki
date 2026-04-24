@@ -321,6 +321,13 @@
             - [2026-04-20_action_surfaces_redesign_plan](design_docs/archive_docs/checkpoint_2026-04-21/graphshell_docs/implementation_strategy/aspect_control/2026-04-20_action_surfaces_redesign_plan)
           - **system**
             - [2026-04-21_verso_shell_authority_refactor_plan](design_docs/archive_docs/checkpoint_2026-04-21/graphshell_docs/implementation_strategy/system/2026-04-21_verso_shell_authority_refactor_plan)
+    - **checkpoint_2026-04-23**
+      - **graphshell_docs**
+        - **implementation_strategy**
+          - **navigator**
+            - [2026-04-21_navigator_projection_pipeline_plan](design_docs/archive_docs/checkpoint_2026-04-23/graphshell_docs/implementation_strategy/navigator/2026-04-21_navigator_projection_pipeline_plan)
+          - **shell**
+            - [2026-04-22_m5b_trait_extraction_plan](design_docs/archive_docs/checkpoint_2026-04-23/graphshell_docs/implementation_strategy/shell/2026-04-22_m5b_trait_extraction_plan)
   - **graphshell_docs**
     - **design**
       - [2026-03-10_command_keybinding_accounting_plan](design_docs/graphshell_docs/design/2026-03-10_command_keybinding_accounting_plan)
@@ -418,7 +425,6 @@
         - [2026-04-09_constellation_projection_plan](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_constellation_projection_plan)
         - [2026-04-09_discovery_pack_manifest_and_install_flow](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_discovery_pack_manifest_and_install_flow)
         - [2026-04-09_source_subscription_manager_and_health](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-09_source_subscription_manager_and_health)
-        - [2026-04-21_navigator_projection_pipeline_plan](design_docs/graphshell_docs/implementation_strategy/navigator/2026-04-21_navigator_projection_pipeline_plan)
         - [NAVIGATOR](design_docs/graphshell_docs/implementation_strategy/navigator/NAVIGATOR)
         - [navigator_backlog_pack](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_backlog_pack)
         - [navigator_interaction_contract](design_docs/graphshell_docs/implementation_strategy/navigator/navigator_interaction_contract)
@@ -429,7 +435,6 @@
         - [2026-04-17_chrome_port_cleanup_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-17_chrome_port_cleanup_plan)
         - [2026-04-19_graph_canvas_input_accessibility_followon_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-19_graph_canvas_input_accessibility_followon_plan)
         - [2026-04-20_configurability_sweep_phase2_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-20_configurability_sweep_phase2_plan)
-        - [2026-04-22_m5b_trait_extraction_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-22_m5b_trait_extraction_plan)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
@@ -539,6 +544,7 @@
         - [2026-03-12_workspace_decomposition_and_renaming_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-03-12_workspace_decomposition_and_renaming_plan)
         - [2026-03-17_multi_identity_binding_rules](design_docs/graphshell_docs/implementation_strategy/system/2026-03-17_multi_identity_binding_rules)
         - [2026-03-17_runtime_task_budget](design_docs/graphshell_docs/implementation_strategy/system/2026-03-17_runtime_task_budget)
+        - [2026-04-23_execution_isolation_and_worker_runtime_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-04-23_execution_isolation_and_worker_runtime_plan)
         - [control_panel_spec](design_docs/graphshell_docs/implementation_strategy/system/control_panel_spec)
         - [coop_session_spec](design_docs/graphshell_docs/implementation_strategy/system/coop_session_spec)
         - [register_layer_spec](design_docs/graphshell_docs/implementation_strategy/system/register_layer_spec)
