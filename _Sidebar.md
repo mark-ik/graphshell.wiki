@@ -435,6 +435,9 @@
         - [2026-04-17_chrome_port_cleanup_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-17_chrome_port_cleanup_plan)
         - [2026-04-19_graph_canvas_input_accessibility_followon_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-19_graph_canvas_input_accessibility_followon_plan)
         - [2026-04-20_configurability_sweep_phase2_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-20_configurability_sweep_phase2_plan)
+        - [2026-04-24_blitz_shaped_chrome_scoping](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-24_blitz_shaped_chrome_scoping)
+        - [2026-04-24_graphshell_runtime_crate_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-24_graphshell_runtime_crate_plan)
+        - [2026-04-24_iced_content_surface_scoping](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-24_iced_content_surface_scoping)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
@@ -648,6 +651,7 @@
       - [2026-04-11_tabfs_tablab_graphshell_relevance_note](design_docs/graphshell_docs/research/2026-04-11_tabfs_tablab_graphshell_relevance_note)
       - [2026-04-14_wasm_portable_renderer_feasibility](design_docs/graphshell_docs/research/2026-04-14_wasm_portable_renderer_feasibility)
       - [2026-04-16_rendering_architecture_vision](design_docs/graphshell_docs/research/2026-04-16_rendering_architecture_vision)
+      - [2026-04-24_iced_renderer_boot_and_isolation_model](design_docs/graphshell_docs/research/2026-04-24_iced_renderer_boot_and_isolation_model)
       - [scene_customization](design_docs/graphshell_docs/research/scene_customization)
       - [STANDALONE_EXTRACTION](design_docs/graphshell_docs/research/STANDALONE_EXTRACTION)
     - **technical_architecture**
