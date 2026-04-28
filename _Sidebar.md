@@ -440,6 +440,8 @@
         - [2026-04-24_iced_content_surface_scoping](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-24_iced_content_surface_scoping)
         - [2026-04-25_servo_into_verso_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-25_servo_into_verso_plan)
         - [2026-04-27_gpui_host_integration_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-27_gpui_host_integration_plan)
+        - [2026-04-28_egui_tiles_retirement_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-28_egui_tiles_retirement_plan)
+        - [2026-04-28_iced_jump_ship_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-28_iced_jump_ship_plan)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
