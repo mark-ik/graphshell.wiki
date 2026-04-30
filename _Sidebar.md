@@ -349,6 +349,7 @@
         - [2026-03-02_graphshell_profile_registry_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/2026-03-02_graphshell_profile_registry_spec)
         - [ASPECT_CONTROL](design_docs/graphshell_docs/implementation_strategy/aspect_control/ASPECT_CONTROL)
         - [settings_and_control_surfaces_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/settings_and_control_surfaces_spec)
+        - [settings_and_permissions_spine_spec](design_docs/graphshell_docs/implementation_strategy/aspect_control/settings_and_permissions_spine_spec)
       - **aspect_distillery**
         - [ASPECT_DISTILLERY](design_docs/graphshell_docs/implementation_strategy/aspect_distillery/ASPECT_DISTILLERY)
         - [distillation_request_and_artifact_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_distillery/distillation_request_and_artifact_contract_spec)
@@ -375,6 +376,7 @@
         - [gl_to_wgpu_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/gl_to_wgpu_plan)
         - [render_backend_contract_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/render_backend_contract_spec)
         - [running_app_state_boundary_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/running_app_state_boundary_spec)
+        - [theme_and_tokens_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/theme_and_tokens_spec)
       - **graph**
         - [2026-02-24_physics_engine_extensibility_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-24_physics_engine_extensibility_plan)
         - [2026-02-25_doi_fisheye_plan](design_docs/graphshell_docs/implementation_strategy/graph/2026-02-25_doi_fisheye_plan)
@@ -443,6 +445,7 @@
         - [2026-04-28_egui_tiles_retirement_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-28_egui_tiles_retirement_plan)
         - [2026-04-28_iced_jump_ship_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-28_iced_jump_ship_plan)
         - [2026-04-29_gpui_research_lanes](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-29_gpui_research_lanes)
+        - [iced_agent_pane_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_agent_pane_spec)
         - [iced_browser_amenities_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_browser_amenities_spec)
         - [iced_command_palette_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_command_palette_spec)
         - [iced_composition_skeleton_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_composition_skeleton_spec)
