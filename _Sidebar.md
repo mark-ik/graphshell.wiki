@@ -371,6 +371,7 @@
         - [2026-03-27_physics_spike_metrics](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-03-27_physics_spike_metrics)
         - [2026-04-10_wgpu_gui_bridge_interop_architecture_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-04-10_wgpu_gui_bridge_interop_architecture_plan)
         - [2026-04-12_rendering_pipeline_status_quo_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-04-12_rendering_pipeline_status_quo_plan)
+        - [2026-04-30_renderer_and_host_refactor_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/2026-04-30_renderer_and_host_refactor_plan)
         - [ASPECT_RENDER](design_docs/graphshell_docs/implementation_strategy/aspect_render/ASPECT_RENDER)
         - [frame_assembly_and_compositor_spec](design_docs/graphshell_docs/implementation_strategy/aspect_render/frame_assembly_and_compositor_spec)
         - [gl_to_wgpu_plan](design_docs/graphshell_docs/implementation_strategy/aspect_render/gl_to_wgpu_plan)
