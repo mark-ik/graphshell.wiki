@@ -443,6 +443,7 @@
         - [2026-04-28_egui_tiles_retirement_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-28_egui_tiles_retirement_plan)
         - [2026-04-28_iced_jump_ship_plan](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-28_iced_jump_ship_plan)
         - [2026-04-29_gpui_research_lanes](design_docs/graphshell_docs/implementation_strategy/shell/2026-04-29_gpui_research_lanes)
+        - [iced_composition_skeleton_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_composition_skeleton_spec)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
