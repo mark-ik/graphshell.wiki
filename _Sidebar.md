@@ -451,6 +451,7 @@
         - [iced_composition_skeleton_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_composition_skeleton_spec)
         - [iced_node_finder_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_node_finder_spec)
         - [iced_omnibar_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_omnibar_spec)
+        - [search_providers_and_fuzzy_spec](design_docs/graphshell_docs/implementation_strategy/shell/search_providers_and_fuzzy_spec)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
         - [shell_composition_model_spec](design_docs/graphshell_docs/implementation_strategy/shell/shell_composition_model_spec)
