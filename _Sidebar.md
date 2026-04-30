@@ -446,6 +446,7 @@
         - [iced_browser_amenities_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_browser_amenities_spec)
         - [iced_command_palette_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_command_palette_spec)
         - [iced_composition_skeleton_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_composition_skeleton_spec)
+        - [iced_node_finder_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_node_finder_spec)
         - [iced_omnibar_spec](design_docs/graphshell_docs/implementation_strategy/shell/iced_omnibar_spec)
         - [SHELL](design_docs/graphshell_docs/implementation_strategy/shell/SHELL)
         - [shell_backlog_pack](design_docs/graphshell_docs/implementation_strategy/shell/shell_backlog_pack)
