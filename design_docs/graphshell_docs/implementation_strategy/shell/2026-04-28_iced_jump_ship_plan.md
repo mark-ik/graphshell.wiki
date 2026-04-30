@@ -903,19 +903,41 @@ Checklist:
   edge derives the split axis (Zed / VSCode pattern). No "Split
   horizontal" / "Split vertical" toolbar actions, ever. See
   [`iced_composition_skeleton_spec.md` §3.1](iced_composition_skeleton_spec.md).
-- [ ] Specify the omnibar shape for iced: Shell-owned input/dispatch,
-  Navigator-owned breadcrumb projection, both rendered through the
-  same iced widget per [SHELL.md §6](SHELL.md)
-- [ ] Specify command palette behavior in iced terms (the
-  `command_palette_state` portable state already exists; this is
-  rendering only)
-- [ ] Specify each browser amenity per §4.6: which surface, what
-  data, what intent flow, what `verso://` address (where applicable).
-  For History: confirm what constitutes a "visit" event for the
-  edge-history writer (every tile open, explicit navigation only,
-  or deduplicated by recency). For Bookmarks: confirm graphlet-tag
-  schema and whether cross-graph node references need a stable
-  identifier beyond `NodeKey`.
+- [x] **Specify the omnibar shape for iced** — landed 2026-04-29 as
+  [`iced_omnibar_spec.md`](iced_omnibar_spec.md). Covers three modes
+  (Display / Input / Fullscreen), widget tree, `OmnibarSession` state
+  shape, Message contract, update routing including
+  `CommandBarFocusTarget`-scoped submission, provider-mailbox
+  Subscription, IME and AccessKit (Stage E), focus dance with the
+  command palette, and the omnibar coherence guarantee restated. Reuses
+  the landed seams (`NavigatorContextProjection`, `BreadcrumbPath`,
+  `CommandBarFocusTarget`, `HostRequestMailbox`) — does not redefine.
+- [x] **Specify command palette behavior in iced terms** — landed
+  2026-04-29 as
+  [`iced_command_palette_spec.md`](iced_command_palette_spec.md).
+  Covers Search Palette Mode (Modal + text_input + two-tier renderer)
+  and Context Palette Mode (`iced_aw::ContextMenu` reusing the same
+  two-tier renderer); Radial Palette Mode stubbed and deferred to
+  the input-rework lane. Reuses canonical UX from
+  `aspect_command/command_surface_interaction_spec.md` (two-tier
+  contract, three modes, ActionRegistry source, verb-target wording).
+  Adds: iced widget choices, Message contract, focus dance with
+  omnibar, destructive-action ConfirmDialog gate, disabled-reason
+  rendering, AccessKit role mapping, provenance trace integration.
+- [x] **Specify each browser amenity per §4.6** — landed 2026-04-29 as
+  [`iced_browser_amenities_spec.md`](iced_browser_amenities_spec.md).
+  Covers all eight amenities (History, Bookmarks, Find, Downloads,
+  Devtools, Sessions/restore, Profiles, Multi-window) plus the
+  Frametree implicit ninth. Each section answers: Presentation
+  Bucket, surface (iced widget / slot), data source (which authority
+  owns truth), intent flow (uphill route), and `verso://` address
+  (where applicable). Also closes the composition-skeleton-spec §10
+  open item "Frametree visualization in Tree Spine" via §10 of the
+  amenities spec. History "what constitutes a visit" answered (§2.1):
+  Active-state-transition triggers + 5-second dedupe window. Bookmarks
+  graphlet-tag schema answered (§3.1): `#bookmark` + `#bookmark-folder`
+  for nesting; cross-graph references via canonical address +
+  `GraphId` (§3.2).
 - [x] **Specify the graph coherence guarantee per surface** (per §10
   Q8): one sentence per surface stating what graph invariant it
   preserves and how the UI makes it visible. Landed 2026-04-29 as
