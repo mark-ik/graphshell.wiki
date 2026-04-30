@@ -563,6 +563,7 @@
         - [2026-04-23_execution_isolation_and_worker_runtime_plan](design_docs/graphshell_docs/implementation_strategy/system/2026-04-23_execution_isolation_and_worker_runtime_plan)
         - [control_panel_spec](design_docs/graphshell_docs/implementation_strategy/system/control_panel_spec)
         - [coop_session_spec](design_docs/graphshell_docs/implementation_strategy/system/coop_session_spec)
+        - [graphshell_net_spec](design_docs/graphshell_docs/implementation_strategy/system/graphshell_net_spec)
         - [register_layer_spec](design_docs/graphshell_docs/implementation_strategy/system/register_layer_spec)
         - [registry_runtime_spec](design_docs/graphshell_docs/implementation_strategy/system/registry_runtime_spec)
         - [signal_bus_spec](design_docs/graphshell_docs/implementation_strategy/system/signal_bus_spec)
