@@ -623,6 +623,7 @@
       - [2026-03-03_spec_conflict_resolution_register](design_docs/graphshell_docs/implementation_strategy/2026-03-03_spec_conflict_resolution_register)
       - [2026-03-11_boa_scripting_engine_plan](design_docs/graphshell_docs/implementation_strategy/2026-03-11_boa_scripting_engine_plan)
       - [2026-04-20_middlenet_direct_lane_v1_5_plan](design_docs/graphshell_docs/implementation_strategy/2026-04-20_middlenet_direct_lane_v1_5_plan)
+      - [2026-05-01_workspace_architecture_proposal](design_docs/graphshell_docs/implementation_strategy/2026-05-01_workspace_architecture_proposal)
       - [core-interaction-model-plan](design_docs/graphshell_docs/implementation_strategy/core-interaction-model-plan)
       - [domain_interaction_acceptance_matrix](design_docs/graphshell_docs/implementation_strategy/domain_interaction_acceptance_matrix)
       - [plan-featureFirstNowRefactorFriendlyLater.prompt](design_docs/graphshell_docs/implementation_strategy/plan-featureFirstNowRefactorFriendlyLater.prompt)
