@@ -778,6 +778,7 @@
       - [VERSO_AS_PEER](design_docs/verso_docs/technical_architecture/VERSO_AS_PEER)
       - [VERSO_SERVO_ARCHITECTURE](design_docs/verso_docs/technical_architecture/VERSO_SERVO_ARCHITECTURE)
   - [2026-03-14_documentation_compression_plan](design_docs/2026-03-14_documentation_compression_plan)
+  - [2026-05-03_lexicon_brief](design_docs/2026-05-03_lexicon_brief)
   - [AI_USAGE](design_docs/AI_USAGE)
   - [DOC_POLICY](design_docs/DOC_POLICY)
   - [DOC_README](design_docs/DOC_README)
